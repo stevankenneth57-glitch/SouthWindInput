@@ -27,6 +27,7 @@ const GUID* const kTipCategories[] = {
     &GUID_TFCAT_TIPCAP_IMMERSIVESUPPORT,
     &GUID_TFCAT_TIPCAP_SYSTRAYSUPPORT,
     &GUID_TFCAT_TIPCAP_UIELEMENTENABLED,
+    &GUID_TFCAT_DISPLAYATTRIBUTEPROVIDER,
 };
 constexpr int kTipCategoryCount = static_cast<int>(sizeof(kTipCategories) / sizeof(kTipCategories[0]));
 

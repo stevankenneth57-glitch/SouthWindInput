@@ -2,3 +2,4 @@ build/
 *.log
 .vs/
 CMakeUserPresets.json
+tsf_sim_results.txt
