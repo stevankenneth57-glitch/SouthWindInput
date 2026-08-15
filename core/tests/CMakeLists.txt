@@ -10,6 +10,7 @@ FetchContent_MakeAvailable(googletest)
 add_executable(southwind_core_tests
   pinyin_parser_test.cpp
   candidate_engine_test.cpp
+  ranking_test.cpp
 )
 target_link_libraries(southwind_core_tests PRIVATE southwind_core gtest_main)
 include(GoogleTest)
