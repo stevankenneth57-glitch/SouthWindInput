@@ -1,0 +1,6 @@
+LIBRARY SouthWindInput
+EXPORTS
+    DllGetClassObject
+    DllCanUnloadNow
+    DllRegisterServer
+    DllUnregisterServer

@@ -16,4 +16,4 @@ else()
 endif()
 
 add_subdirectory(core)
-# add_subdirectory(tsf)  # M0-6 加入
+add_subdirectory(tsf)
