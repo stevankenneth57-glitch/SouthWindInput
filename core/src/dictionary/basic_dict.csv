@@ -1,0 +1,188 @@
+# 南风输入法 MVP 内置基础词库（UTF-8）
+# 字段：word,pinyin,frequency,type
+# type: common=常用, industry=医院行业, brand=品牌
+# 常用字词
+你好,ni hao,500,common
+你,ni,800,common
+我,wo,900,common
+他,ta,700,common
+她,ta,650,common
+它,ta,600,common
+好,hao,720,common
+您好,nin hao,560,common
+我们,wo men,880,common
+你们,ni men,600,common
+他们,ta men,650,common
+是,shi,990,common
+的,de,985,common
+一,yi,980,common
+不,bu,970,common
+在,zai,960,common
+有,you,950,common
+和,he,940,common
+人,ren,930,common
+这,zhe,920,common
+中,zhong,910,common
+大,da,900,common
+来,lai,890,common
+上,shang,880,common
+个,ge,870,common
+到,dao,860,common
+说,shuo,850,common
+地,di,840,common
+也,ye,830,common
+时,shi,820,common
+年,nian,810,common
+得,de,800,common
+就,jiu,790,common
+那,na,780,common
+要,yao,770,common
+下,xia,760,common
+以,yi,750,common
+生,sheng,740,common
+会,hui,730,common
+自,zi,720,common
+着,zhe,710,common
+去,qu,700,common
+过,guo,690,common
+家,jia,680,common
+学,xue,670,common
+对,dui,660,common
+可,ke,650,common
+里,li,640,common
+后,hou,630,common
+小,xiao,620,common
+么,me,610,common
+心,xin,600,common
+多,duo,590,common
+天,tian,580,common
+而,er,570,common
+能,neng,560,common
+都,dou,550,common
+然,ran,540,common
+没,mei,530,common
+日,ri,520,common
+于,yu,510,common
+起,qi,500,common
+还,hai,490,common
+发,fa,480,common
+成,cheng,470,common
+事,shi,460,common
+只,zhi,450,common
+作,zuo,440,common
+当,dang,430,common
+想,xiang,420,common
+看,kan,410,common
+文,wen,400,common
+无,wu,390,common
+开,kai,380,common
+手,shou,370,common
+十,shi,360,common
+用,yong,350,common
+主,zhu,340,common
+行,xing,330,common
+方,fang,320,common
+又,you,310,common
+如,ru,300,common
+前,qian,290,common
+所,suo,280,common
+本,ben,270,common
+见,jian,260,common
+经,jing,250,common
+头,tou,240,common
+面,mian,230,common
+公,gong,220,common
+同,tong,210,common
+三,san,200,common
+已,yi,190,common
+老,lao,180,common
+从,cong,170,common
+动,dong,160,common
+两,liang,150,common
+长,chang,140,common
+知,zhi,130,common
+民,min,120,common
+样,yang,110,common
+现,xian,100,common
+分,fen,90,common
+将,jiang,80,common
+外,wai,70,common
+但,dan,60,common
+身,shen,50,common
+些,xie,40,common
+与,yu,30,common
+高,gao,20,common
+意,yi,10,common
+进,jin,9,common
+把,ba,8,common
+法,fa,7,common
+此,ci,6,common
+实,shi,5,common
+回,hui,4,common
+二,er,3,common
+理,li,2,common
+美,mei,1,common
+点,dian,1,common
+月,yue,1,common
+明,ming,1,common
+了,le,950,common
+们,men,870,common
+子,zi,750,common
+什么,shen me,620,common
+怎么,zen me,450,common
+为什么,wei shen me,380,common
+因为,yin wei,360,common
+所以,suo yi,340,common
+但是,dan shi,320,common
+如果,ru guo,300,common
+知道,zhi dao,280,common
+谢谢,xie xie,260,common
+再见,zai jian,240,common
+今天,jin tian,220,common
+明天,ming tian,200,common
+昨天,zuo tian,180,common
+现在,xian zai,160,common
+时候,shi hou,140,common
+晚上,wan shang,120,common
+中午,zhong wu,100,common
+早上,zao shang,80,common
+学生,xue sheng,260,common
+老师,lao shi,240,common
+工作,gong zuo,220,common
+学习,xue xi,200,common
+吃饭,chi fan,180,common
+高兴,gao xing,160,common
+电脑,dian nao,140,common
+手机,shou ji,120,common
+微信,wei xin,100,common
+拼音,pin yin,90,common
+输入法,shu ru fa,85,common
+生日快乐,sheng ri kuai le,60,common
+新年快乐,xin nian kuai le,50,common
+# 医院行业词（垂直词库种子，Phase 2 扩展）
+医院,yi yuan,400,industry
+医生,yi sheng,380,industry
+患者,huan zhe,360,industry
+住院,zhu yuan,340,industry
+住院部,zhu yuan bu,200,industry
+住院号,zhu yuan hao,180,industry
+住院患者,zhu yuan huan zhe,160,industry
+住院医生,zhu yuan yi sheng,150,industry
+门诊,men zhen,320,industry
+病历,bing li,300,industry
+检验,jian yan,280,industry
+检查,jian cha,260,industry
+护理,hu li,240,industry
+医嘱,yi zhu,220,industry
+护士,hu shi,210,industry
+病房,bing fang,190,industry
+药房,yao fang,170,industry
+科室,ke shi,150,industry
+就诊,jiu zhen,130,industry
+挂号,gua hao,110,industry
+专家,zhuan jia,90,industry
+手术,shou shu,70,industry
+急诊,ji zhen,50,industry
+# 品牌/自学习演示
+南风,nan feng,80,brand
+南风输入法,nan feng shu ru fa,70,brand
