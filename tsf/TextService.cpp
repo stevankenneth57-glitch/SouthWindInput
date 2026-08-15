@@ -158,6 +158,7 @@ STDMETHODIMP CTextService::Deactivate() {
   m_parsed.clear();
   m_bShiftPressed = false;
   m_bShiftAlone = false;
+  HideCandidateWindow();
   m_activated = false;
   return S_OK;
 }
@@ -213,6 +214,7 @@ STDMETHODIMP CTextService::OnSetFocus(ITfDocumentMgr* pdimFocus, ITfDocumentMgr*
   m_pinyinBuffer.clear();
   m_candidates.clear();
   m_parsed.clear();
+  HideCandidateWindow();
   return S_OK;
 }
 
@@ -272,6 +274,7 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
       m_pinyinBuffer.assign(1, static_cast<char>(key - 'A' + 'a'));
       RefreshCandidates();
       UpdateComposition();
+      ShowCandidateWindow();
       return S_OK;
     }
     return S_OK;
@@ -283,6 +286,7 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
     m_pinyinBuffer.push_back(static_cast<char>(key - 'A' + 'a'));
     RefreshCandidates();
     UpdateComposition();
+    ShowCandidateWindow();
     return S_OK;
   }
 
@@ -306,6 +310,19 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
       *pfEaten = TRUE;
       CancelComposition();
       return S_OK;
+    case VK_UP:
+    case VK_DOWN: {
+      *pfEaten = TRUE;
+      if (m_candidates.empty()) {
+        return S_OK;
+      }
+      const int delta = (key == VK_UP) ? -1 : 1;
+      m_selectedIndex += delta;
+      if (m_selectedIndex < 0) m_selectedIndex = static_cast<int>(m_candidates.size()) - 1;
+      if (m_selectedIndex >= static_cast<int>(m_candidates.size())) m_selectedIndex = 0;
+      ShowCandidateWindow();
+      return S_OK;
+    }
     case VK_BACK:
       *pfEaten = TRUE;
       m_pinyinBuffer.pop_back();
@@ -314,6 +331,7 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
       } else {
         RefreshCandidates();
         UpdateComposition();
+        ShowCandidateWindow();
       }
       return S_OK;
     default:
@@ -709,11 +727,21 @@ void CTextService::SetDisplayAttribute(TfEditCookie ec, ITfRange* pRange) {
 }
 
 void CTextService::ShowCandidateWindow() {
-  // M0-8 实现：显示候选窗并刷新候选
+  if (m_candidates.empty()) {
+    HideCandidateWindow();
+    return;
+  }
+  if (!m_candidateWindow) {
+    m_candidateWindow = std::make_unique<CandidateWindow>();
+    m_candidateWindow->SetSelectCallback([this](int index) { CommitSelected(index); });
+  }
+  m_candidateWindow->Show(m_candidates, m_selectedIndex);
 }
 
 void CTextService::HideCandidateWindow() {
-  // M0-8 实现：隐藏候选窗
+  if (m_candidateWindow) {
+    m_candidateWindow->Hide();
+  }
 }
 
 int CTextService::CountSyllables(const std::string& pinyin) {

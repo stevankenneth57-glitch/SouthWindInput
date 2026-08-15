@@ -2,6 +2,7 @@ add_library(southwind_tsf SHARED
   dllmain.cpp
   TextService.cpp
   TSFRegister.cpp
+  CandidateWindow.cpp
   app.rc
   southwind.def
 )
@@ -37,3 +38,9 @@ add_executable(tsf_probe tsf_probe.cpp)
 target_include_directories(tsf_probe PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(tsf_probe PRIVATE ole32 uuid)
 target_compile_definitions(tsf_probe PRIVATE UNICODE _UNICODE)
+
+# 候选窗演示/自检（显示 + 模拟点击）
+add_executable(tsf_cw_demo tsf_cw_demo.cpp CandidateWindow.cpp)
+target_include_directories(tsf_cw_demo PRIVATE ${CMAKE_CURRENT_SOURCE_DIR} ${PROJECT_SOURCE_DIR}/core/include)
+target_link_libraries(tsf_cw_demo PRIVATE user32 gdi32)
+target_compile_definitions(tsf_cw_demo PRIVATE UNICODE _UNICODE)

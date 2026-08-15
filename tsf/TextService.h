@@ -15,6 +15,8 @@
 #include "southwind/dictionary/InMemoryDictionary.h"
 #include "southwind/pinyin/PinyinParser.h"
 
+#include "CandidateWindow.h"
+
 using Microsoft::WRL::ComPtr;
 
 // ---- 稳定 GUID（一经发布不可更改；语言档案/类别注册均引用它们）----
@@ -134,7 +136,7 @@ class CTextService : public ITfTextInputProcessorEx,
   bool m_bShiftPressed = false;
   bool m_bShiftAlone = false;
 
-  HWND m_candidateWnd = nullptr;  // 候选窗（M0-8）
+  std::unique_ptr<CandidateWindow> m_candidateWindow;  // 候选窗（M0-8）
 
   // ---- 内部方法 ----
   void EnsureDict();

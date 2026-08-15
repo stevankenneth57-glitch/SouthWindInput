@@ -290,6 +290,9 @@ std::wstring StoreText(const CTestTextStore& store) {
 }  // namespace
 
 int wmain() {
+  // 模拟测试：不创建真实候选窗（SW_SIM_TEST=1）
+  SetEnvironmentVariableW(L"SW_SIM_TEST", L"1");
+
   int failures = 0;
   const auto check = [&failures](const wchar_t* name, bool ok) {
     Report(name, ok);
