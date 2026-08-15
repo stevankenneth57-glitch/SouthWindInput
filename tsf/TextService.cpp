@@ -304,12 +304,27 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
     // V/U 模式：字母+数字都是输入内容（v123 / ufzhu / u1234），追加缓冲
     const bool isVU = (m_specialMode == SpecialMode::V || m_specialMode == SpecialMode::U);
     if (isVU) {
-      const bool isContentKey = (key >= 'A' && key <= 'Z') || (key >= '0' && key <= '9') ||
-                                key == '-' || key == '.' || key == '*' || key == '/' ||
-                                key == '+';
+      // 主键盘数字 + 小键盘数字（VK_NUMPAD0-9）
+      auto numpadDigit = [](UINT k) -> int {
+        if (k >= VK_NUMPAD0 && k <= VK_NUMPAD9) return static_cast<int>(k - VK_NUMPAD0);
+        return -1;
+      };
+      int nd = numpadDigit(key);
+      // V 模式：所有数字+符号都是内容；U 模式：a-z 拼音 + 数字 1-5（笔画查询）
+      const bool isV = (m_specialMode == SpecialMode::V);
+      const bool isU = (m_specialMode == SpecialMode::U);
+      const bool isContentKey =
+          (key >= 'A' && key <= 'Z') || (isV && (key >= '0' && key <= '9')) ||
+          (isV && nd >= 0) || (isU && nd >= 1 && nd <= 5) ||
+          (isV && (key == '-' || key == '.' || key == '*' || key == '/' || key == '+'));
       if (isContentKey) {
         *pfEaten = TRUE;
-        m_pinyinBuffer.push_back(static_cast<char>(std::tolower(static_cast<unsigned char>(key))));
+        if (nd >= 0) {
+          m_pinyinBuffer.push_back(static_cast<char>('0' + nd));
+        } else {
+          m_pinyinBuffer.push_back(
+              static_cast<char>(std::tolower(static_cast<unsigned char>(key))));
+        }
         UpdateSpecialCandidates();
         ShowCandidateWindow();
         return S_OK;
@@ -991,10 +1006,19 @@ void CTextService::UpdateSpecialCandidates() {
       if (results.empty()) {
         // 拆字未命中：回退到拼音候选查询（u+gongchang -> 工厂/公/工...）
         if (m_candidatesEngine && !content.empty()) {
-          auto cands = m_candidatesEngine->Query(content, 10, 0);
-          for (auto& c : cands) {
-            m_specialCandidates.push_back({c.word, "", 0});
-            m_specialDescs.push_back("拼音");
+          // 先把原始串切分为音节（"gongchang" -> "gong chang"）再查询
+          auto parsed = m_parser.Parse(content);
+          std::string seq;
+          for (size_t i = 0; i < parsed.size(); ++i) {
+            if (i > 0) seq += ' ';
+            seq += parsed[i].raw;
+          }
+          if (!seq.empty()) {
+            auto cands = m_candidatesEngine->Query(seq, 10, 0);
+            for (auto& c : cands) {
+              m_specialCandidates.push_back({c.word, "", 0});
+              m_specialDescs.push_back("拼音");
+            }
           }
           if (!m_specialCandidates.empty()) break;
         }
