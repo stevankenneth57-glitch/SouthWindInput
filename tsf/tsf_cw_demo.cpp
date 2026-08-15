@@ -20,7 +20,7 @@ int wmain() {
       {"拟", "ni", 50},
       {"泥", "ni", 30},
   };
-  cw.Show(cands, 0);
+  cw.Show(cands, 0, {100, 100});
   std::cout << "candidate window visible: " << cw.IsVisible()
             << " hwnd=" << (void*)cw.GetHwnd() << std::endl;
 

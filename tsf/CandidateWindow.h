@@ -20,7 +20,8 @@ class CandidateWindow {
   HWND Create(HINSTANCE hInst);
   void Destroy();
 
-  void Show(const std::vector<sw::Candidate>& candidates, int selected);
+  void Show(const std::vector<sw::Candidate>& candidates, int selected, POINT anchor,
+            const std::vector<std::string>& descs = {});
   void Hide();
   bool IsVisible() const { return m_visible; }
 
@@ -35,11 +36,12 @@ class CandidateWindow {
   void OnPaint(HWND hwnd);
   void OnMouseClick(HWND hwnd, LPARAM lParam);
   void Layout(HWND hwnd);
-  void PositionNearCursor(HWND hwnd);
+  void PositionNearAnchor(HWND hwnd, POINT anchor);
 
   HWND m_hwnd = nullptr;
   bool m_visible = false;
   std::vector<sw::Candidate> m_candidates;
+  std::vector<std::string> m_descs;  // 候选副标注（如 V 模式的"大写"）
   int m_selected = 0;
   SelectCallback m_onSelect;
   HFONT m_font = nullptr;

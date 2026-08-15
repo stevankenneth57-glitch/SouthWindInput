@@ -40,18 +40,21 @@ TEST(PinyinParser, EmptyInputReturnsEmpty) {
   EXPECT_TRUE(p.Parse("").empty());
 }
 
-TEST(PinyinParser, InvalidCharStopsCleanly) {
+TEST(PinyinParser, InvalidCharBecomesIncompleteBlock) {
   PinyinParser p;
-  auto seg = p.Parse("z");  // 单字母 z 不是合法音节
-  EXPECT_TRUE(seg.empty());
+  // 单字母 z 不是合法音节：作为「未完成音节块」保留（供候选引擎前缀匹配）
+  auto seg = p.Parse("z");
+  ASSERT_EQ(seg.size(), 1u);
+  EXPECT_EQ(seg[0].raw, "z");
 }
 
-TEST(PinyinParser, StopsAtInvalidChar) {
+TEST(PinyinParser, TrailingIncompleteBlock) {
   PinyinParser p;
-  auto seg = p.Parse("nihao123");
+  // yib：yi 是合法音节，b 是未完成块（不能丢弃，否则 yiban 前缀匹配失效）
+  auto seg = p.Parse("yib");
   ASSERT_EQ(seg.size(), 2u);
-  EXPECT_EQ(seg[0].raw, "ni");
-  EXPECT_EQ(seg[1].raw, "hao");
+  EXPECT_EQ(seg[0].raw, "yi");
+  EXPECT_EQ(seg[1].raw, "b");
 }
 
 TEST(PinyinParser, AmbiguityFlag) {

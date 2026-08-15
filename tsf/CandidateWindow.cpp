@@ -71,19 +71,38 @@ void CandidateWindow::Destroy() {
   m_visible = false;
 }
 
-void CandidateWindow::Show(const std::vector<sw::Candidate>& candidates, int selected) {
+void CandidateWindow::Show(const std::vector<sw::Candidate>& candidates, int selected,
+                           POINT anchor, const std::vector<std::string>& descs) {
   if (m_hwnd == nullptr) {
     Create(GetModuleHandleW(nullptr));
   }
-  if (m_hwnd == nullptr) return;
+  if (m_hwnd == nullptr) {
+    FILE* f = nullptr;
+    fopen_s(&f, "candidate_win.log", "a");
+    if (f) {
+      fprintf(f, "[cw] Show: Create FAILED, cannot show window (thread=%lu)\n",
+              GetCurrentThreadId());
+      fclose(f);
+    }
+    return;
+  }
 
   m_candidates = candidates;
   m_selected = selected;
+  m_descs = descs;
   Layout(m_hwnd);
-  PositionNearCursor(m_hwnd);
+  PositionNearAnchor(m_hwnd, anchor);
   ShowWindow(m_hwnd, SW_SHOWNOACTIVATE);
   InvalidateRect(m_hwnd, nullptr, TRUE);
   m_visible = true;
+
+  FILE* f = nullptr;
+  fopen_s(&f, "candidate_win.log", "a");
+  if (f) {
+    fprintf(f, "[cw] Show: %zu cands, hwnd=%p, thread=%lu, visible=1, anchor=(%d,%d)\n",
+            candidates.size(), (void*)m_hwnd, GetCurrentThreadId(), anchor.x, anchor.y);
+    fclose(f);
+  }
 }
 
 void CandidateWindow::Hide() {
@@ -120,18 +139,21 @@ void CandidateWindow::Layout(HWND hwnd) {
   SetWindowPos(hwnd, nullptr, 0, 0, w, h, SWP_NOMOVE | SWP_NOZORDER | SWP_NOACTIVATE);
 }
 
-void CandidateWindow::PositionNearCursor(HWND hwnd) {
-  POINT pt{};
-  GetCursorPos(&pt);
+void CandidateWindow::PositionNearAnchor(HWND hwnd, POINT anchor) {
+  // 兜底：anchor 无效（0,0 或不在任何屏幕内）时改用鼠标位置
+  if ((anchor.x == 0 && anchor.y == 0) ||
+      MonitorFromPoint(anchor, MONITOR_DEFAULTTONULL) == nullptr) {
+    GetCursorPos(&anchor);
+  }
   RECT rc{};
   GetWindowRect(hwnd, &rc);
   const int w = rc.right - rc.left;
   const int h = rc.bottom - rc.top;
-  int x = pt.x;
-  int y = pt.y + 24;  // 光标下方偏移
+  int x = anchor.x;
+  int y = anchor.y + 24;  // 组合文本下方偏移
 
   // 屏幕边界钳制（多显示器感知）
-  HMONITOR mon = MonitorFromPoint(pt, MONITOR_DEFAULTTONEAREST);
+  HMONITOR mon = MonitorFromPoint(anchor, MONITOR_DEFAULTTONEAREST);
   MONITORINFO mi{sizeof(mi)};
   if (GetMonitorInfoW(mon, &mi)) {
     if (x + w > mi.rcWork.right) x = mi.rcWork.right - w;
@@ -168,6 +190,15 @@ void CandidateWindow::OnPaint(HWND hwnd) {
     RECT rcText = rcRow;
     rcText.left += m_padding;
     DrawTextW(dc, buf, -1, &rcText, DT_SINGLELINE | DT_VCENTER | DT_NOPREFIX);
+    // 副标注（右侧灰色小字）
+    if (i < m_descs.size() && !m_descs[i].empty()) {
+      const std::wstring d = Utf8ToWide(m_descs[i]);
+      SetTextColor(dc, RGB(0x6b, 0x72, 0x80));
+      RECT rcDesc = rcRow;
+      rcDesc.left = rcClient.right - m_padding * 3 - static_cast<int>(d.size()) * 12;
+      DrawTextW(dc, d.c_str(), -1, &rcDesc, DT_SINGLELINE | DT_VCENTER | DT_RIGHT | DT_NOPREFIX);
+      SetTextColor(dc, RGB(0x1f, 0x29, 0x37));
+    }
   }
 
   SelectObject(dc, old);

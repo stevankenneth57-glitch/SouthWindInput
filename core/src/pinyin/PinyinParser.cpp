@@ -54,7 +54,14 @@ std::vector<PinyinSyllable> PinyinParser::Parse(const std::string& raw) const {
       }
     }
     if (best == 0) {
-      break;  // 当前位置无法构成合法音节，停止切分
+      // 当前位置无法构成完整合法音节：把剩余串整体作为「未完成音节块」保留
+      // （如 yib 中的 b、yiban 中的 ban 在输入到一半时），不丢弃。
+      // 由候选引擎对末尾块做前缀匹配。
+      PinyinSyllable syl;
+      syl.raw = raw.substr(i);
+      syl.ambiguous = false;
+      result.push_back(std::move(syl));
+      break;
     }
     PinyinSyllable syl;
     syl.raw = raw.substr(i, best);

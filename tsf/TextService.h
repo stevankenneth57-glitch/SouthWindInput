@@ -12,7 +12,10 @@
 
 #include "southwind/candidate/CandidateEngine.h"
 #include "southwind/common.h"
+#include "southwind/convert/UConverter.h"
+#include "southwind/convert/VConverter.h"
 #include "southwind/dictionary/InMemoryDictionary.h"
+#include "southwind/freq/FreqTracker.h"
 #include "southwind/pinyin/PinyinParser.h"
 
 #include "CandidateWindow.h"
@@ -99,15 +102,18 @@ class CTextService : public ITfTextInputProcessorEx,
   // 供 tsf_sim_test 使用：读写状态
   bool m_chineseMode = true;             // 中/英模式
   std::string m_pinyinBuffer;            // 当前拼音缓冲（小写 a-z）
-  std::vector<sw::Candidate> m_candidates;  // 当前候选列表
-  int m_selectedIndex = 0;               // 当前选中候选下标
+  std::vector<sw::Candidate> m_candidates;  // 当前候选列表（当前页）
+  int m_selectedIndex = 0;               // 当前选中候选下标（页内）
+  int m_page = 0;                        // 当前候选页（0 起）
+  size_t m_totalCandidates = 0;          // 全部候选数（翻页上限用）
+  enum : size_t { kPageSize = 10 };      // 每页候选数
 
   // 组合被应用终止时的回调（由 CSouthWindCompSink 调用）
   void OnCompositionTerminatedNotify();
 
  private:
   // 编辑会话动作
-  enum class EditAction { None, UpdateComposition, CommitSelected, Cancel };
+  enum class EditAction { None, UpdateComposition, CommitSelected, Cancel, InsertText };
   EditAction m_editAction = EditAction::None;
   std::wstring m_editText;       // UpdateComposition 的显示文本 / CommitSelected 的上屏词
   std::wstring m_editRemaining;  // CommitSelected 后剩余拼音（继续组合）
@@ -124,6 +130,7 @@ class CTextService : public ITfTextInputProcessorEx,
   // 核心引擎（懒加载）
   std::unique_ptr<sw::dict::InMemoryDictionary> m_dict;
   std::unique_ptr<sw::candidate::CandidateEngine> m_candidatesEngine;
+  std::unique_ptr<sw::freq::FreqTracker> m_freqTracker;  // 动态词频（用户自学习）
   sw::pinyin::PinyinParser m_parser;
   std::vector<sw::PinyinSyllable> m_parsed;  // 当前缓冲的切分结果
 
@@ -131,10 +138,17 @@ class CTextService : public ITfTextInputProcessorEx,
   ComPtr<ITfComposition> m_composition;
   ComPtr<ITfCompositionSink> m_compSink;  // StartComposition 要求非空 sink（本 SDK）
   TfGuidAtom m_inputAttrAtom = TF_INVALID_GUIDATOM;
+  POINT m_compAnchor = {0, 0};  // 组合文本的屏幕坐标（候选窗定位锚点，DoEditSession 内更新）
 
   // Shift 中/英切换
   bool m_bShiftPressed = false;
   bool m_bShiftAlone = false;
+
+  // 特殊输入模式（搜狗式功能）
+  enum class SpecialMode { None, V, U, Symbol, QuickPhrase };
+  SpecialMode m_specialMode = SpecialMode::None;
+  std::vector<sw::Candidate> m_specialCandidates;  // 特殊模式候选（word=上屏文本）
+  std::vector<std::string> m_specialDescs;         // 特殊模式候选副标注
 
   std::unique_ptr<CandidateWindow> m_candidateWindow;  // 候选窗（M0-8）
 
@@ -143,6 +157,7 @@ class CTextService : public ITfTextInputProcessorEx,
   std::string FindDictPath();
   void RefreshCandidates();
   void RequestEditSession();
+  bool GetRangeScreenExt(TfEditCookie ec, ITfRange* pRange, RECT* prc);
   void UpdateComposition();
   void CommitSelected(int index);
   void CommitRawPinyin();
@@ -152,6 +167,10 @@ class CTextService : public ITfTextInputProcessorEx,
   void ShowCandidateWindow();  // M0-8 实现
   void HideCandidateWindow();
   static int CountSyllables(const std::string& pinyin);
+  // 特殊模式（搜狗式功能）
+  void UpdateSpecialCandidates();       // 根据 m_specialMode + 缓冲刷新候选
+  void CommitSpecial(int index);        // 特殊模式选词上屏
+  bool IsSpecialMode() const { return m_specialMode != SpecialMode::None; }
 };
 
 // dllmain 使用的全局量

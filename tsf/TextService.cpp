@@ -1,5 +1,6 @@
 #include "TextService.h"
 
+#include <algorithm>
 #include <cctype>
 #include <cwchar>
 
@@ -127,6 +128,7 @@ STDMETHODIMP CTextService::Activate(ITfThreadMgr* pThreadMgr, TfClientId tfClien
 
 STDMETHODIMP CTextService::Deactivate() {
   if (!m_activated) return E_FAIL;
+  LogDbg("Deactivate: begin");
 
   // 结束残留组合（尽力而为）
   if (m_composition && m_context) {
@@ -181,13 +183,17 @@ STDMETHODIMP CTextService::ActivateEx(ITfThreadMgr* pThreadMgr, TfClientId tfCli
                         &m_dwThreadMgrEventSinkCookie);
   }
 
-  // 键盘事件
+  // 键盘事件（fForeground=TRUE：前台 sink，激活时优先接收按键；FALSE 是后台 sink，
+  // 只有在前台 TIP 不处理时才收到——输入法必须用 TRUE）
   ComPtr<ITfKeystrokeMgr> pKeystrokeMgr;
   if (SUCCEEDED(m_threadMgr->QueryInterface(IID_ITfKeystrokeMgr, &pKeystrokeMgr))) {
-    pKeystrokeMgr->AdviseKeyEventSink(m_clientId, static_cast<ITfKeyEventSink*>(this), FALSE);
+    HRESULT hrKey = pKeystrokeMgr->AdviseKeyEventSink(m_clientId,
+                                                      static_cast<ITfKeyEventSink*>(this), TRUE);
+    LogDbg("ActivateEx: AdviseKeyEventSink(foreground) -> 0x%08X", hrKey);
   }
 
   m_activated = true;
+  LogDbg("ActivateEx: OK clientId=%u", tfClientId);
   return S_OK;
 }
 
@@ -223,7 +229,10 @@ STDMETHODIMP CTextService::OnPopContext(ITfContext* pContext) { return S_OK; }
 
 // ---- ITfKeyEventSink ----
 
-STDMETHODIMP CTextService::OnSetFocus(BOOL fForeground) { return S_OK; }
+STDMETHODIMP CTextService::OnSetFocus(BOOL fForeground) {
+  LogDbg("KeySink OnSetFocus: fForeground=%d", (int)fForeground);
+  return S_OK;
+}
 
 STDMETHODIMP CTextService::OnTestKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM lParam,
                                          BOOL* pfEaten) {
@@ -240,6 +249,8 @@ STDMETHODIMP CTextService::OnTestKeyUp(ITfContext* pContext, WPARAM wParam, LPAR
 STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM lParam,
                                      BOOL* pfEaten) {
   *pfEaten = FALSE;
+  LogDbg("OnKeyDown: vk=%u activated=%d chinese=%d composing=%zu", (UINT)wParam, (int)m_activated,
+         (int)m_chineseMode, m_pinyinBuffer.size());
   if (!m_activated) return S_OK;
 
   const UINT key = static_cast<UINT>(wParam);
@@ -267,11 +278,19 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
 
   const bool composing = !m_pinyinBuffer.empty();
 
-  // ---- 未组合：a-z 启动组合 ----
+  // ---- 未组合：a-z 启动组合（检测特殊模式）----
   if (!composing) {
     if (key >= 'A' && key <= 'Z') {
       *pfEaten = TRUE;
       m_pinyinBuffer.assign(1, static_cast<char>(key - 'A' + 'a'));
+      m_page = 0;
+      // 特殊模式检测：v/u 开头
+      if (m_pinyinBuffer[0] == 'v' || m_pinyinBuffer[0] == 'u') {
+        m_specialMode = (m_pinyinBuffer[0] == 'v') ? SpecialMode::V : SpecialMode::U;
+        UpdateSpecialCandidates();
+        ShowCandidateWindow();
+        return S_OK;
+      }
       RefreshCandidates();
       UpdateComposition();
       ShowCandidateWindow();
@@ -280,10 +299,120 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
     return S_OK;
   }
 
-  // ---- 组合中 ----
+  // ---- 特殊模式：组合缓冲在特殊模式下继续吃键 ----
+  if (IsSpecialMode()) {
+    // V/U 模式：字母+数字都是输入内容（v123 / ufzhu / u1234），追加缓冲
+    const bool isVU = (m_specialMode == SpecialMode::V || m_specialMode == SpecialMode::U);
+    if (isVU) {
+      const bool isContentKey = (key >= 'A' && key <= 'Z') || (key >= '0' && key <= '9') ||
+                                key == '-' || key == '.' || key == '*' || key == '/' ||
+                                key == '+';
+      if (isContentKey) {
+        *pfEaten = TRUE;
+        m_pinyinBuffer.push_back(static_cast<char>(std::tolower(static_cast<unsigned char>(key))));
+        UpdateSpecialCandidates();
+        ShowCandidateWindow();
+        return S_OK;
+      }
+      // V/U 模式控制键
+      if (key == VK_SPACE) {
+        *pfEaten = TRUE;
+        CommitSpecial(0);
+        return S_OK;
+      }
+      if (key == VK_RETURN) {
+        *pfEaten = TRUE;
+        CommitSpecial(-1);  // 原文
+        return S_OK;
+      }
+      if (key == VK_ESCAPE) {
+        *pfEaten = TRUE;
+        CancelComposition();
+        return S_OK;
+      }
+      if (key == VK_BACK) {
+        *pfEaten = TRUE;
+        m_pinyinBuffer.pop_back();
+        if (m_pinyinBuffer.empty()) {
+          m_specialMode = SpecialMode::None;
+          CancelComposition();
+        } else {
+          UpdateSpecialCandidates();
+          ShowCandidateWindow();
+        }
+        return S_OK;
+      }
+      // ↑↓ 移动选择
+      if (key == VK_UP || key == VK_DOWN) {
+        *pfEaten = TRUE;
+        if (m_specialCandidates.empty()) return S_OK;
+        const int delta = (key == VK_UP) ? -1 : 1;
+        m_selectedIndex += delta;
+        if (m_selectedIndex < 0) m_selectedIndex = static_cast<int>(m_specialCandidates.size()) - 1;
+        if (m_selectedIndex >= static_cast<int>(m_specialCandidates.size())) m_selectedIndex = 0;
+        ShowCandidateWindow();
+        return S_OK;
+      }
+      // 其他键忽略（不直通，避免误输入）
+      return S_OK;
+    }
+
+    // 符号/短语模式：数字选择，其他键退出特殊模式
+    if (key >= '0' && key <= '9') {
+      *pfEaten = TRUE;
+      const int index = (key == '0') ? 9 : static_cast<int>(key - '1');
+      CommitSpecial(index);
+      return S_OK;
+    }
+    if (key == VK_SPACE) {
+      *pfEaten = TRUE;
+      CommitSpecial(0);
+      return S_OK;
+    }
+    if (key == VK_RETURN) {
+      *pfEaten = TRUE;
+      CommitSpecial(-1);
+      return S_OK;
+    }
+    if (key == VK_ESCAPE || key >= 'A' && key <= 'Z') {
+      // Esc 或字母：退出符号/短语模式，交给普通拼音/取消
+      *pfEaten = TRUE;
+      m_specialMode = SpecialMode::None;
+      m_specialCandidates.clear();
+      m_specialDescs.clear();
+      if (key == VK_ESCAPE) {
+        CancelComposition();
+      } else {
+        // 当作普通拼音继续（重新进入普通组合流程）
+        m_pinyinBuffer.clear();
+        m_pinyinBuffer.push_back(static_cast<char>(std::tolower(static_cast<unsigned char>(key))));
+        RefreshCandidates();
+        UpdateComposition();
+        ShowCandidateWindow();
+      }
+      return S_OK;
+    }
+    return S_OK;
+  }
+
+  // ---- 组合中（普通拼音）----
   if (key >= 'A' && key <= 'Z') {
     *pfEaten = TRUE;
     m_pinyinBuffer.push_back(static_cast<char>(key - 'A' + 'a'));
+    m_page = 0;
+    // 特殊模式触发词：fh -> 符号，jk -> 快捷短语
+    if (m_pinyinBuffer == "fh") {
+      m_specialMode = SpecialMode::Symbol;
+      UpdateSpecialCandidates();
+      ShowCandidateWindow();
+      return S_OK;
+    }
+    if (m_pinyinBuffer == "jk") {
+      m_specialMode = SpecialMode::QuickPhrase;
+      UpdateSpecialCandidates();
+      ShowCandidateWindow();
+      return S_OK;
+    }
     RefreshCandidates();
     UpdateComposition();
     ShowCandidateWindow();
@@ -320,6 +449,42 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
       m_selectedIndex += delta;
       if (m_selectedIndex < 0) m_selectedIndex = static_cast<int>(m_candidates.size()) - 1;
       if (m_selectedIndex >= static_cast<int>(m_candidates.size())) m_selectedIndex = 0;
+      ShowCandidateWindow();
+      return S_OK;
+    }
+    case VK_NEXT:   // PageDown 下一页
+    case VK_PRIOR: {  // PageUp 上一页
+      *pfEaten = TRUE;
+      const int maxPage =
+          static_cast<int>((m_totalCandidates + kPageSize - 1) / kPageSize) - 1;
+      if (maxPage <= 0) {
+        return S_OK;  // 只有一页无需翻
+      }
+      if (key == VK_NEXT) {
+        if (m_page < maxPage) ++m_page;
+      } else {
+        if (m_page > 0) --m_page;
+      }
+      // 按新页码重新切当前页（m_parsed 是最近一次 RefreshCandidates 的切分结果）
+      std::string seq;
+      for (size_t i = 0; i < m_parsed.size(); ++i) {
+        if (i > 0) seq += ' ';
+        seq += m_parsed[i].raw;
+      }
+      const size_t start = static_cast<size_t>(m_page) * kPageSize;
+      const size_t end = (start + kPageSize < m_totalCandidates) ? (start + kPageSize)
+                                                                  : m_totalCandidates;
+      sw::candidate::CandidateEngine::FreqFn freqFn = nullptr;
+      if (m_freqTracker) {
+        freqFn = [this](const std::string& word, int baseFreq) {
+          return m_freqTracker->EffectiveFrequency(word, baseFreq);
+        };
+      }
+      auto all = m_candidatesEngine->Query(seq, 1000, 0, freqFn);
+      m_candidates.assign(all.begin() + static_cast<ptrdiff_t>(start),
+                          all.begin() + static_cast<ptrdiff_t>(end));
+      m_selectedIndex = 0;
+      LogDbg("PageNav: page=%d/%d showing %zu", m_page, maxPage, m_candidates.size());
       ShowCandidateWindow();
       return S_OK;
     }
@@ -401,6 +566,14 @@ STDMETHODIMP CTextService::DoEditSession(TfEditCookie ec) {
         LogDbg("UpdateComposition: SetText(len=%zu) hr=0x%08X", m_editText.size(), hrSet);
         if (SUCCEEDED(hrSet)) {
           SetDisplayAttribute(ec, pRange.Get());
+          // 记录组合文本屏幕坐标（候选窗定位锚点）
+          RECT rc{};
+          if (GetRangeScreenExt(ec, pRange.Get(), &rc)) {
+            m_compAnchor = {rc.left, rc.bottom};
+            LogDbg("UpdateComposition: anchor=(%d,%d)", rc.left, rc.bottom);
+          } else {
+            GetCursorPos(&m_compAnchor);
+          }
         }
       } else {
         LogDbg("UpdateComposition: no range (composition failed)");
@@ -419,6 +592,20 @@ STDMETHODIMP CTextService::DoEditSession(TfEditCookie ec) {
         }
         m_composition->EndComposition(ec);
         m_composition.Reset();
+        // 提交后把光标移到提交文本末尾：用组合 range 克隆折叠到 END（pRange 覆盖
+        // 刚上屏的「你好」，其 end 就是文本末尾）。不能用 EndComposition 后
+        // GetSelection 的空 range——它停在文本前面，折叠无意义。
+        ComPtr<ITfRange> pCaret;
+        if (SUCCEEDED(pRange->Clone(&pCaret))) {
+          HRESULT hrCollapse = pCaret->Collapse(ec, TF_ANCHOR_END);
+          TF_SELECTION newSel{};
+          newSel.range = pCaret.Get();
+          newSel.style.ase = TF_AE_END;
+          newSel.style.fInterimChar = FALSE;
+          HRESULT hrSetSel = m_context->SetSelection(ec, 1, &newSel);
+          LogDbg("CommitSelected: caret to comp-end collapse=0x%08X setsel=0x%08X", hrCollapse,
+                 hrSetSel);
+        }
       }
       // 剩余拼音：在插入点启动新组合继续输入
       if (!m_editRemaining.empty()) {
@@ -435,10 +622,43 @@ STDMETHODIMP CTextService::DoEditSession(TfEditCookie ec) {
               pCompRange->SetText(ec, 0, m_editRemaining.c_str(),
                                   static_cast<LONG>(m_editRemaining.size()));
               SetDisplayAttribute(ec, pCompRange.Get());
+              RECT rc{};
+              if (GetRangeScreenExt(ec, pCompRange.Get(), &rc)) {
+                m_compAnchor = {rc.left, rc.bottom};
+              }
             }
           }
           sel.range->Release();
         }
+      }
+      break;
+    }
+
+    case EditAction::InsertText: {
+      // 特殊模式（V/U/符号/短语）在光标处直接插入文本，无组合
+      if (m_editText.empty()) break;
+      TF_SELECTION sel{};
+      ULONG cFetched = 0;
+      HRESULT hrSel = m_context->GetSelection(ec, TF_DEFAULT_SELECTION, 1, &sel, &cFetched);
+      if (SUCCEEDED(hrSel) && cFetched > 0 && sel.range != nullptr) {
+        HRESULT hrSet = sel.range->SetText(ec, 0, m_editText.c_str(),
+                                           static_cast<LONG>(m_editText.size()));
+        LogDbg("InsertText: SetText(len=%zu) hr=0x%08X", m_editText.size(), hrSet);
+        if (SUCCEEDED(hrSet)) {
+          // 光标移到插入文本末尾
+          ComPtr<ITfRange> pCaret;
+          if (SUCCEEDED(sel.range->Clone(&pCaret))) {
+            pCaret->Collapse(ec, TF_ANCHOR_END);
+            TF_SELECTION newSel{};
+            newSel.range = pCaret.Get();
+            newSel.style.ase = TF_AE_END;
+            newSel.style.fInterimChar = FALSE;
+            m_context->SetSelection(ec, 1, &newSel);
+          }
+        }
+        sel.range->Release();
+      } else {
+        LogDbg("InsertText: no selection");
       }
       break;
     }
@@ -547,10 +767,17 @@ STDMETHODIMP CTextService::EnumDisplayAttributeInfo(IEnumTfDisplayAttributeInfo*
 void CTextService::EnsureDict() {
   if (m_dict) return;
   const std::string path = FindDictPath();
-  if (path.empty()) return;  // 词库缺失时不崩溃，只是无候选
+  if (path.empty()) {
+    LogDbg("EnsureDict: FindDictPath FAILED (dll dir has no basic_dict.csv)");
+    return;  // 词库缺失时不崩溃，只是无候选
+  }
   auto entries = sw::dict::InMemoryDictionary::LoadFromCsv(path);
+  LogDbg("EnsureDict: loaded %zu entries from %s", entries.size(), path.c_str());
   m_dict = std::make_unique<sw::dict::InMemoryDictionary>(std::move(entries));
   m_candidatesEngine = std::make_unique<sw::candidate::CandidateEngine>(*m_dict);
+  if (!m_freqTracker) {
+    m_freqTracker = std::make_unique<sw::freq::FreqTracker>();  // 自动加载用户词频
+  }
 }
 
 std::string CTextService::FindDictPath() {
@@ -586,7 +813,10 @@ std::string CTextService::FindDictPath() {
 }
 
 void CTextService::RefreshCandidates() {
-  if (!m_candidatesEngine) return;
+  if (!m_candidatesEngine) {
+    LogDbg("RefreshCandidates: engine null (dict not loaded)");
+    return;
+  }
   m_parsed = m_parser.Parse(m_pinyinBuffer);
 
   std::string seq;
@@ -597,10 +827,31 @@ void CTextService::RefreshCandidates() {
   if (seq.empty()) {
     m_candidates.clear();
     m_selectedIndex = 0;
+    m_page = 0;
+    m_totalCandidates = 0;
     return;
   }
-  m_candidates = m_candidatesEngine->Query(seq, 10);
+  // 查全量（上限 1000，覆盖翻页），自己切片 + 记录总数
+  // 动态词频回调：引擎在精确/前缀组内按有效频率排序（用户选过的词逐步提前）
+  sw::candidate::CandidateEngine::FreqFn freqFn = nullptr;
+  if (m_freqTracker) {
+    freqFn = [this](const std::string& word, int baseFreq) {
+      return m_freqTracker->EffectiveFrequency(word, baseFreq);
+    };
+  }
+  auto all = m_candidatesEngine->Query(seq, 1000, 0, freqFn);
+  m_totalCandidates = all.size();
+  const size_t maxPage = (m_totalCandidates + kPageSize - 1) / kPageSize;
+  if (m_page < 0) m_page = 0;
+  if (m_page >= static_cast<int>(maxPage) && maxPage > 0) m_page = static_cast<int>(maxPage) - 1;
+  const size_t start = static_cast<size_t>(m_page) * kPageSize;
+  const size_t end = (start + kPageSize < m_totalCandidates) ? (start + kPageSize)
+                                                             : m_totalCandidates;
+  m_candidates.assign(all.begin() + static_cast<ptrdiff_t>(start),
+                      all.begin() + static_cast<ptrdiff_t>(end));
   m_selectedIndex = 0;
+  LogDbg("RefreshCandidates: seq='%s' -> %zu total, page=%d/%zu, showing %zu", seq.c_str(),
+         m_totalCandidates, m_page, maxPage, m_candidates.size());
 }
 
 void CTextService::RequestEditSession() {
@@ -613,6 +864,22 @@ void CTextService::RequestEditSession() {
                                              &hrSession);
   LogDbg("RequestEditSession(action=%d) -> hr=0x%08X sessionHr=0x%08X", (int)m_editAction, hr,
          hrSession);
+}
+
+// 获取 range 的屏幕矩形（候选窗定位用）。
+// 标准 TSF 方式：ITfContext::GetActiveView -> ITfContextView::GetTextExt(ec, range)
+bool CTextService::GetRangeScreenExt(TfEditCookie ec, ITfRange* pRange, RECT* prc) {
+  if (pRange == nullptr || prc == nullptr) return false;
+  ComPtr<ITfContextView> pView;
+  if (m_context && SUCCEEDED(m_context->GetActiveView(&pView))) {
+    BOOL fClipped = FALSE;
+    if (SUCCEEDED(pView->GetTextExt(ec, pRange, prc, &fClipped))) {
+      if (prc->right > prc->left || prc->bottom > prc->top) {
+        return true;  // 矩形有效
+      }
+    }
+  }
+  return false;
 }
 
 void CTextService::UpdateComposition() {
@@ -632,6 +899,11 @@ void CTextService::CommitSelected(int index) {
     index = 0;
   }
   const sw::Candidate& cand = m_candidates[static_cast<size_t>(index)];
+
+  // 动态词频：记录用户选词
+  if (m_freqTracker) {
+    m_freqTracker->OnSelect(cand.word);
+  }
 
   // 候选词消费部分音节时，剩余音节继续组合
   const int consumed = CountSyllables(cand.pinyin);
@@ -682,7 +954,105 @@ void CTextService::CancelComposition() {
   m_pinyinBuffer.clear();
   m_candidates.clear();
   m_parsed.clear();
+  m_specialMode = SpecialMode::None;
+  m_specialCandidates.clear();
+  m_specialDescs.clear();
   HideCandidateWindow();
+}
+
+// 特殊模式：根据当前模式 + 缓冲刷新候选列表
+void CTextService::UpdateSpecialCandidates() {
+  m_specialCandidates.clear();
+  m_specialDescs.clear();
+  std::string body = m_pinyinBuffer;
+  if (body.empty()) {
+    ShowCandidateWindow();
+    return;
+  }
+  switch (m_specialMode) {
+    case SpecialMode::V: {
+      // body = v + 内容，去掉开头的 v
+      std::string content = body.substr(1);
+      auto results = sw::convert::VConverter::Convert(content);
+      if (results.empty()) {
+        // 未匹配任何转换规则：提示
+        m_specialCandidates.push_back({body, "", 0});
+        m_specialDescs.push_back("V 模式：v+数字/日期/算式=");
+      }
+      for (auto& r : results) {
+        m_specialCandidates.push_back({r.word, "", 0});
+        m_specialDescs.push_back(r.desc);
+      }
+      break;
+    }
+    case SpecialMode::U: {
+      std::string content = body.substr(1);
+      auto results = sw::convert::UConverter::Convert(content);
+      if (results.empty()) {
+        // 拆字未命中：回退到拼音候选查询（u+gongchang -> 工厂/公/工...）
+        if (m_candidatesEngine && !content.empty()) {
+          auto cands = m_candidatesEngine->Query(content, 10, 0);
+          for (auto& c : cands) {
+            m_specialCandidates.push_back({c.word, "", 0});
+            m_specialDescs.push_back("拼音");
+          }
+          if (!m_specialCandidates.empty()) break;
+        }
+        // 仍无候选：提示
+        m_specialCandidates.push_back({body, "", 0});
+        m_specialDescs.push_back("U 模式：u+部首读音/笔画 或 u+拼音");
+      }
+      for (auto& r : results) {
+        m_specialCandidates.push_back({r.word, "", 0});
+        m_specialDescs.push_back(r.desc);
+      }
+      break;
+    }
+    case SpecialMode::Symbol: {
+      // 每个分类作为一行候选，点击上屏该分类的全部符号（MVP 简化）
+      const auto& cats = sw::convert::SymbolCategories();
+      for (const auto& c : cats) {
+        m_specialCandidates.push_back({c.symbols, "", 0});
+        m_specialDescs.push_back(std::string(c.name));
+      }
+      m_specialDescs.push_back("");
+      break;
+    }
+    case SpecialMode::QuickPhrase: {
+      const auto& phrases = sw::convert::QuickPhrases();
+      for (const auto& p : phrases) {
+        m_specialCandidates.push_back({p, "", 0});
+        m_specialDescs.push_back("快捷短语");
+      }
+      break;
+    }
+    default:
+      break;
+  }
+  LogDbg("UpdateSpecialCandidates: mode=%d buffer='%s' -> %zu",
+         static_cast<int>(m_specialMode), m_pinyinBuffer.c_str(), m_specialCandidates.size());
+}
+
+// 特殊模式选词上屏：index=-1 表示上屏原始输入；index>=0 选中候选
+void CTextService::CommitSpecial(int index) {
+  std::wstring text;
+  if (index == -1) {
+    text = Utf8ToWide(m_pinyinBuffer);  // 原文（V/U 模式的原始串）
+  } else if (index >= 0 && index < static_cast<int>(m_specialCandidates.size())) {
+    text = Utf8ToWide(m_specialCandidates[static_cast<size_t>(index)].word);
+  }
+  // 直接插入光标处（无组合，用 InsertText 分支）
+  m_editAction = EditAction::InsertText;
+  m_editText = text;
+  RequestEditSession();
+  m_pinyinBuffer.clear();
+  m_candidates.clear();
+  m_parsed.clear();
+  m_specialMode = SpecialMode::None;
+  m_specialCandidates.clear();
+  m_specialDescs.clear();
+  HideCandidateWindow();
+  LogDbg("CommitSpecial: text len=%zu", text.size());
 }
 
 HRESULT CTextService::StartNewComposition(TfEditCookie ec, ITfRange* pRange) {
@@ -727,15 +1097,41 @@ void CTextService::SetDisplayAttribute(TfEditCookie ec, ITfRange* pRange) {
 }
 
 void CTextService::ShowCandidateWindow() {
+  // 特殊模式：显示特殊候选
+  if (IsSpecialMode()) {
+    if (m_specialCandidates.empty()) {
+      LogDbg("ShowCandidateWindow: special EMPTY, hiding");
+      HideCandidateWindow();
+      return;
+    }
+    // 特殊模式无组合，锚点未更新时用鼠标位置（候选窗跟随光标附近）
+    POINT anchor = m_compAnchor;
+    if (anchor.x == 0 && anchor.y == 0) {
+      GetCursorPos(&anchor);
+    }
+    if (!m_candidateWindow) {
+      m_candidateWindow = std::make_unique<CandidateWindow>();
+      m_candidateWindow->SetSelectCallback([this](int index) { CommitSpecial(index); });
+      LogDbg("ShowCandidateWindow: created CandidateWindow object");
+    }
+    LogDbg("ShowCandidateWindow: special %zu candidates sel=%d anchor=(%d,%d)",
+           m_specialCandidates.size(), m_selectedIndex, anchor.x, anchor.y);
+    m_candidateWindow->Show(m_specialCandidates, m_selectedIndex, anchor, m_specialDescs);
+    return;
+  }
   if (m_candidates.empty()) {
+    LogDbg("ShowCandidateWindow: candidates EMPTY, hiding");
     HideCandidateWindow();
     return;
   }
   if (!m_candidateWindow) {
     m_candidateWindow = std::make_unique<CandidateWindow>();
     m_candidateWindow->SetSelectCallback([this](int index) { CommitSelected(index); });
+    LogDbg("ShowCandidateWindow: created CandidateWindow object");
   }
-  m_candidateWindow->Show(m_candidates, m_selectedIndex);
+  LogDbg("ShowCandidateWindow: showing %zu candidates sel=%d", m_candidates.size(),
+         m_selectedIndex);
+  m_candidateWindow->Show(m_candidates, m_selectedIndex, m_compAnchor);
 }
 
 void CTextService::HideCandidateWindow() {
