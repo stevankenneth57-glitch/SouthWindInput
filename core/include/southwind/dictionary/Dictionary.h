@@ -25,4 +25,9 @@ class Dictionary {
   virtual std::vector<WordEntry> LookupPrefix(const std::string& syllable_prefix) const = 0;
 };
 
+// 二进制序列化工具（加速启动加载：73万词 CSV 解析 ~6s，bin 读取 <200ms）
+// 格式：magic "SWD1" + u32 词条数 + 每词条 [u32 word_len][word][u32 py_len][py][i32 freq][u8 type_len][type]
+bool SaveBinary(const std::vector<WordEntry>& entries, const std::string& path);
+std::vector<WordEntry> LoadBinary(const std::string& path);
+
 }  // namespace sw::dict

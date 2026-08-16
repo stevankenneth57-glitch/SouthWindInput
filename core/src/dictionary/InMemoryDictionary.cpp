@@ -1,6 +1,8 @@
 #include "southwind/dictionary/InMemoryDictionary.h"
 
+#include <cstdint>
 #include <cstdlib>
+#include <cstring>
 #include <fstream>
 #include <sstream>
 
@@ -17,9 +19,73 @@ std::vector<std::string> Split(const std::string& s, char delim) {
   return parts;
 }
 
+constexpr char kMagic[4] = {'S', 'W', 'D', '1'};
+
+void WriteU32(std::ostream& os, uint32_t v) { os.write(reinterpret_cast<const char*>(&v), 4); }
+void WriteI32(std::ostream& os, int32_t v) { os.write(reinterpret_cast<const char*>(&v), 4); }
+void WriteU8(std::ostream& os, uint8_t v) { os.write(reinterpret_cast<const char*>(&v), 1); }
+bool ReadU32(std::istream& is, uint32_t& v) {
+  return static_cast<bool>(is.read(reinterpret_cast<char*>(&v), 4));
+}
+bool ReadI32(std::istream& is, int32_t& v) {
+  return static_cast<bool>(is.read(reinterpret_cast<char*>(&v), 4));
+}
+bool ReadU8(std::istream& is, uint8_t& v) {
+  return static_cast<bool>(is.read(reinterpret_cast<char*>(&v), 1));
+}
+
+void WriteStr(std::ostream& os, const std::string& s) {
+  WriteU32(os, static_cast<uint32_t>(s.size()));
+  os.write(s.data(), static_cast<std::streamsize>(s.size()));
+}
+bool ReadStr(std::istream& is, std::string& s) {
+  uint32_t n = 0;
+  if (!ReadU32(is, n) || n > 4096) return false;
+  s.resize(n);
+  return static_cast<bool>(is.read(&s[0], static_cast<std::streamsize>(n)));
+}
+
 }  // namespace
 
+bool SaveBinary(const std::vector<WordEntry>& entries, const std::string& path) {
+  std::ofstream os(path, std::ios::binary | std::ios::trunc);
+  if (!os) return false;
+  os.write(kMagic, 4);
+  WriteU32(os, static_cast<uint32_t>(entries.size()));
+  for (const auto& e : entries) {
+    WriteStr(os, e.word);
+    WriteStr(os, e.pinyin);
+    WriteI32(os, e.frequency);
+    WriteStr(os, e.type);
+  }
+  return static_cast<bool>(os);
+}
+
+std::vector<WordEntry> LoadBinary(const std::string& path) {
+  std::vector<WordEntry> out;
+  std::ifstream is(path, std::ios::binary);
+  if (!is) return out;
+  char magic[4] = {};
+  is.read(magic, 4);
+  if (std::memcmp(magic, kMagic, 4) != 0) return out;
+  uint32_t count = 0;
+  if (!ReadU32(is, count) || count > 5000000) return out;
+  out.reserve(count);
+  for (uint32_t i = 0; i < count; ++i) {
+    WordEntry e;
+    if (!ReadStr(is, e.word) || !ReadStr(is, e.pinyin)) return {};
+    int32_t freq = 0;
+    if (!ReadI32(is, freq)) return {};
+    e.frequency = freq;
+    if (!ReadStr(is, e.type)) return {};
+    out.push_back(std::move(e));
+  }
+  return out;
+}
+
 InMemoryDictionary::InMemoryDictionary(std::vector<WordEntry> entries) {
+  // 预分配容量避免 rehash（73 万词条，rehash 是大头）
+  exact_.reserve(entries.size() * 2);
   for (auto& e : entries) {
     exact_[e.pinyin].push_back(std::move(e));
   }

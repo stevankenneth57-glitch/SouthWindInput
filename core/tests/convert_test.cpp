@@ -1,5 +1,8 @@
 #include <gtest/gtest.h>
 
+#include <chrono>
+#include <string>
+
 #include "southwind/convert/UConverter.h"
 #include "southwind/convert/VConverter.h"
 #include "southwind/freq/FreqTracker.h"
@@ -112,22 +115,41 @@ TEST(Phrases, NonEmpty) {
 
 // ---- 动态词频 ----
 
+namespace {
+std::string TestFreqPath() {
+  // 每次测试用独立临时路径，避免共享 DefaultPath 文件污染
+  return "test_user_freq_" + std::to_string(static_cast<unsigned long long>(
+                                 std::chrono::high_resolution_clock::now()
+                                     .time_since_epoch()
+                                     .count())) +
+         ".json";
+}
+}  // namespace
+
 TEST(FreqTracker, Effective) {
-  sw::freq::FreqTracker ft;
+  sw::freq::FreqTracker ft(TestFreqPath());
   EXPECT_EQ(ft.UserFrequency("测试"), 0);
-  ft.OnSelect("测试");
-  ft.OnSelect("测试");
+  ft.OnSelect("测试", "ce shi");
+  ft.OnSelect("测试", "ce shi");
   EXPECT_EQ(ft.UserFrequency("测试"), 2);
   EXPECT_EQ(ft.EffectiveFrequency("测试", 500), 500 + 2 * 50);
 }
 
+TEST(FreqTracker, UserWordCompose) {
+  sw::freq::FreqTracker ft(TestFreqPath());
+  // 连续上屏「内网」+「通」-> 自造词「内网通」
+  ft.OnSelect("内网", "nei wang");
+  ft.OnSelect("通", "tong");
+  const auto& uw = ft.UserWords();
+  bool found = false;
+  for (const auto& w : uw) {
+    if (w.word == "内网通" && w.pinyin == "nei wang tong") found = true;
+  }
+  EXPECT_TRUE(found);
+}
+
 TEST(FreqTracker, PersistRoundtrip) {
-  // 用独立实例避免共享 DefaultPath 文件污染其他测试
-  // 构造会 Load，析构若 dirty 会 Save；这里先 Save 再 Load 验证
-  sw::freq::FreqTracker ft;
-  // 清理该词的历史记录：直接 Save 一个空状态不可行（API 无清空），
-  // 因此本测试只验证「OnSelect 后 UserFrequency 递增」这一核心行为，
-  // 持久化文件读写由真实环境日志验证。
-  ft.OnSelect("你好");
+  sw::freq::FreqTracker ft(TestFreqPath());
+  ft.OnSelect("你好", "ni hao");
   EXPECT_GE(ft.UserFrequency("你好"), 1);
 }

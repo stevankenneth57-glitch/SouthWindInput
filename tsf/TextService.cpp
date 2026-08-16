@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <cctype>
+#include <chrono>
 #include <cwchar>
 
 namespace {
@@ -786,13 +787,31 @@ STDMETHODIMP CTextService::EnumDisplayAttributeInfo(IEnumTfDisplayAttributeInfo*
 
 void CTextService::EnsureDict() {
   if (m_dict) return;
-  const std::string path = FindDictPath();
-  if (path.empty()) {
+  const std::string csvPath = FindDictPath();
+  if (csvPath.empty()) {
     LogDbg("EnsureDict: FindDictPath FAILED (dll dir has no basic_dict.csv)");
     return;  // 词库缺失时不崩溃，只是无候选
   }
-  auto entries = sw::dict::InMemoryDictionary::LoadFromCsv(path);
-  LogDbg("EnsureDict: loaded %zu entries from %s", entries.size(), path.c_str());
+  // 优先加载二进制缓存（73万词 CSV 解析 ~6s，bin 读取 <200ms）
+  std::string binPath = csvPath;
+  if (binPath.size() > 4 && binPath.compare(binPath.size() - 4, 4, ".csv") == 0) {
+    binPath.replace(binPath.size() - 4, 4, ".bin");
+  }
+  auto entries = sw::dict::LoadBinary(binPath);
+  if (entries.empty()) {
+    // bin 不存在或损坏：解析 CSV 并生成 bin
+    auto t0 = std::chrono::steady_clock::now();
+    entries = sw::dict::InMemoryDictionary::LoadFromCsv(csvPath);
+    auto t1 = std::chrono::steady_clock::now();
+    sw::dict::SaveBinary(entries, binPath);
+    auto t2 = std::chrono::steady_clock::now();
+    LogDbg("EnsureDict: CSV parsed %zu entries (%.0fms), bin saved (%.0fms)",
+           entries.size(),
+           std::chrono::duration<double, std::milli>(t1 - t0).count(),
+           std::chrono::duration<double, std::milli>(t2 - t1).count());
+  } else {
+    LogDbg("EnsureDict: loaded %zu entries from %s", entries.size(), binPath.c_str());
+  }
   m_dict = std::make_unique<sw::dict::InMemoryDictionary>(std::move(entries));
   m_candidatesEngine = std::make_unique<sw::candidate::CandidateEngine>(*m_dict);
   if (!m_freqTracker) {
@@ -864,6 +883,35 @@ void CTextService::RefreshCandidates() {
     };
   }
   auto all = m_candidatesEngine->Query(seq, 1000, 0, freqFn);
+  // 自造词合并：用户组合过的词优先（内网+通 -> 内网通）
+  if (m_freqTracker && !m_freqTracker->UserWords().empty()) {
+    std::vector<sw::Candidate> merged;
+    merged.reserve(all.size() + 16);
+    for (const auto& uw : m_freqTracker->UserWords()) {
+      // 拼音完全匹配或作为前缀匹配（"nei wang tong" 匹配 seq）
+      const bool a = uw.pinyin.size() >= seq.size() &&
+                     uw.pinyin.compare(0, seq.size(), seq) == 0;
+      const bool b = seq.size() >= uw.pinyin.size() &&
+                     seq.compare(0, uw.pinyin.size(), uw.pinyin) == 0;
+      if ((a || b) && uw.freq > 0) {
+        merged.push_back({uw.word, uw.pinyin, 900 + uw.freq});  // 自造词高权重
+      }
+    }
+    // 去重后拼接基础候选
+    for (auto& c : all) {
+      bool dup = false;
+      for (auto& m : merged) {
+        if (m.word == c.word) {
+          dup = true;
+          break;
+        }
+      }
+      if (!dup) merged.push_back(std::move(c));
+    }
+    all = std::move(merged);
+  }
+  LogDbg("RefreshCandidates: merged top=%s/%s/%s", all.size() > 0 ? all[0].word.c_str() : "-",
+         all.size() > 1 ? all[1].word.c_str() : "-", all.size() > 2 ? all[2].word.c_str() : "-");
   m_totalCandidates = all.size();
   const size_t maxPage = (m_totalCandidates + kPageSize - 1) / kPageSize;
   if (m_page < 0) m_page = 0;
@@ -924,9 +972,9 @@ void CTextService::CommitSelected(int index) {
   }
   const sw::Candidate& cand = m_candidates[static_cast<size_t>(index)];
 
-  // 动态词频：记录用户选词
+  // 动态词频：记录用户选词（含拼音，供自造词拼接）
   if (m_freqTracker) {
-    m_freqTracker->OnSelect(cand.word);
+    m_freqTracker->OnSelect(cand.word, cand.pinyin);
   }
 
   // 候选词消费部分音节时，剩余音节继续组合

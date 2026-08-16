@@ -5,6 +5,7 @@
 // 否则组合提交后文本无处落盘（探针验证：无存储时 EndComposition 后全文为空）。
 #include <windows.h>
 #include <msctf.h>
+#include <shlobj.h>
 #include <TextStor.h>
 
 #include <wrl/client.h>
@@ -292,6 +293,14 @@ std::wstring StoreText(const CTestTextStore& store) {
 int wmain() {
   // 模拟测试：不创建真实候选窗（SW_SIM_TEST=1）
   SetEnvironmentVariableW(L"SW_SIM_TEST", L"1");
+  // 清理用户词频文件，保证测试确定性（不残留上次运行的自造词/词频）
+  {
+    wchar_t buf[MAX_PATH] = {};
+    if (SUCCEEDED(SHGetFolderPathW(nullptr, CSIDL_APPDATA, nullptr, SHGFP_TYPE_CURRENT, buf))) {
+      std::wstring f = std::wstring(buf) + L"\\SouthWindInput\\user_freq.json";
+      DeleteFileW(f.c_str());
+    }
+  }
 
   int failures = 0;
   const auto check = [&failures](const wchar_t* name, bool ok) {
