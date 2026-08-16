@@ -5,6 +5,7 @@
 #include <cstdlib>
 #include <cstring>
 #include <fstream>
+#include <memory>
 #include <sstream>
 
 namespace sw::dict {
@@ -49,11 +50,18 @@ bool ReadStr(std::istream& is, std::string& s) {
 }  // namespace
 
 bool SaveBinary(const std::vector<WordEntry>& entries, const std::string& path) {
+  // 保存前按 pinyin 排序（LoadBinary 后直接可用，无需再排序/建索引）
+  std::vector<WordEntry> sorted = entries;
+  std::stable_sort(sorted.begin(), sorted.end(),
+                   [](const WordEntry& a, const WordEntry& b) {
+                     if (a.pinyin != b.pinyin) return a.pinyin < b.pinyin;
+                     return a.frequency > b.frequency;
+                   });
   std::ofstream os(path, std::ios::binary | std::ios::trunc);
   if (!os) return false;
   os.write(kMagic, 4);
-  WriteU32(os, static_cast<uint32_t>(entries.size()));
-  for (const auto& e : entries) {
+  WriteU32(os, static_cast<uint32_t>(sorted.size()));
+  for (const auto& e : sorted) {
     WriteStr(os, e.word);
     WriteStr(os, e.pinyin);
     WriteI32(os, e.frequency);
@@ -84,23 +92,32 @@ std::vector<WordEntry> LoadBinary(const std::string& path) {
   return out;
 }
 
-InMemoryDictionary::InMemoryDictionary(std::vector<WordEntry> entries) {
-  // 预分配容量避免 rehash（73 万词条，rehash 是大头）
-  exact_.reserve(entries.size() * 2);
-  first_syl_keys_.reserve(1024);
-  for (auto& e : entries) {
-    exact_[e.pinyin].push_back(std::move(e));
-  }
-  // 构建首音节索引
-  for (const auto& [key, vec] : exact_) {
-    const auto sp = key.find(' ');
-    const std::string first = (sp == std::string::npos) ? key : key.substr(0, sp);
-    first_syl_keys_[first].push_back(key);
+InMemoryDictionary::InMemoryDictionary(std::vector<WordEntry> entries)
+    : InMemoryDictionary(std::move(entries), false) {}
+
+InMemoryDictionary::InMemoryDictionary(const std::string& csv_path)
+    : InMemoryDictionary(LoadFromCsv(csv_path), false) {}
+
+std::unique_ptr<InMemoryDictionary> InMemoryDictionary::FromSorted(
+    std::vector<WordEntry> entries) {
+  return std::unique_ptr<InMemoryDictionary>(
+      new InMemoryDictionary(std::move(entries), true));
+}
+
+InMemoryDictionary::InMemoryDictionary(std::vector<WordEntry> entries, bool already_sorted)
+    : sorted_(std::move(entries)) {
+  if (!already_sorted) {
+    Sort();
   }
 }
 
-InMemoryDictionary::InMemoryDictionary(const std::string& csv_path)
-    : InMemoryDictionary(LoadFromCsv(csv_path)) {}
+void InMemoryDictionary::Sort() {
+  std::stable_sort(sorted_.begin(), sorted_.end(),
+                   [](const WordEntry& a, const WordEntry& b) {
+                     if (a.pinyin != b.pinyin) return a.pinyin < b.pinyin;
+                     return a.frequency > b.frequency;
+                   });
+}
 
 std::vector<WordEntry> InMemoryDictionary::LoadFromCsv(const std::string& path) {
   std::vector<WordEntry> entries;
@@ -128,31 +145,39 @@ std::vector<WordEntry> InMemoryDictionary::LoadFromCsv(const std::string& path) 
 }
 
 std::vector<WordEntry> InMemoryDictionary::Lookup(const std::string& syllable_seq) const {
-  auto it = exact_.find(syllable_seq);
-  return it == exact_.end() ? std::vector<WordEntry>{} : it->second;
+  // 二分查找：sorted_ 按 pinyin 升序，同一 pinyin 连续
+  const auto cmp = [](const WordEntry& e, const std::string& key) { return e.pinyin < key; };
+  auto lo = std::lower_bound(sorted_.begin(), sorted_.end(), syllable_seq, cmp);
+  if (lo == sorted_.end() || lo->pinyin != syllable_seq) {
+    return {};
+  }
+  std::vector<WordEntry> out;
+  for (auto it = lo; it != sorted_.end() && it->pinyin == syllable_seq; ++it) {
+    out.push_back(*it);
+  }
+  return out;
 }
 
 std::vector<WordEntry> InMemoryDictionary::LookupPrefix(const std::string& syllable_prefix,
                                                         size_t limit) const {
   std::vector<WordEntry> out;
-  // 只遍历同首音节的 key（二级索引），避免全表扫描
-  const auto sp = syllable_prefix.find(' ');
-  const std::string first = (sp == std::string::npos) ? syllable_prefix
-                                                      : syllable_prefix.substr(0, sp);
-  auto it = first_syl_keys_.find(first);
-  if (it == first_syl_keys_.end()) return out;
-  for (const auto& key : it->second) {
+  // 二分定位第一个 pinyin >= prefix 的词条，然后向后遍历直到不再以 prefix 开头
+  const auto cmp = [](const WordEntry& e, const std::string& key) { return e.pinyin < key; };
+  auto it = std::lower_bound(sorted_.begin(), sorted_.end(), syllable_prefix, cmp);
+  for (; it != sorted_.end(); ++it) {
+    const std::string& key = it->pinyin;
     // 音节边界感知：key == prefix，或 key 以 "prefix "（完整音节后跟空格）开头
     if (key.size() >= syllable_prefix.size() &&
         key.compare(0, syllable_prefix.size(), syllable_prefix) == 0 &&
         (key.size() == syllable_prefix.size() || key[syllable_prefix.size()] == ' ')) {
-      auto eit = exact_.find(key);
-      if (eit != exact_.end()) {
-        out.insert(out.end(), eit->second.begin(), eit->second.end());
-      }
+      out.push_back(*it);
+    } else if (key.size() >= syllable_prefix.size() &&
+               key.compare(0, syllable_prefix.size(), syllable_prefix) > 0) {
+      // 已越过 prefix 区间（key > prefix 且不再以 prefix 开头）
+      break;
     }
   }
-  // 按词频降序取 top（partial_sort 只排前 limit 个）
+  // 按词频降序取 top（避免字典序截断把高频词挤掉）
   if (limit > 0 && out.size() > limit) {
     std::partial_sort(out.begin(), out.begin() + static_cast<ptrdiff_t>(limit), out.end(),
                       [](const WordEntry& a, const WordEntry& b) {

@@ -132,7 +132,7 @@ TEST(FreqTracker, Effective) {
   ft.OnSelect("测试", "ce shi");
   ft.OnSelect("测试", "ce shi");
   EXPECT_EQ(ft.UserFrequency("测试"), 2);
-  EXPECT_EQ(ft.EffectiveFrequency("测试", 500), 500 + 2 * 50);
+  EXPECT_EQ(ft.EffectiveFrequency("测试", 500), 500 + 2 * 200);
 }
 
 TEST(FreqTracker, UserWordCompose) {

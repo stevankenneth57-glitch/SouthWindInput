@@ -1,18 +1,25 @@
 #pragma once
 
+#include <memory>
 #include <string>
-#include <unordered_map>
+#include <utility>
 #include <vector>
 
 #include "southwind/dictionary/Dictionary.h"
 
 namespace sw::dict {
 
-// 内存词库（MVP 实现；Phase 2 以 SqliteDictionary 替换）
+// 内存词库：排序数组 + 二分查找（加载快，无需哈希表构建）
+// - entries_ 按 (pinyin, word) 排序，Lookup 用 lower_bound
+// - 同一 pinyin 的词条连续存放
 class InMemoryDictionary : public Dictionary {
  public:
+  // 通用构造：内部排序（用于 CSV/测试）
   explicit InMemoryDictionary(std::vector<WordEntry> entries);
   explicit InMemoryDictionary(const std::string& csv_path);
+
+  // 从已排序的 entries 构造（bin 加载路径，跳过排序）
+  static std::unique_ptr<InMemoryDictionary> FromSorted(std::vector<WordEntry> entries);
 
   std::vector<WordEntry> Lookup(const std::string& syllable_seq) const override;
   // 前缀匹配：pinyin 以 syllable_prefix 开头（按音节边界）
@@ -24,9 +31,11 @@ class InMemoryDictionary : public Dictionary {
   static std::vector<WordEntry> LoadFromCsv(const std::string& path);
 
  private:
-  std::unordered_map<std::string, std::vector<WordEntry>> exact_;  // 音节串 -> 词条
-  // 首音节索引：首音节 -> 该首音节下的 key 列表（LookupPrefix 加速，避免全表扫描）
-  std::unordered_map<std::string, std::vector<std::string>> first_syl_keys_;
+  InMemoryDictionary(std::vector<WordEntry> entries, bool already_sorted);
+  void Sort();
+
+  // 按 pinyin 升序排序的词条（同 pinyin 内按词频降序）
+  std::vector<WordEntry> sorted_;
 };
 
 }  // namespace sw::dict

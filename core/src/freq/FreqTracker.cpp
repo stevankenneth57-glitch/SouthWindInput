@@ -109,7 +109,8 @@ int FreqTracker::UserFrequency(const std::string& word) const {
 }
 
 int FreqTracker::EffectiveFrequency(const std::string& word, int baseFreq) const {
-  return baseFreq + UserFrequency(word) * 50;  // 每次选词 +50 权重
+  // 每次选词 +200 权重：选 3 次即可超过大部分常用词，使用越多越靠前
+  return baseFreq + UserFrequency(word) * 200;
 }
 
 void FreqTracker::Save() {

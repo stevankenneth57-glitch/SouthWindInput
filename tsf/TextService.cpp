@@ -266,6 +266,20 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
     m_bShiftAlone = false;
   }
 
+  // CapsLock 开启 = 英文大写模式（搜狗/微软拼音行为）：字母直通为大写
+  const bool capsLock = (GetKeyState(VK_CAPITAL) & 1) != 0;
+  if (capsLock && key >= 'A' && key <= 'Z') {
+    *pfEaten = TRUE;
+    // 直通大写字母：直接提交当前字符（不组合）
+    if (m_context) {
+      std::wstring ch(1, static_cast<wchar_t>(key));
+      m_editAction = EditAction::InsertText;
+      m_editText = ch;
+      RequestEditSession();
+    }
+    return S_OK;
+  }
+
   // 英文模式：全部直通
   if (!m_chineseMode) {
     return S_OK;
@@ -809,10 +823,13 @@ void CTextService::EnsureDict() {
            entries.size(),
            std::chrono::duration<double, std::milli>(t1 - t0).count(),
            std::chrono::duration<double, std::milli>(t2 - t1).count());
+    // CSV 解析后构造会排序（FromSorted 的 already_sorted=false 路径）
+    m_dict = std::make_unique<sw::dict::InMemoryDictionary>(std::move(entries));
   } else {
     LogDbg("EnsureDict: loaded %zu entries from %s", entries.size(), binPath.c_str());
+    // bin 已排序，跳过排序直接构造
+    m_dict = sw::dict::InMemoryDictionary::FromSorted(std::move(entries));
   }
-  m_dict = std::make_unique<sw::dict::InMemoryDictionary>(std::move(entries));
   m_candidatesEngine = std::make_unique<sw::candidate::CandidateEngine>(*m_dict);
   if (!m_freqTracker) {
     m_freqTracker = std::make_unique<sw::freq::FreqTracker>();  // 自动加载用户词频

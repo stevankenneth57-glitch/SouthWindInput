@@ -40,6 +40,11 @@ std::vector<Candidate> CandidateEngine::Query(const std::string& syllable_seq, s
   //    判断是否以 seq（作为字符串前缀）开头。limit=100 足够翻页（10 页）。
   if (!syllable_seq.empty()) {
     auto prefix = dict_.LookupPrefix(FirstSyllable(syllable_seq), 100);
+    // 按有效频率降序（只排 100 条，成本低）
+    std::stable_sort(prefix.begin(), prefix.end(),
+                     [&](const dict::WordEntry& a, const dict::WordEntry& b) {
+                       return effFreq(a.word, a.frequency) > effFreq(b.word, b.frequency);
+                     });
     for (const auto& e : prefix) {
       // e.pinyin 是完整拼音串（如 "ni hao"）。匹配条件：
       //  a) e.pinyin 以 syllable_seq 开头（"yi b" 匹配 "yi ban"）
