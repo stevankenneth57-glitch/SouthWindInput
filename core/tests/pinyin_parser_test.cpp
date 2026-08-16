@@ -65,24 +65,22 @@ TEST(PinyinParser, AmbiguityFlag) {
   EXPECT_TRUE(seg[0].ambiguous);
 }
 
-// v = ü：j/q/x/y 后的 v 归一化为 u（词库 qu/ju/xu/yu 写法）
-TEST(PinyinParser, VAsUeAfterJQX) {
+// v = u/ü 通用（搜狗模糊音式）：非首位 v 统一归一化为 u
+TEST(PinyinParser, VUnifiedToU) {
   PinyinParser p;
-  EXPECT_EQ(p.Parse("qv")[0].raw, "qu");    // 去
-  EXPECT_EQ(p.Parse("jv")[0].raw, "ju");    // 居
-  EXPECT_EQ(p.Parse("xv")[0].raw, "xu");    // 需
-  EXPECT_EQ(p.Parse("yve")[0].raw, "yue");  // 约（v→u，üe 在 y 后写 ue）
-  EXPECT_EQ(p.Parse("jue")[0].raw, "jue");  // 已标准写法不受影响
-}
-
-// v = ü：l/n 后的 ue 归一化为 ve（词库 lve/nve 写法）
-TEST(PinyinParser, UEAsVAfterLN) {
-  PinyinParser p;
-  EXPECT_EQ(p.Parse("lue")[0].raw, "lve");  // 略
-  EXPECT_EQ(p.Parse("nue")[0].raw, "nve");  // 虐
-  EXPECT_EQ(p.Parse("lv")[0].raw, "lv");    // 绿（v 写法直接保留）
-  EXPECT_EQ(p.Parse("lu")[0].raw, "lu");    // 路（非 ü 不误伤）
-  EXPECT_EQ(p.Parse("nu")[0].raw, "nu");    // 怒
+  EXPECT_EQ(p.Parse("lv")[0].raw, "lu");     // 绿（lü）与路（lu）通用
+  EXPECT_EQ(p.Parse("nv")[0].raw, "nu");     // 女（nü）与努（nu）通用
+  EXPECT_EQ(p.Parse("qv")[0].raw, "qu");     // 去
+  EXPECT_EQ(p.Parse("jv")[0].raw, "ju");     // 居
+  EXPECT_EQ(p.Parse("xv")[0].raw, "xu");     // 需
+  EXPECT_EQ(p.Parse("lve")[0].raw, "lue");   // 略（lüe）
+  EXPECT_EQ(p.Parse("nve")[0].raw, "nue");   // 虐（nüe）
+  EXPECT_EQ(p.Parse("yve")[0].raw, "yue");   // 约
+  EXPECT_EQ(p.Parse("lu")[0].raw, "lu");     // 标准写法不受影响
+  auto nvhai = p.Parse("nvhai");             // 女孩：nv→nu 后切 [nu][hai]
+  ASSERT_EQ(nvhai.size(), 2u);
+  EXPECT_EQ(nvhai[0].raw, "nu");
+  EXPECT_EQ(nvhai[1].raw, "hai");
 }
 
 // v = ü：首位 v 是 V 模式触发键，绝不归一化

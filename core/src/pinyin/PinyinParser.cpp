@@ -42,18 +42,14 @@ bool PinyinParser::CanSplitIntoTwo(const std::string& syllable) {
 std::vector<PinyinSyllable> PinyinParser::Parse(const std::string& raw) const {
   std::vector<PinyinSyllable> result;
 
-  // v = ü 替代键（搜狗式）：把输入归一化到词库拼音写法
-  // - j/q/x/y 后的 v → u（词库 qu/ju/xu/yu 写法）：qv→qu（去）、jv→ju（居）、xv→xu（需）、yve→yue（约）
-  // - l/n 后的 ue → ve（词库 lve/nve 写法）：lue→lve（略）、nue→nve（虐）
+  // v = u/ü 通用键（搜狗模糊音式）：非首位 v 统一归一化为 u。
+  // lv→lu（绿/路通用）、nv→nu（女/努）、qv→qu（去）、lve→lue（略）、jv→ju…
+  // 词库 pinyin 已统一为 u 写法（v 音节归零），输入侧做同样归一化即可双向通用。
   // 首位 v 是 V 模式触发键，保持不动（i 从 1 开始）
   std::string s = raw;
   for (size_t i = 1; i < s.size(); ++i) {
-    const char prev = s[i - 1];
-    if (s[i] == 'v' && (prev == 'j' || prev == 'q' || prev == 'x' || prev == 'y')) {
+    if (s[i] == 'v') {
       s[i] = 'u';
-    } else if (s[i] == 'u' && (prev == 'l' || prev == 'n') && i + 1 < s.size() &&
-               s[i + 1] == 'e') {
-      s[i] = 'v';
     }
   }
 
