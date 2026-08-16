@@ -38,6 +38,44 @@ void LogDbg(const char* fmt, ...) {
 
 namespace {
 
+// 中文标点映射（搜狗习惯，2026-08-16 实测确认：，。？！‘’《》【】…）
+// 返回 nullptr = 非标点键。引号按配对状态输出（' → ‘ 下次 ’）
+const wchar_t* ChinesePunctFor(UINT key, bool shift, bool& quoteSingle, bool& quoteDouble) {
+  switch (key) {
+    case VK_OEM_COMMA:   return shift ? L"《" : L"，";
+    case VK_OEM_PERIOD:  return shift ? L"》" : L"。";
+    case VK_OEM_1:       return shift ? L"：" : L"；";
+    case VK_OEM_2:       return L"？";  // / 与 Shift+/ 都出 ？
+    case VK_OEM_3:       return L"～";  // ` 与 ~
+    case VK_OEM_4:       return shift ? L"｛" : L"【";
+    case VK_OEM_5:       return L"／";  // \ 与 |
+    case VK_OEM_6:       return shift ? L"｝" : L"】";
+    case VK_OEM_7:  // ' 与 "（引号配对）
+      if (shift) {
+        quoteDouble = !quoteDouble;
+        return quoteDouble ? L"“" : L"”";
+      }
+      quoteSingle = !quoteSingle;
+      return quoteSingle ? L"‘" : L"’";
+    case VK_OEM_MINUS:   return shift ? L"＿" : L"－";
+    case VK_OEM_PLUS:    return shift ? L"＋" : L"＝";
+    case '1':            return shift ? L"！" : nullptr;
+    case '9':            return shift ? L"（" : nullptr;
+    case '0':            return shift ? L"）" : nullptr;
+    default:             return nullptr;
+  }
+}
+
+// 判断是否为候选窗翻页键（组合中才有效；未组合时 + - 是标点）
+bool IsPageKey(UINT key) {
+  return key == VK_NEXT || key == VK_PRIOR || key == VK_OEM_PLUS ||
+         key == VK_OEM_MINUS || key == VK_ADD || key == VK_SUBTRACT;
+}
+
+}  // namespace
+
+namespace {
+
 // 组合 sink：StartComposition 要求非空（本 SDK 传 NULL 返回 E_INVALIDARG）
 // 应用主动终止组合时收到回调，通知服务清理状态
 class CSouthWindCompSink : public ITfCompositionSink {
@@ -320,6 +358,17 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
       RefreshCandidates();
       UpdateComposition();
       ShowCandidateWindow();
+      return S_OK;
+    }
+    // 中文标点（搜狗习惯）：中文模式 + 未组合 + 标点键 → 输出中文标点
+    const bool shiftDown = (GetKeyState(VK_SHIFT) & 0x8000) != 0;
+    const wchar_t* punct =
+        ChinesePunctFor(key, shiftDown, m_quoteSingleOpen, m_quoteDoubleOpen);
+    if (punct != nullptr) {
+      *pfEaten = TRUE;
+      m_editAction = EditAction::InsertText;
+      m_editText = punct;
+      RequestEditSession();
       return S_OK;
     }
     return S_OK;
@@ -948,6 +997,31 @@ void CTextService::RefreshCandidates() {
     };
   }
   auto all = m_candidatesEngine->Query(seq, 1000, 0, freqFn);
+  // 中英混输（搜狗习惯）：nihaoabc → 你好ABC
+  // 全拼无结果时，从尾部剥离连续英文字母（>=2），前段拼音重新查询，英文转大写拼进候选
+  if (all.empty() && !m_pinyinBuffer.empty()) {
+    const std::string py = m_pinyinBuffer;
+    size_t cut = py.size();
+    while (cut > 0 && py[cut - 1] >= 'a' && py[cut - 1] <= 'z') --cut;
+    if (cut > 0 && py.size() - cut >= 2) {
+      const std::string head = py.substr(0, cut);
+      const std::string tail = py.substr(cut);
+      const auto parsed2 = m_parser.Parse(head);
+      std::string seq2;
+      for (size_t i = 0; i < parsed2.size(); ++i) {
+        if (i > 0) seq2 += ' ';
+        seq2 += parsed2[i].raw;
+      }
+      auto all2 = m_candidatesEngine->Query(seq2, 1000, 0, freqFn);
+      if (!all2.empty()) {
+        std::string tailUp;
+        for (char c : tail) tailUp += static_cast<char>(toupper(static_cast<unsigned char>(c)));
+        for (auto& c : all2) c.word += tailUp;  // 你好 + ABC
+        all = std::move(all2);
+        LogDbg("ChineseEnglishMix: '%s' -> '%s'+'%s'", py.c_str(), head.c_str(), tailUp.c_str());
+      }
+    }
+  }
   // 自造词合并：用户组合过的词优先（内网+通 -> 内网通）
   if (m_freqTracker && !m_freqTracker->UserWords().empty()) {
     std::vector<sw::Candidate> merged;

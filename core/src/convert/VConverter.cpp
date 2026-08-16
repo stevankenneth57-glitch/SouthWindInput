@@ -94,6 +94,72 @@ std::string IntToUpperCn(long long n) {
   return out;
 }
 
+// 口语数字（搜狗 V 模式默认格式）：12 → 一十二、123 → 一百二十三、105 → 一百零五
+std::string IntToSpokenCn(long long n) {
+  if (n == 0) return "零";
+  if (n < 0) return "负" + IntToSpokenCn(-n);
+  const char* kBig[] = {"", "万", "亿"};
+  const char* kSmall[] = {"", "十", "百", "千"};
+  std::vector<int> segs;
+  long long v = n;
+  while (v > 0) {
+    segs.push_back(static_cast<int>(v % 10000));
+    v /= 10000;
+  }
+  auto segToCn = [&](int x) -> std::string {
+    if (x == 0) return "";
+    std::string s = std::to_string(x);
+    while (s.size() < 4) s = "0" + s;
+    std::string out;
+    bool zero = false;
+    for (int i = 0; i < 4; ++i) {
+      const int d = s[i] - '0';
+      if (d == 0) {
+        zero = true;
+      } else {
+        if (zero && !out.empty()) out += "零";
+        zero = false;
+        out += kLowerDigits[d];
+        out += kSmall[3 - i];
+      }
+    }
+    return out;
+  };
+  std::string out;
+  for (int i = static_cast<int>(segs.size()) - 1; i >= 0; --i) {
+    const std::string seg = segToCn(segs[i]);
+    if (seg.empty()) {
+      const bool endsZero = out.size() >= 3 && out.compare(out.size() - 3, 3, "零") == 0;
+      if (!out.empty() && !endsZero) out += "零";
+      continue;
+    }
+    const bool needsZero = i < static_cast<int>(segs.size()) - 1 && segs[i] < 1000 &&
+                           !out.empty();
+    const bool endsZero2 = out.size() >= 3 && out.compare(out.size() - 3, 3, "零") == 0;
+    if (needsZero && !endsZero2) out += "零";
+    out += seg;
+    out += kBig[i];
+  }
+  while (out.size() >= 3 && out.compare(out.size() - 3, 3, "零") == 0) {
+    out.resize(out.size() - 3);
+  }
+  if (out.empty()) return "零";
+  return out;
+}
+
+// 星期计算（蔡勒公式，0=周日）
+int WeekdayOf(int y, int m, int d) {
+  if (m < 3) {
+    m += 12;
+    --y;
+  }
+  const int c = y / 100;
+  const int yy = y % 100;
+  int w = (yy + yy / 4 + c / 4 - 2 * c + 26 * (m + 1) / 10 + d - 1) % 7;
+  w = (w % 7 + 7) % 7;
+  return w;
+}
+
 // 简单四则运算解析（只支持 + - * / 和括号，从左到右 + 优先级）
 // 返回是否成功
 bool EvalExpr(const std::string& expr, double& result) {
@@ -224,6 +290,31 @@ std::string VConverter::MoneyToUpperCn(double v) {
   return out;
 }
 
+// 口语金额（搜狗 V 模式默认第一候选）：12.5 → 一十二元五角
+std::string VConverter::MoneyToSpokenCn(double v) {
+  if (v < 0) return "负" + MoneyToSpokenCn(-v);
+  if (v >= 1e12) return "金额过大";
+
+  long long yuan = static_cast<long long>(v);
+  int fen = static_cast<int>(std::round((v - yuan) * 100));
+  if (fen >= 100) {
+    ++yuan;
+    fen -= 100;
+  }
+
+  std::string out = IntToSpokenCn(yuan);
+  out += "元";
+  if (fen == 0) {
+    out += "整";
+  } else {
+    int jiao = fen / 10;
+    int fenOnly = fen % 10;
+    if (jiao > 0) out += std::string(kLowerDigits[jiao]) + "角";
+    if (fenOnly > 0) out += std::string(kLowerDigits[fenOnly]) + "分";
+  }
+  return out;
+}
+
 std::string VConverter::DateToUpperCn(int y, int m, int d) {
   std::string out = IntToChineseDigits(y) + "年";
   // 月份/日期 10-19 用「十X」：如 8月16日 -> 八月十六日；10月 -> 十月
@@ -282,10 +373,9 @@ std::vector<VConverter::Result> VConverter::Convert(const std::string& body) {
     if (money && dots <= 1 && b.size() <= 18) {
       double v = std::strtod(b.c_str(), nullptr);
       if (v >= 0 && v < 1e12) {
-        out.push_back({MoneyToUpperCn(v), "人民币大写"});
-        // 普通大写
-        long long n = static_cast<long long>(v);
-        out.push_back({IntToUpperCn(n), "大写"});
+        // 搜狗习惯：口语大写第一（一十二元五角），财务大写第二
+        out.push_back({MoneyToSpokenCn(v), "人民币大写"});
+        out.push_back({MoneyToUpperCn(v), "财务大写"});
         return out;
       }
     }
@@ -325,10 +415,13 @@ std::vector<VConverter::Result> VConverter::Convert(const std::string& body) {
           int m = std::atoi(parts[1].c_str());
           int d = std::atoi(parts[2].c_str());
           if (y > 0 && y <= 9999 && m >= 1 && m <= 12 && d >= 1 && d <= 31) {
-            out.push_back({DateToUpperCn(y, m, d), "中文日期"});
+            // 搜狗习惯：数字日期带星期第一（2019年1月1日(星期二)），中文日期第二
+            const char* kWeek[] = {"日", "一", "二", "三", "四", "五", "六"};
+            const std::string wd = std::string("星期") + kWeek[WeekdayOf(y, m, d)];
             out.push_back({std::to_string(y) + "年" + std::to_string(m) + "月" +
-                               std::to_string(d) + "日",
+                               std::to_string(d) + "日(" + wd + ")",
                            "数字日期"});
+            out.push_back({DateToUpperCn(y, m, d), "中文日期"});
             return out;
           }
         }

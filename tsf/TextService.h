@@ -146,6 +146,10 @@ class CTextService : public ITfTextInputProcessorEx,
   bool m_bShiftAlone = false;
   bool m_bFullWidth = false;   // 全角模式（Shift+Space 切换；默认半角）
 
+  // 中文标点引号配对状态（搜狗习惯：' 键 → ‘ 下次 ’；" 键 → “ 下次 ”）
+  bool m_quoteSingleOpen = false;
+  bool m_quoteDoubleOpen = false;
+
   // 特殊输入模式（搜狗式功能）
   enum class SpecialMode { None, V, U, Symbol, QuickPhrase };
   SpecialMode m_specialMode = SpecialMode::None;

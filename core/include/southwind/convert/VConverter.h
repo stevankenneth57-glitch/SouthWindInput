@@ -24,6 +24,9 @@ class VConverter {
   // 工具：金额转人民币大写（如 123.45 -> 壹佰贰拾叁元肆角伍分）
   static std::string MoneyToUpperCn(double v);
 
+  // 工具：金额转口语大写（搜狗 V 模式默认格式，如 12.5 -> 一十二元五角）
+  static std::string MoneyToSpokenCn(double v);
+
   // 工具：日期数字转中文（如 2024-8-16 -> 二〇二四年八月十六日）
   static std::string DateToUpperCn(int y, int m, int d);
 };

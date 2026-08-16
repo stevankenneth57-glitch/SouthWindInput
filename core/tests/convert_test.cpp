@@ -35,8 +35,11 @@ TEST(VConverter, PureNumberConvert) {
 TEST(VConverter, MoneyConvert) {
   auto r = VConverter::Convert("123.45");
   ASSERT_FALSE(r.empty());
-  EXPECT_EQ(r[0].word, "壹佰贰拾叁元肆角伍分");
+  // 搜狗习惯：口语大写第一（一百二十三元四角五分）
+  EXPECT_EQ(r[0].word, "一百二十三元四角五分");
   EXPECT_EQ(r[0].desc, "人民币大写");
+  // 财务大写第二
+  EXPECT_EQ(r[1].word, "壹佰贰拾叁元肆角伍分");
 }
 
 TEST(VConverter, MoneyConvertWhole) {
@@ -49,14 +52,18 @@ TEST(VConverter, MoneyConvertWhole) {
 TEST(VConverter, DateConvert) {
   auto r = VConverter::Convert("2024-8-16");
   ASSERT_FALSE(r.empty());
-  EXPECT_EQ(r[0].word, "二〇二四年八月十六日");
-  EXPECT_EQ(r[0].desc, "中文日期");
+  // 搜狗习惯：数字日期带星期第一（2024-8-16 = 星期五）
+  EXPECT_EQ(r[0].word, "2024年8月16日(星期五)");
+  EXPECT_EQ(r[0].desc, "数字日期");
+  // 中文日期第二
+  EXPECT_EQ(r[1].word, "二〇二四年八月十六日");
 }
 
 TEST(VConverter, DateConvertSlash) {
   auto r = VConverter::Convert("2024/8/16");
   ASSERT_FALSE(r.empty());
-  EXPECT_EQ(r[0].word, "二〇二四年八月十六日");
+  EXPECT_EQ(r[0].word, "2024年8月16日(星期五)");
+  EXPECT_EQ(r[1].word, "二〇二四年八月十六日");
 }
 
 TEST(VConverter, Calc) {
