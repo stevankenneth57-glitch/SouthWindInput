@@ -1,4 +1,5 @@
-// 快速验证：查询 hui / l 的候选排序（字频提频效果检查）
+// 快速验证：v=ü 映射（Parser→Query 真实链路）+ 简拼/字频排序
+#include "southwind/pinyin/PinyinParser.h"
 #include "southwind/dictionary/InMemoryDictionary.h"
 #include "southwind/candidate/CandidateEngine.h"
 #include <cstdio>
@@ -15,19 +16,28 @@ int main() {
     return 1;
   }
   CandidateEngine engine(*dict);
+  sw::pinyin::PinyinParser parser;
 
-  auto dump = [&](const char* seq) {
+  auto dump = [&](const char* raw) {
+    // 模拟 TSF 链路：Parser 切分（含 v=ü 映射）→ seq → Query
+    auto parsed = parser.Parse(raw);
+    std::string seq;
+    for (size_t i = 0; i < parsed.size(); ++i) {
+      if (i > 0) seq += ' ';
+      seq += parsed[i].raw;
+    }
     auto cands = engine.Query(seq, 12, 0, nullptr);
-    printf("[%s] (%zu):", seq, cands.size());
+    printf("[%s] -> seq='%s' (%zu):", raw, seq.c_str(), cands.size());
     for (auto& c : cands) printf(" %s(%d)", c.word.c_str(), c.frequency);
     printf("\n");
   };
 
+  dump("qv");      // v=ü: 去 应第一
+  dump("jv");      // 居
+  dump("xv");      // 需
+  dump("lv");      // 绿 虑 吕 旅…
+  dump("lue");     // lue→lve: 略 应在前
   dump("hui");     // 会 应第一
-  dump("ni hao");  // 你好 应第一
-  dump("ce shi");  // 测试 应在前
-  dump("nh");      // 简拼：你好/内耗/年华…
-  dump("ls");      // 简拼：历史/路上/漏水…
-  dump("l");       // 简拼+全拼混合：了/里/来 + 了解/联系…
+  dump("ls");      // 简拼: 历史 应在前
   return 0;
 }
