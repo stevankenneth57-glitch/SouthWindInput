@@ -68,5 +68,18 @@ int main() {
   top("buzhidao", 3);  // 不知道
   top("weishenme", 3); // 为什么
   top("zenmeban", 3);  // 怎么办
+  // === 优化组验证 ===
+  top("youhua", 4);    // 优化
+  top("youshi", 4);    // 优势
+  top("youxiu", 4);    // 优秀
+  top("youxian", 4);   // 优先
+  top("youhui", 4);    // 优惠
+  top("youya", 3);     // 优雅
+  top("youmei", 3);    // 优美
+  // === 单音节验证（应只出单字，无多字词）===
+  top("you", 8);       // 有 又 由 油（不应有 由于/有些）
+  top("xiu", 6);       // 修 秀 休（不应有 休息/修改）
+  top("gou", 6);       // 狗 够 沟（不应有 构成/购买）
+  top("you xiu", 3);   // 双音节：优秀 应出现
   return 0;
 }

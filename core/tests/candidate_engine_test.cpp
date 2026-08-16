@@ -48,12 +48,20 @@ TEST(CandidateEngine, ExactGroupSortedByFrequency) {
 TEST(CandidateEngine, FallsBackToPrefixWords) {
   InMemoryDictionary dict(MakeDict());
   CandidateEngine eng(dict);
-  auto cands = eng.Query("ni", 10);
+  // 多音节未完成输入：前缀补足（"ni h" 匹配 你好/你好呀）
+  auto cands = eng.Query("ni h", 10);
   bool has_nihao = false;
   for (const auto& c : cands) {
     if (c.word == "你好") has_nihao = true;
   }
-  EXPECT_TRUE(has_nihao);  // 前缀补足：你好(ni hao) 首音节为 ni
+  EXPECT_TRUE(has_nihao);
+  // 单音节完整输入：不出多字词（搜狗行为：单音节候选以单字为主）
+  auto cands2 = eng.Query("ni", 10);
+  bool has_nihao2 = false;
+  for (const auto& c : cands2) {
+    if (c.word == "你好") has_nihao2 = true;
+  }
+  EXPECT_FALSE(has_nihao2);
 }
 
 TEST(CandidateEngine, PrefixRespectsSyllableBoundary) {

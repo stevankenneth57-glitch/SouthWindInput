@@ -36,9 +36,11 @@ std::vector<Candidate> CandidateEngine::Query(const std::string& syllable_seq, s
 
   // 2) 前缀匹配：匹配「完整音节 + 末音节前缀」。
   //    例：seq="yi b"（b 未完成）应匹配 "yi ban"/"yi bao"；seq="yi" 匹配所有 yi 开头。
+  //    🚨 单音节完整输入（无空格）跳过：搜狗实测单音节候选以单字为主，不混入多字词
+  //    （打 you 出 有/又/由，不出 由于/有些——词需打完整双音节 youyu/yoxie）
   //    做法：取第一个音节（完整）做词条 key 的前缀，再对每个词条的完整拼音串
   //    判断是否以 seq（作为字符串前缀）开头。limit=100 足够翻页（10 页）。
-  if (!syllable_seq.empty()) {
+  if (!syllable_seq.empty() && syllable_seq.find(' ') != std::string::npos) {
     auto prefix = dict_.LookupPrefix(FirstSyllable(syllable_seq), 100);
     // 按有效频率降序（只排 100 条，成本低）
     std::stable_sort(prefix.begin(), prefix.end(),
