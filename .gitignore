@@ -4,3 +4,5 @@ build/
 CMakeUserPresets.json
 tsf_sim_results.txt
 test_user_freq_*.json
+backup/
+*.obj
