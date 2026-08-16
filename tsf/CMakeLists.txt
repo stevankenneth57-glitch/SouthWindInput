@@ -3,6 +3,7 @@ add_library(southwind_tsf SHARED
   TextService.cpp
   TSFRegister.cpp
   CandidateWindow.cpp
+  StatusBar.cpp
   app.rc
   southwind.def
 )

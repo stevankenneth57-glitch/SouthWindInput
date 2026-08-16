@@ -19,6 +19,7 @@
 #include "southwind/pinyin/PinyinParser.h"
 
 #include "CandidateWindow.h"
+#include "StatusBar.h"
 
 using Microsoft::WRL::ComPtr;
 
@@ -143,6 +144,7 @@ class CTextService : public ITfTextInputProcessorEx,
   // Shift 中/英切换
   bool m_bShiftPressed = false;
   bool m_bShiftAlone = false;
+  bool m_bFullWidth = false;   // 全角模式（Shift+Space 切换；默认半角）
 
   // 特殊输入模式（搜狗式功能）
   enum class SpecialMode { None, V, U, Symbol, QuickPhrase };
@@ -151,6 +153,7 @@ class CTextService : public ITfTextInputProcessorEx,
   std::vector<std::string> m_specialDescs;         // 特殊模式候选副标注
 
   std::unique_ptr<CandidateWindow> m_candidateWindow;  // 候选窗（M0-8）
+  std::unique_ptr<StatusBar> m_statusBar;              // 状态条（中/英 · 全/半角）
 
   // ---- 内部方法 ----
   void EnsureDict();
@@ -171,6 +174,7 @@ class CTextService : public ITfTextInputProcessorEx,
   void UpdateSpecialCandidates();       // 根据 m_specialMode + 缓冲刷新候选
   void CommitSpecial(int index);        // 特殊模式选词上屏
   bool IsSpecialMode() const { return m_specialMode != SpecialMode::None; }
+  void UpdateStatusBar();               // 刷新状态条（中/英 · 全/半角）
 };
 
 // dllmain 使用的全局量

@@ -162,6 +162,9 @@ STDMETHODIMP CTextService::Deactivate() {
   m_bShiftPressed = false;
   m_bShiftAlone = false;
   HideCandidateWindow();
+  if (m_statusBar) {
+    m_statusBar->Hide();
+  }
   m_activated = false;
   return S_OK;
 }
@@ -195,6 +198,7 @@ STDMETHODIMP CTextService::ActivateEx(ITfThreadMgr* pThreadMgr, TfClientId tfCli
 
   m_activated = true;
   LogDbg("ActivateEx: OK clientId=%u", tfClientId);
+  UpdateStatusBar();
   return S_OK;
 }
 
@@ -264,6 +268,13 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
   }
   if (m_bShiftPressed) {
     m_bShiftAlone = false;
+  }
+  // Shift+Space = 全/半角切换（搜狗/微软拼音惯例）
+  if (key == VK_SPACE && m_bShiftPressed) {
+    *pfEaten = TRUE;
+    m_bFullWidth = !m_bFullWidth;
+    UpdateStatusBar();
+    return S_OK;
   }
 
   // CapsLock 开启 = 英文大写模式（搜狗/微软拼音行为）：字母直通为大写
@@ -548,11 +559,20 @@ STDMETHODIMP CTextService::OnKeyUp(ITfContext* pContext, WPARAM wParam, LPARAM l
   if (key == VK_SHIFT && m_bShiftPressed) {
     if (m_bShiftAlone) {
       m_chineseMode = !m_chineseMode;
+      UpdateStatusBar();
     }
     m_bShiftPressed = false;
     m_bShiftAlone = false;
   }
   return S_OK;
+}
+
+// 刷新状态条（中/英 · 全/半角）
+void CTextService::UpdateStatusBar() {
+  if (m_statusBar == nullptr) {
+    m_statusBar = std::make_unique<StatusBar>();
+  }
+  m_statusBar->Show(m_chineseMode, m_bFullWidth);
 }
 
 STDMETHODIMP CTextService::OnPreservedKey(ITfContext* pContext, REFGUID rguid, BOOL* pfEaten) {
