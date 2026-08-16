@@ -37,13 +37,9 @@ std::vector<Candidate> CandidateEngine::Query(const std::string& syllable_seq, s
   // 2) 前缀匹配：匹配「完整音节 + 末音节前缀」。
   //    例：seq="yi b"（b 未完成）应匹配 "yi ban"/"yi bao"；seq="yi" 匹配所有 yi 开头。
   //    做法：取第一个音节（完整）做词条 key 的前缀，再对每个词条的完整拼音串
-  //    判断是否以 seq（作为字符串前缀）开头。
+  //    判断是否以 seq（作为字符串前缀）开头。limit=100 足够翻页（10 页）。
   if (!syllable_seq.empty()) {
-    auto prefix = dict_.LookupPrefix(FirstSyllable(syllable_seq));
-    std::stable_sort(prefix.begin(), prefix.end(),
-                     [&](const dict::WordEntry& a, const dict::WordEntry& b) {
-                       return effFreq(a.word, a.frequency) > effFreq(b.word, b.frequency);
-                     });
+    auto prefix = dict_.LookupPrefix(FirstSyllable(syllable_seq), 100);
     for (const auto& e : prefix) {
       // e.pinyin 是完整拼音串（如 "ni hao"）。匹配条件：
       //  a) e.pinyin 以 syllable_seq 开头（"yi b" 匹配 "yi ban"）

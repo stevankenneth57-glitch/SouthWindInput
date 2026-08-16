@@ -1,5 +1,6 @@
 #include "southwind/dictionary/InMemoryDictionary.h"
 
+#include <algorithm>
 #include <cstdint>
 #include <cstdlib>
 #include <cstring>
@@ -86,8 +87,15 @@ std::vector<WordEntry> LoadBinary(const std::string& path) {
 InMemoryDictionary::InMemoryDictionary(std::vector<WordEntry> entries) {
   // 预分配容量避免 rehash（73 万词条，rehash 是大头）
   exact_.reserve(entries.size() * 2);
+  first_syl_keys_.reserve(1024);
   for (auto& e : entries) {
     exact_[e.pinyin].push_back(std::move(e));
+  }
+  // 构建首音节索引
+  for (const auto& [key, vec] : exact_) {
+    const auto sp = key.find(' ');
+    const std::string first = (sp == std::string::npos) ? key : key.substr(0, sp);
+    first_syl_keys_[first].push_back(key);
   }
 }
 
@@ -124,15 +132,33 @@ std::vector<WordEntry> InMemoryDictionary::Lookup(const std::string& syllable_se
   return it == exact_.end() ? std::vector<WordEntry>{} : it->second;
 }
 
-std::vector<WordEntry> InMemoryDictionary::LookupPrefix(const std::string& syllable_prefix) const {
+std::vector<WordEntry> InMemoryDictionary::LookupPrefix(const std::string& syllable_prefix,
+                                                        size_t limit) const {
   std::vector<WordEntry> out;
-  for (const auto& [key, entries] : exact_) {
+  // 只遍历同首音节的 key（二级索引），避免全表扫描
+  const auto sp = syllable_prefix.find(' ');
+  const std::string first = (sp == std::string::npos) ? syllable_prefix
+                                                      : syllable_prefix.substr(0, sp);
+  auto it = first_syl_keys_.find(first);
+  if (it == first_syl_keys_.end()) return out;
+  for (const auto& key : it->second) {
     // 音节边界感知：key == prefix，或 key 以 "prefix "（完整音节后跟空格）开头
     if (key.size() >= syllable_prefix.size() &&
         key.compare(0, syllable_prefix.size(), syllable_prefix) == 0 &&
         (key.size() == syllable_prefix.size() || key[syllable_prefix.size()] == ' ')) {
-      out.insert(out.end(), entries.begin(), entries.end());
+      auto eit = exact_.find(key);
+      if (eit != exact_.end()) {
+        out.insert(out.end(), eit->second.begin(), eit->second.end());
+      }
     }
+  }
+  // 按词频降序取 top（partial_sort 只排前 limit 个）
+  if (limit > 0 && out.size() > limit) {
+    std::partial_sort(out.begin(), out.begin() + static_cast<ptrdiff_t>(limit), out.end(),
+                      [](const WordEntry& a, const WordEntry& b) {
+                        return a.frequency > b.frequency;
+                      });
+    out.resize(limit);
   }
   return out;
 }

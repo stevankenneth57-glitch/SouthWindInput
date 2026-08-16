@@ -22,7 +22,9 @@ class Dictionary {
   virtual std::vector<WordEntry> Lookup(const std::string& syllable_seq) const = 0;
 
   // 前缀匹配：pinyin 以 syllable_prefix 开头（按音节边界）
-  virtual std::vector<WordEntry> LookupPrefix(const std::string& syllable_prefix) const = 0;
+  // limit：最多返回条数（0 = 不限）；内部按词频降序取 top（避免全量排序）
+  virtual std::vector<WordEntry> LookupPrefix(const std::string& syllable_prefix,
+                                              size_t limit = 0) const = 0;
 };
 
 // 二进制序列化工具（加速启动加载：73万词 CSV 解析 ~6s，bin 读取 <200ms）
