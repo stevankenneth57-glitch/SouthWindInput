@@ -1,5 +1,12 @@
 #include "southwind/dictionary/InMemoryDictionary.h"
 
+#ifdef _WIN32
+#ifndef NOMINMAX
+#define NOMINMAX
+#endif
+#include <windows.h>
+#endif
+
 #include <algorithm>
 #include <cstdint>
 #include <cstdlib>
@@ -72,6 +79,78 @@ bool SaveBinary(const std::vector<WordEntry>& entries, const std::string& path) 
 
 std::vector<WordEntry> LoadBinary(const std::string& path) {
   std::vector<WordEntry> out;
+#ifdef _WIN32
+  // 内存映射读取（比 ifstream 流式快很多：29MB 文件 ~50ms vs ~1s）
+  std::wstring wpath(path.begin(), path.end());
+  HANDLE hFile = CreateFileW(wpath.c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr,
+                             OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, nullptr);
+  if (hFile == INVALID_HANDLE_VALUE) return out;
+  LARGE_INTEGER sz{};
+  if (!GetFileSizeEx(hFile, &sz) || sz.QuadPart < 8) {
+    CloseHandle(hFile);
+    return out;
+  }
+  HANDLE hMap = CreateFileMappingW(hFile, nullptr, PAGE_READONLY, 0, 0, nullptr);
+  if (hMap == nullptr) {
+    CloseHandle(hFile);
+    return out;
+  }
+  const char* base = static_cast<const char*>(MapViewOfFile(hMap, FILE_MAP_READ, 0, 0, 0));
+  if (base == nullptr) {
+    CloseHandle(hMap);
+    CloseHandle(hFile);
+    return out;
+  }
+  const char* p = base;
+  const char* end = base + sz.QuadPart;
+  auto rdU32 = [&](uint32_t& v) -> bool {
+    if (p + 4 > end) return false;
+    std::memcpy(&v, p, 4);
+    p += 4;
+    return true;
+  };
+  auto rdI32 = [&](int32_t& v) -> bool {
+    if (p + 4 > end) return false;
+    std::memcpy(&v, p, 4);
+    p += 4;
+    return true;
+  };
+  auto rdStr = [&](std::string& s) -> bool {
+    uint32_t n = 0;
+    if (!rdU32(n) || n > 4096 || p + n > end) return false;
+    s.assign(p, n);
+    p += n;
+    return true;
+  };
+  if (end - p >= 4 && std::memcmp(p, kMagic, 4) == 0) {
+    p += 4;
+    uint32_t count = 0;
+    if (rdU32(count) && count <= 5000000) {
+      out.reserve(count);
+      for (uint32_t i = 0; i < count; ++i) {
+        WordEntry e;
+        if (!rdStr(e.word) || !rdStr(e.pinyin)) {
+          out.clear();
+          break;
+        }
+        int32_t freq = 0;
+        if (!rdI32(freq)) {
+          out.clear();
+          break;
+        }
+        e.frequency = freq;
+        if (!rdStr(e.type)) {
+          out.clear();
+          break;
+        }
+        out.push_back(std::move(e));
+      }
+    }
+  }
+  UnmapViewOfFile(base);
+  CloseHandle(hMap);
+  CloseHandle(hFile);
+#else
   std::ifstream is(path, std::ios::binary);
   if (!is) return out;
   char magic[4] = {};
@@ -89,6 +168,7 @@ std::vector<WordEntry> LoadBinary(const std::string& path) {
     if (!ReadStr(is, e.type)) return {};
     out.push_back(std::move(e));
   }
+#endif
   return out;
 }
 
@@ -98,9 +178,9 @@ InMemoryDictionary::InMemoryDictionary(std::vector<WordEntry> entries)
 InMemoryDictionary::InMemoryDictionary(const std::string& csv_path)
     : InMemoryDictionary(LoadFromCsv(csv_path), false) {}
 
-std::unique_ptr<InMemoryDictionary> InMemoryDictionary::FromSorted(
+std::shared_ptr<InMemoryDictionary> InMemoryDictionary::FromSorted(
     std::vector<WordEntry> entries) {
-  return std::unique_ptr<InMemoryDictionary>(
+  return std::shared_ptr<InMemoryDictionary>(
       new InMemoryDictionary(std::move(entries), true));
 }
 

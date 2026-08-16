@@ -819,14 +819,39 @@ STDMETHODIMP CTextService::EnumDisplayAttributeInfo(IEnumTfDisplayAttributeInfo*
 
 // ---- 内部方法 ----
 
+namespace {
+
+// 进程级共享词库：TSF 每次切换输入法/焦点都会创建新 CTextService 实例，
+// 若每个实例都重新加载 29MB 词库会卡顿。用全局单例缓存，所有实例复用。
+// 词库不可变（静态数据），线程安全无需锁（首次加载完成后只读）。
+std::shared_ptr<sw::dict::InMemoryDictionary>& SharedDict() {
+  static std::shared_ptr<sw::dict::InMemoryDictionary> s_dict;
+  return s_dict;
+}
+std::shared_ptr<sw::candidate::CandidateEngine>& SharedEngine() {
+  static std::shared_ptr<sw::candidate::CandidateEngine> s_engine;
+  return s_engine;
+}
+
+}  // namespace
+
 void CTextService::EnsureDict() {
   if (m_dict) return;
+  // 复用进程级共享词库（切换输入法不重复加载 29MB）
+  if (SharedDict()) {
+    m_dict = SharedDict();
+    m_candidatesEngine = SharedEngine();
+    if (!m_freqTracker) {
+      m_freqTracker = std::make_unique<sw::freq::FreqTracker>();  // 自动加载用户词频
+    }
+    return;
+  }
   const std::string csvPath = FindDictPath();
   if (csvPath.empty()) {
     LogDbg("EnsureDict: FindDictPath FAILED (dll dir has no basic_dict.csv)");
     return;  // 词库缺失时不崩溃，只是无候选
   }
-  // 优先加载二进制缓存（73万词 CSV 解析 ~6s，bin 读取 <200ms）
+  // 优先加载二进制缓存（73万词 CSV 解析 ~6s，bin 读取 ~1s）
   std::string binPath = csvPath;
   if (binPath.size() > 4 && binPath.compare(binPath.size() - 4, 4, ".csv") == 0) {
     binPath.replace(binPath.size() - 4, 4, ".bin");
@@ -844,13 +869,16 @@ void CTextService::EnsureDict() {
            std::chrono::duration<double, std::milli>(t1 - t0).count(),
            std::chrono::duration<double, std::milli>(t2 - t1).count());
     // CSV 解析后构造会排序（FromSorted 的 already_sorted=false 路径）
-    m_dict = std::make_unique<sw::dict::InMemoryDictionary>(std::move(entries));
+    m_dict = std::make_shared<sw::dict::InMemoryDictionary>(std::move(entries));
   } else {
     LogDbg("EnsureDict: loaded %zu entries from %s", entries.size(), binPath.c_str());
     // bin 已排序，跳过排序直接构造
     m_dict = sw::dict::InMemoryDictionary::FromSorted(std::move(entries));
   }
-  m_candidatesEngine = std::make_unique<sw::candidate::CandidateEngine>(*m_dict);
+  m_candidatesEngine = std::make_shared<sw::candidate::CandidateEngine>(*m_dict);
+  // 存入进程级共享（后续实例复用，零加载）
+  SharedDict() = m_dict;
+  SharedEngine() = m_candidatesEngine;
   if (!m_freqTracker) {
     m_freqTracker = std::make_unique<sw::freq::FreqTracker>();  // 自动加载用户词频
   }

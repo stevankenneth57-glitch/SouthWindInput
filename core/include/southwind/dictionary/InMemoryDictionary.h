@@ -19,7 +19,7 @@ class InMemoryDictionary : public Dictionary {
   explicit InMemoryDictionary(const std::string& csv_path);
 
   // 从已排序的 entries 构造（bin 加载路径，跳过排序）
-  static std::unique_ptr<InMemoryDictionary> FromSorted(std::vector<WordEntry> entries);
+  static std::shared_ptr<InMemoryDictionary> FromSorted(std::vector<WordEntry> entries);
 
   std::vector<WordEntry> Lookup(const std::string& syllable_seq) const override;
   // 前缀匹配：pinyin 以 syllable_prefix 开头（按音节边界）

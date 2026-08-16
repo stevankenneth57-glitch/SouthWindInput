@@ -128,9 +128,9 @@ class CTextService : public ITfTextInputProcessorEx,
   TfClientId m_clientId = 0;
   DWORD m_dwThreadMgrEventSinkCookie = TF_INVALID_COOKIE;
 
-  // 核心引擎（懒加载）
-  std::unique_ptr<sw::dict::InMemoryDictionary> m_dict;
-  std::unique_ptr<sw::candidate::CandidateEngine> m_candidatesEngine;
+  // 核心引擎（懒加载；shared_ptr 支持进程级共享复用）
+  std::shared_ptr<sw::dict::InMemoryDictionary> m_dict;
+  std::shared_ptr<sw::candidate::CandidateEngine> m_candidatesEngine;
   std::unique_ptr<sw::freq::FreqTracker> m_freqTracker;  // 动态词频（用户自学习）
   sw::pinyin::PinyinParser m_parser;
   std::vector<sw::PinyinSyllable> m_parsed;  // 当前缓冲的切分结果
