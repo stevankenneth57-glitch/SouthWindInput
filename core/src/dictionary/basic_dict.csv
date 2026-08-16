@@ -240435,45 +240435,45 @@
 龟鉴,gui jian,1,common
 龟镜,gui jing,1,common
 龠合,yue he,1,common
-一,yi,1000,common
-七,qi,992,common
+一,yi,999,common
+七,qi,999,common
 丈,zhang,909,common
-上,shang,1000,common
-下,xia,1000,common
+上,shang,999,common
+下,xia,999,common
 丌,ji,1,common
-与,yu,107,common
-丐,gai,1,common
+与,yu,221,common
+丐,gai,35,common
 丑,chou,898,common
 专,zhuan,979,common
-丕,pei,1,common
-世,shi,975,common
+丕,pei,47,common
+世,shi,999,common
 丘,qiu,744,common
 丙,bing,837,common
 业,ye,979,common
 丛,cong,849,common
 东,dong,990,common
 丝,si,962,common
-丞,cheng,1,common
+丞,cheng,22,common
 丢,diu,955,common
-两,liang,1000,common
+两,liang,999,common
 严,yan,960,common
-丧,sang,158,common
-个,ge,1000,common
+丧,sang,288,common
+个,ge,999,common
 丫,ya,119,common
 丬,qiang,1,common
-中,zhong,991,common
+中,zhong,999,common
 丰,feng,916,common
 串,chuan,946,common
 临,lin,943,common
 丸,wan,798,common
 丹,dan,852,common
-为,wei,979,common
-主,zhu,985,common
-丽,li,196,common
+为,wei,999,common
+主,zhu,999,common
+丽,li,262,common
 举,ju,974,common
 丿,pie,1,common
 久,jiu,978,common
-之,zhi,1000,common
+之,zhi,999,common
 乌,wu,941,common
 乍,zha,841,common
 乎,hu,224,common
@@ -240483,27 +240483,27 @@
 乖,guai,820,common
 九,jiu,991,common
 乞,qi,168,common
-也,ye,1000,common
+也,ye,999,common
 习,xi,863,common
 乡,xiang,984,common
-书,shu,996,common
-乩,ji,1,common
+书,shu,999,common
+乩,ji,5,common
 买,mai,995,common
 乳,ru,866,common
 予,yu,896,common
 争,zheng,975,common
-事,shi,998,common
+事,shi,999,common
 二,er,999,common
 亏,kui,913,common
 云,yun,991,common
 互,hu,931,common
 亓,qi,1,common
-五,wu,998,common
+五,wu,999,common
 井,jing,956,common
-亘,gen,1,common
+亘,gen,24,common
 亚,ya,950,common
 亠,tou,1,common
-交,jiao,987,common
+交,jiao,999,common
 亥,hai,292,common
 亦,yi,978,common
 产,chan,966,common
@@ -240511,15 +240511,15 @@
 享,xiang,861,common
 亭,ting,888,common
 亮,liang,977,common
-亳,bo,1,common
-亵,xie,1,common
-人,ren,1000,common
+亳,bo,3,common
+亵,xie,42,common
+人,ren,999,common
 亻,ren,1,common
 亿,yi,951,common
 仁,ren,900,common
-仂,le,1,common
-仃,ding,1,common
-仄,ze,1,common
+仂,le,2,common
+仃,ding,9,common
+仄,ze,28,common
 仆,pu,857,common
 仉,zhang,1,common
 今,jin,971,common
@@ -240533,22 +240533,22 @@
 仝,tong,1,common
 仞,ren,466,common
 仟,qian,263,common
-仡,ge,1,common
+仡,ge,8,common
 代,dai,992,common
 令,ling,972,common
-以,yi,1000,common
-仪,yi,114,common
+以,yi,999,common
+仪,yi,229,common
 仫,mu,1,common
 们,men,670,common
 仰,yang,896,common
 仲,zhong,656,common
-仳,bi,1,common
-仵,wu,1,common
+仳,bi,2,common
+仵,wu,3,common
 件,jian,998,common
 任,ren,976,common
 仿,fang,828,common
 企,qi,863,common
-伉,kang,1,common
+伉,kang,25,common
 伊,yi,964,common
 伍,wu,808,common
 伎,ji,218,common
@@ -240557,133 +240557,133 @@
 众,zhong,966,common
 优,you,937,common
 伙,huo,888,common
-伛,kou,1,common
+伛,kou,11,common
 伞,san,889,common
 伟,wei,134,common
-伢,ya,1,common
+伢,ya,3,common
 伤,shang,971,common
-伥,chang,1,common
+伥,chang,6,common
 伦,lun,188,common
 伪,wei,888,common
-伫,zhu,1,common
+伫,zhu,31,common
 估,gu,732,common
 伲,ni,1,common
 伴,ban,908,common
 伶,ling,192,common
 伸,shen,942,common
-但,dan,1000,common
+但,dan,999,common
 位,wei,999,common
 低,di,996,common
 住,zhu,996,common
 佐,zuo,88,common
 佑,you,108,common
-体,ti,980,common
+体,ti,999,common
 何,he,981,common
-佗,ta,1,common
-佚,yi,1,common
-作,zuo,998,common
-佝,gou,1,common
-佞,ning,1,common
+佗,ta,13,common
+佚,yi,46,common
+作,zuo,999,common
+佝,gou,2,common
+佞,ning,42,common
 佟,tong,782,common
 你,ni,999,common
 佣,yong,110,common
-佤,wa,1,common
-佥,qian,1,common
+佤,wa,4,common
+佥,qian,24,common
 佧,ka,1,common
 佩,pei,884,common
 佯,yang,116,common
 佳,jia,939,common
 佴,er,1,common
-佶,ji,1,common
-佻,tiao,1,common
-佼,jiao,1,common
-佾,yi,1,common
-使,shi,1000,common
+佶,ji,6,common
+佻,tiao,30,common
+佼,jiao,22,common
+佾,yi,3,common
+使,shi,999,common
 侃,kan,761,common
 侄,zhi,96,common
 侈,chi,290,common
 侉,kua,197,common
 例,li,977,common
 侍,shi,151,common
-侏,zhu,1,common
-侑,you,1,common
-侔,mou,1,common
+侏,zhu,14,common
+侑,you,18,common
+侔,mou,9,common
 供,gong,977,common
 依,yi,963,common
 侣,lv,189,common
 侦,zhen,98,common
 侨,qiao,165,common
 侩,kuai,201,common
-侪,chai,1,common
-侬,nong,1,common
+侪,chai,16,common
+侬,nong,7,common
 侮,wu,131,common
 侯,hou,889,common
-侵,qin,165,common
+侵,qin,189,common
 促,cu,943,common
 俄,e,966,common
-俅,qiu,1,common
-俎,zu,1,common
+俅,qiu,2,common
+俎,zu,20,common
 俏,qiao,850,common
 俐,li,196,common
-俑,yong,1,common
+俑,yong,18,common
 俗,su,911,common
 俘,fu,757,common
-俚,li,1,common
-俜,ping,1,common
+俚,li,28,common
+俜,ping,3,common
 保,bao,983,common
 俣,yu,1,common
-俦,chou,1,common
-俨,yan,1,common
-俪,li,1,common
+俦,chou,3,common
+俨,yan,21,common
+俪,li,22,common
 俭,jian,215,common
 修,xiu,974,common
 俯,fu,840,common
 俱,ju,972,common
-俳,pai,1,common
-俸,feng,1,common
-俾,bei,1,common
-倌,guan,1,common
+俳,pai,20,common
+俸,feng,36,common
+俾,bei,3,common
+倌,guan,9,common
 倍,bei,983,common
-倏,shu,1,common
+倏,shu,26,common
 倒,dao,979,common
 倔,jue,682,common
 倘,tang,894,common
 候,hou,858,common
 倚,yi,883,common
-倜,ti,1,common
+倜,ti,11,common
 借,jie,983,common
 倡,chang,302,common
-倥,kong,1,common
+倥,kong,5,common
 倦,juan,786,common
-倨,ju,1,common
-倩,qian,1,common
+倨,ju,4,common
+倩,qian,27,common
 倪,ni,178,common
-倬,zhuo,1,common
-倮,luo,1,common
+倬,zhuo,3,common
+倮,luo,9,common
 债,zhai,904,common
 值,zhi,973,common
 倾,qing,899,common
-偃,yan,1,common
+偃,yan,73,common
 假,jia,956,common
-偌,nuo,1,common
+偌,nuo,7,common
 偎,wei,751,common
 偏,pian,985,common
 做,zuo,999,common
 停,ting,983,common
 健,jian,214,common
-偬,zong,1,common
+偬,zong,7,common
 偶,ou,847,common
 偷,tou,948,common
-偾,fen,1,common
+偾,fen,4,common
 偿,chang,761,common
 傀,gui,200,common
 傅,fu,866,common
 傈,li,196,common
 傣,dai,260,common
-傥,tang,1,common
-傧,bin,1,common
+傥,tang,23,common
+傧,bin,5,common
 储,chu,878,common
-傩,nuo,1,common
+傩,nuo,7,common
 催,cui,916,common
 傲,ao,827,common
 傺,chi,1,common
@@ -240691,39 +240691,39 @@
 像,xiang,998,common
 僖,xi,1,common
 僚,liao,194,common
-僦,jiu,1,common
-僬,jiao,1,common
-僭,jian,1,common
+僦,jiu,24,common
+僬,jiao,3,common
+僭,jian,8,common
 僳,su,146,common
 僵,jiang,819,common
-儆,jing,1,common
-儇,huan,1,common
-儋,dan,1,common
-儒,ru,159,common
+儆,jing,22,common
+儇,huan,16,common
+儋,dan,7,common
+儒,ru,161,common
 儡,lei,197,common
 兀,wu,999,common
 允,yun,104,common
-元,yuan,106,common
+元,yuan,529,common
 兄,xiong,918,common
 充,chong,903,common
 兆,zhao,760,common
 先,xian,996,common
-光,guang,991,common
+光,guang,999,common
 克,ke,966,common
 兔,tu,880,common
-兕,si,1,common
+兕,si,5,common
 兖,yan,1,common
 党,dang,998,common
 兜,dou,886,common
 兢,jing,210,common
 全,quan,998,common
 八,ba,994,common
-公,gong,985,common
-兮,xi,1,common
+公,gong,999,common
+兮,xi,2,common
 兰,lan,905,common
 共,gong,994,common
 关,guan,984,common
-兴,xing,123,common
+兴,xing,486,common
 兵,bing,980,common
 具,ju,972,common
 典,dian,896,common
@@ -240731,7 +240731,7 @@
 兼,jian,979,common
 兽,shou,884,common
 冀,ji,786,common
-冁,chan,1,common
+冁,chan,3,common
 冂,jiong,1,common
 冈,gang,681,common
 冉,ran,161,common
@@ -240740,26 +240740,26 @@
 冖,mi,1,common
 冗,rong,160,common
 写,xie,997,common
-军,jun,989,common
-农,nong,176,common
+军,jun,999,common
+农,nong,513,common
 冠,guan,964,common
-冢,zhong,1,common
+冢,zhong,33,common
 冤,yuan,867,common
-冥,ming,1,common
+冥,ming,152,common
 冫,bing,1,common
 冬,dong,943,common
-冱,hu,1,common
+冱,hu,6,common
 冲,chong,981,common
 决,jue,941,common
 况,kuang,871,common
 冶,ye,746,common
 冷,leng,970,common
 冻,dong,908,common
-冽,lie,1,common
+冽,lie,18,common
 净,jing,940,common
 凄,qi,169,common
 准,zhun,976,common
-凇,song,1,common
+凇,song,3,common
 凉,liang,960,common
 凋,diao,248,common
 凌,ling,192,common
@@ -240777,7 +240777,7 @@
 凳,deng,853,common
 凵,kan,1,common
 凶,xiong,906,common
-出,chu,1000,common
+出,chu,999,common
 击,ji,930,common
 凼,dang,1,common
 函,han,847,common
@@ -240785,15 +240785,15 @@
 刁,diao,638,common
 刂,dao,1,common
 刃,ren,768,common
-分,fen,998,common
+分,fen,999,common
 切,qie,975,common
-刈,yi,1,common
+刈,yi,8,common
 刊,kan,864,common
-刍,chu,1,common
-刎,wen,1,common
+刍,chu,15,common
+刎,wen,8,common
 刑,xing,898,common
 划,hua,966,common
-刖,yue,1,common
+刖,yue,6,common
 列,lie,966,common
 刘,liu,985,common
 则,ze,998,common
@@ -240805,36 +240805,36 @@
 利,li,970,common
 别,bie,993,common
 刭,jing,1,common
-到,dao,1000,common
-刳,ku,1,common
-制,zhi,989,common
+到,dao,999,common
+刳,ku,18,common
+制,zhi,999,common
 刷,shua,897,common
 券,quan,162,common
 刺,ci,979,common
 刻,ke,938,common
 刽,chuang,229,common
-刿,gui,1,common
-剀,kai,1,common
+刿,gui,3,common
+剀,kai,4,common
 剁,duo,725,common
 剂,ji,915,common
 剃,ti,788,common
-剌,la,1,common
+剌,la,40,common
 前,qian,999,common
 剐,gua,589,common
 剑,jian,943,common
 剔,ti,660,common
 剜,wan,616,common
-剞,ji,1,common
+剞,ji,2,common
 剩,sheng,932,common
 剪,jian,904,common
 割,ge,918,common
-剽,piao,1,common
+剽,piao,45,common
 劁,qiao,136,common
 劂,jue,1,common
 劈,pi,830,common
 劐,huo,14,common
 劓,yi,1,common
-力,li,986,common
+力,li,999,common
 劝,quan,957,common
 办,ban,996,common
 功,gong,975,common
@@ -240842,22 +240842,22 @@
 务,wu,939,common
 劢,mai,1,common
 劣,lie,848,common
-动,dong,987,common
+动,dong,999,common
 助,zhu,940,common
 努,nu,641,common
 劫,jie,856,common
-劬,qu,1,common
-劭,shao,1,common
+劬,qu,11,common
+劭,shao,3,common
 励,li,611,common
 劳,lao,914,common
-劾,hai,1,common
+劾,hai,13,common
 势,shi,962,common
 勃,bo,326,common
 勇,yong,911,common
 勉,mian,183,common
 勋,xun,120,common
 勐,meng,1,common
-勖,xu,1,common
+勖,xu,4,common
 勘,kan,204,common
 募,mu,180,common
 勤,qin,912,common
@@ -240870,16 +240870,16 @@
 包,bao,985,common
 匆,cong,269,common
 匈,xiong,122,common
-匍,pu,1,common
-匏,bao,1,common
-匐,fu,1,common
-匕,bi,1,common
-化,hua,993,common
+匍,pu,8,common
+匏,bao,12,common
+匐,fu,9,common
+匕,bi,13,common
+化,hua,999,common
 匚,fang,1,common
 匝,za,104,common
 匠,jiang,799,common
 匡,kuang,624,common
-匦,gui,1,common
+匦,gui,4,common
 匪,fei,875,common
 匹,pi,929,common
 医,yi,938,common
@@ -240890,7 +240890,7 @@
 升,sheng,962,common
 半,ban,995,common
 华,hua,979,common
-协,xie,124,common
+协,xie,223,common
 卑,bei,348,common
 卓,zhuo,734,common
 卖,mai,990,common
@@ -240904,7 +240904,7 @@
 卧,wo,886,common
 卩,jie,1,common
 卫,wei,915,common
-卮,zhi,1,common
+卮,zhi,2,common
 卯,mao,533,common
 印,yin,977,common
 危,wei,890,common
@@ -240920,31 +240920,31 @@
 厍,she,1,common
 厕,ce,313,common
 厚,hou,954,common
-厝,cuo,1,common
+厝,cuo,6,common
 原,yuan,993,common
 厢,xiang,127,common
 厣,yan,1,common
-厥,jue,1,common
+厥,jue,23,common
 厨,chu,283,common
 厩,ji,208,common
-厮,si,1,common
+厮,si,29,common
 厶,si,1,common
 去,qu,999,common
-又,you,1000,common
+又,you,999,common
 叉,cha,916,common
 及,ji,987,common
 友,you,927,common
 双,shuang,993,common
 反,fan,995,common
-发,fa,958,common
+发,fa,999,common
 叔,shu,927,common
 取,qu,983,common
 受,shou,997,common
 变,bian,996,common
 叙,xu,940,common
 叛,pan,174,common
-叟,sou,1,common
-口,kou,993,common
+叟,sou,7,common
+口,kou,999,common
 古,gu,978,common
 另,ling,995,common
 叩,kou,873,common
@@ -240953,26 +240953,26 @@
 叭,ba,821,common
 叮,ding,861,common
 可,ke,999,common
-叱,chi,1,common
+叱,chi,23,common
 史,shi,983,common
 右,you,974,common
 号,hao,960,common
-司,si,147,common
+司,si,242,common
 叹,tan,940,common
 叻,le,1,common
 叼,diao,776,common
 吃,chi,997,common
 各,ge,999,common
-吆,yao,1,common
+吆,yao,13,common
 吉,ji,934,common
 吊,diao,920,common
 同,tong,999,common
 名,ming,999,common
-后,hou,1000,common
+后,hou,999,common
 吏,li,196,common
 吐,tu,939,common
-向,xiang,1000,common
-吒,zha,1,common
+向,xiang,999,common
+吒,zha,4,common
 吕,lv,866,common
 吖,a,1,common
 吗,ma,989,common
@@ -240997,7 +240997,7 @@
 呈,cheng,965,common
 呋,die,1,common
 呒,fu,1,common
-呓,yi,1,common
+呓,yi,8,common
 呔,dai,1,common
 呕,ou,787,common
 呖,li,1,common
@@ -241016,7 +241016,7 @@
 呼,hu,929,common
 命,ming,963,common
 咂,za,758,common
-咄,duo,1,common
+咄,duo,23,common
 咆,pao,174,common
 咏,yong,757,common
 咐,fu,236,common
@@ -241024,24 +241024,24 @@
 咕,gu,737,common
 咙,long,191,common
 咚,dong,757,common
-咛,ning,1,common
+咛,ning,7,common
 咝,si,568,common
 咣,guang,612,common
-咤,zha,1,common
+咤,zha,15,common
 咦,yi,808,common
 咧,lie,895,common
 咨,zi,90,common
 咩,mie,284,common
-咪,mi,1,common
-咫,chi,1,common
+咪,mi,12,common
+咫,chi,13,common
 咭,ji,1,common
 咴,hui,1,common
 咸,xian,851,common
-咻,xiu,1,common
-咿,yi,1,common
+咻,xiu,20,common
+咿,yi,3,common
 哀,ai,494,common
 品,pin,940,common
-哂,shen,1,common
+哂,shen,3,common
 哄,hong,911,common
 哆,che,244,common
 哇,wa,913,common
@@ -241054,13 +241054,13 @@
 哑,ya,846,common
 哒,da,1,common
 哓,xiao,1,common
-哔,bi,1,common
+哔,bi,6,common
 哕,hui,1,common
 哗,hua,790,common
 哙,kuai,1,common
 哚,duo,1,common
 哜,ji,1,common
-哝,nong,1,common
+哝,nong,16,common
 哞,mou,220,common
 哟,yo,891,common
 哥,ge,956,common
@@ -241077,62 +241077,62 @@
 唁,yan,117,common
 唆,suo,144,common
 唉,ai,927,common
-唏,xi,1,common
+唏,xi,6,common
 唐,tang,957,common
 唛,ma,1,common
-唠,lao,1,common
-唢,suo,1,common
+唠,lao,13,common
+唢,suo,6,common
 唣,zao,1,common
 唤,huan,899,common
-唧,ji,1,common
+唧,ji,22,common
 唪,feng,1,common
 唬,hu,788,common
 售,shou,885,common
 唯,wei,915,common
 唰,shua,1,common
 唱,chang,985,common
-唳,lei,1,common
+唳,lei,4,common
 唷,yo,705,common
 唼,qie,1,common
 唿,hu,1,common
-啁,chao,1,common
+啁,chao,2,common
 啃,ken,865,common
 啄,zhuo,710,common
 商,shang,973,common
 啉,lan,1,common
 啐,cui,660,common
-啕,tao,1,common
+啕,tao,9,common
 啖,dan,1,common
-啜,chuo,1,common
+啜,chuo,6,common
 啡,fei,241,common
 啤,pi,172,common
 啥,sha,970,common
 啦,la,975,common
-啧,ze,1,common
-啬,se,1,common
-啭,zhuan,1,common
+啧,ze,5,common
+啬,se,12,common
+啭,zhuan,2,common
 啮,nie,177,common
 啰,luo,100,common
 啵,bo,686,common
 啶,ding,1,common
-啷,lang,1,common
+啷,lang,8,common
 啸,xiao,747,common
 啼,ti,141,common
-啾,jiu,1,common
+啾,jiu,3,common
 喀,ka,205,common
-喁,yong,1,common
+喁,yong,8,common
 喂,wei,906,common
-喃,nan,1,common
+喃,nan,21,common
 善,shan,965,common
 喇,la,200,common
 喈,gai,1,common
 喉,hou,778,common
 喊,han,972,common
-喋,die,1,common
-喑,yin,1,common
+喋,die,15,common
+喑,yin,6,common
 喘,chuan,893,common
 喜,xi,967,common
-喟,kui,1,common
+喟,kui,2,common
 喧,xuan,121,common
 喱,li,1,common
 喵,miao,234,common
@@ -241149,26 +241149,26 @@
 嗔,chen,740,common
 嗖,sou,667,common
 嗜,shi,151,common
-嗝,ge,1,common
-嗟,jie,1,common
+嗝,ge,5,common
+嗟,jie,15,common
 嗡,weng,685,common
 嗣,si,147,common
-嗤,chi,1,common
+嗤,chi,7,common
 嗥,hao,453,common
-嗦,suo,1,common
+嗦,suo,13,common
 嗨,hai,849,common
 嗪,qin,1,common
-嗫,nie,1,common
+嗫,nie,6,common
 嗬,he,774,common
 嗯,eng,902,common
 嗳,ai,833,common
 嗵,tong,533,common
-嗷,ao,1,common
+嗷,ao,17,common
 嗽,shu,146,common
-嗾,sou,1,common
-嘀,di,1,common
-嘁,qi,1,common
-嘈,cao,1,common
+嗾,sou,3,common
+嘀,di,14,common
+嘁,qi,6,common
+嘈,cao,10,common
 嘉,jia,217,common
 嘌,biao,1,common
 嘎,ga,836,common
@@ -241176,7 +241176,7 @@
 嘛,ma,960,common
 嘟,du,775,common
 嘣,beng,535,common
-嘤,ying,1,common
+嘤,ying,11,common
 嘧,mi,1,common
 嘭,peng,532,common
 嘱,zhu,93,common
@@ -241191,17 +241191,17 @@
 噗,pu,756,common
 噘,jue,1,common
 噙,qin,742,common
-噜,lu,1,common
-噤,jin,1,common
+噜,lu,34,common
+噤,jin,9,common
 器,qi,941,common
-噩,e,1,common
+噩,e,21,common
 噪,zao,103,common
 噫,yi,445,common
 噬,shi,151,common
 噶,ga,236,common
 噻,sai,1,common
-噼,pi,1,common
-嚅,ru,1,common
+噼,pi,5,common
+嚅,ru,8,common
 嚆,gao,1,common
 嚎,hao,723,common
 嚏,ti,140,common
@@ -241209,7 +241209,7 @@
 嚯,huo,416,common
 嚷,rang,900,common
 囊,nang,891,common
-囔,nang,1,common
+囔,nang,6,common
 囗,wei,1,common
 囚,qiu,796,common
 四,si,999,common
@@ -241219,36 +241219,36 @@
 因,yin,998,common
 囡,nan,1,common
 团,tuan,987,common
-囫,hu,1,common
+囫,hu,7,common
 园,yuan,965,common
 困,kun,913,common
 围,wei,965,common
-囵,lun,1,common
-囹,ling,1,common
+囵,lun,7,common
+囹,ling,3,common
 固,gu,944,common
-国,guo,997,common
+国,guo,999,common
 图,tu,993,common
-囿,you,1,common
+囿,you,4,common
 圃,pu,170,common
-圄,wu,1,common
+圄,wu,3,common
 圆,yuan,964,common
 圉,yu,1,common
 圊,qing,1,common
 土,tu,983,common
-在,zai,1000,common
+在,zai,999,common
 圩,wei,638,common
-圪,ge,1,common
+圪,ge,10,common
 圬,wu,1,common
 圭,gui,230,common
-圮,pi,1,common
+圮,pi,2,common
 圯,yi,1,common
-圳,zun,1,common
+圳,zun,11,common
 圹,kuang,1,common
 场,chang,986,common
-圻,qi,1,common
+圻,qi,2,common
 圾,ji,219,common
 址,zhi,96,common
-坂,ban,1,common
+坂,ban,5,common
 坊,fang,241,common
 坌,ben,1,common
 坍,tan,143,common
@@ -241266,13 +241266,13 @@
 坡,po,946,common
 坤,kun,200,common
 坦,tan,143,common
-坨,tuo,1,common
-坩,gan,1,common
+坨,tuo,8,common
+坩,gan,2,common
 坪,ping,844,common
 坫,dian,1,common
 坭,ni,1,common
 坯,pi,590,common
-坳,ao,1,common
+坳,ao,6,common
 坶,mu,1,common
 坷,ke,203,common
 坼,che,1,common
@@ -241284,14 +241284,14 @@
 型,xing,980,common
 垌,tong,1,common
 垒,lei,846,common
-垓,gai,1,common
+垓,gai,7,common
 垛,duo,244,common
-垠,yin,1,common
+垠,yin,11,common
 垡,fa,1,common
 垢,gou,646,common
 垤,die,1,common
 垧,shang,336,common
-垩,e,1,common
+垩,e,5,common
 垫,dian,880,common
 垭,ya,1,common
 垮,kua,833,common
@@ -241305,9 +241305,9 @@
 埕,cheng,1,common
 埘,shi,1,common
 埙,xun,1,common
-埚,guo,1,common
+埚,guo,7,common
 埝,nian,491,common
-域,yu,107,common
+域,yu,130,common
 埠,bu,322,common
 埤,bei,1,common
 埭,dai,1,common
@@ -241324,7 +241324,7 @@
 堍,tu,1,common
 堑,qian,166,common
 堕,duo,734,common
-堙,yin,1,common
+堙,yin,5,common
 堞,die,1,common
 堠,hou,1,common
 堪,kan,204,common
@@ -241339,7 +241339,7 @@
 塥,ge,1,common
 填,tian,927,common
 塬,yuan,585,common
-塾,shu,1,common
+塾,shu,14,common
 墀,chi,1,common
 墁,man,1,common
 境,jing,907,common
@@ -241355,7 +241355,7 @@
 墩,dun,884,common
 墼,ji,1,common
 壁,bi,926,common
-壅,yong,1,common
+壅,yong,5,common
 壕,hao,705,common
 壤,rang,161,common
 士,shi,940,common
@@ -241367,26 +241367,26 @@
 壹,yi,607,common
 夂,zhi,1,common
 处,chu,974,common
-夔,kui,1,common
+夔,kui,28,common
 夕,xi,858,common
-外,wai,998,common
-夙,su,1,common
-多,duo,1000,common
+外,wai,999,common
+夙,su,11,common
+多,duo,999,common
 夜,ye,984,common
 够,gou,968,common
 夤,yin,1,common
-夥,huo,1,common
+夥,huo,7,common
 天,tian,999,common
 夫,fu,933,common
 央,yang,117,common
 失,shi,963,common
-头,tou,996,common
+头,tou,999,common
 夷,yi,114,common
 夸,kua,862,common
 夺,duo,950,common
 夼,chuan,1,common
-奁,lian,1,common
-奂,huan,1,common
+奁,lian,3,common
+奂,huan,5,common
 奄,yan,118,common
 奈,nai,179,common
 奉,feng,917,common
@@ -241401,135 +241401,135 @@
 奴,nu,868,common
 奶,nai,944,common
 奸,jian,851,common
-好,hao,988,common
-妁,shuo,1,common
+好,hao,999,common
+妁,shuo,2,common
 如,ru,999,common
 妄,wang,835,common
 妆,zhuang,91,common
 妇,fu,894,common
 妈,ma,965,common
 妊,ren,160,common
-妍,yan,1,common
+妍,yan,7,common
 妒,du,245,common
 妓,ji,755,common
 妖,yao,818,common
 妗,jin,1,common
 妙,miao,896,common
 妞,niu,884,common
-妣,bi,1,common
+妣,bi,3,common
 妤,yu,1,common
 妥,tuo,848,common
 妨,fang,241,common
-妩,wu,1,common
-妪,yu,1,common
+妩,wu,8,common
+妪,yu,2,common
 妫,gui,1,common
 妮,ni,178,common
-妯,zhou,1,common
+妯,zhou,5,common
 妲,da,1,common
 妹,mei,909,common
 妻,qi,949,common
 妾,qie,538,common
 姆,mu,180,common
-姊,jie,1,common
+姊,jie,18,common
 始,shi,945,common
 姐,jie,936,common
 姑,gu,915,common
 姒,si,1,common
 姓,xing,966,common
 委,wei,961,common
-姘,pin,1,common
+姘,pin,6,common
 姚,yao,875,common
 姜,jiang,875,common
 姝,shu,1,common
-姣,jiao,1,common
+姣,jiao,7,common
 姨,yi,904,common
 姬,ji,219,common
-姹,cha,1,common
+姹,cha,5,common
 姻,yin,111,common
-姿,zi,90,common
+姿,zi,111,common
 威,wei,900,common
 娃,wa,897,common
 娄,lou,191,common
 娅,ya,1,common
-娆,rao,1,common
+娆,rao,5,common
 娇,jiao,862,common
 娈,luan,1,common
-娉,ping,1,common
-娌,li,1,common
-娑,suo,1,common
-娓,wei,1,common
+娉,ping,3,common
+娌,li,5,common
+娑,suo,6,common
+娓,wei,16,common
 娟,juan,206,common
 娠,chen,154,common
 娥,e,243,common
 娩,mian,183,common
 娱,yu,107,common
-娲,wa,1,common
-娴,xian,1,common
+娲,wa,5,common
+娴,xian,14,common
 娶,qu,920,common
 娼,chang,681,common
-婀,e,1,common
-婆,po,170,common
+婀,e,9,common
+婆,po,183,common
 婉,wan,135,common
-婊,biao,1,common
+婊,biao,7,common
 婕,jie,1,common
 婚,hun,916,common
-婢,bei,1,common
+婢,bei,23,common
 婪,lan,199,common
 婴,ying,111,common
-婵,chan,1,common
+婵,chan,2,common
 婶,shen,154,common
-婷,ting,1,common
+婷,ting,10,common
 婺,wu,1,common
 婿,xu,121,common
 媒,mei,185,common
 媚,mei,831,common
-媛,yuan,1,common
-媪,ao,1,common
-媲,bi,1,common
+媛,yuan,2,common
+媪,ao,3,common
+媲,bi,7,common
 媳,xi,129,common
 媵,ying,1,common
 媸,chi,1,common
-媾,gou,1,common
+媾,gou,5,common
 嫁,jia,932,common
 嫂,sao,914,common
 嫉,ji,218,common
 嫌,xian,939,common
 嫒,ai,1,common
-嫔,pin,1,common
+嫔,pin,4,common
 嫖,piao,736,common
 嫘,lei,1,common
 嫜,zhang,1,common
 嫠,li,1,common
 嫡,di,249,common
-嫣,yan,1,common
-嫦,chang,1,common
+嫣,yan,15,common
+嫦,chang,6,common
 嫩,nen,866,common
 嫫,mo,1,common
 嫱,qiang,1,common
-嬉,xi,1,common
-嬖,bi,1,common
-嬗,shan,1,common
+嬉,xi,26,common
+嬖,bi,3,common
+嬗,shan,9,common
 嬲,niao,1,common
-嬴,ying,1,common
+嬴,ying,2,common
 嬷,ma,1,common
-孀,shuang,1,common
-子,zi,988,common
-孑,jie,1,common
+孀,shuang,8,common
+子,zi,999,common
+孑,jie,8,common
 孓,jue,1,common
 孔,kong,926,common
 孕,yun,806,common
 字,zi,994,common
 存,cun,963,common
 孙,sun,963,common
-孚,fu,1,common
+孚,fu,3,common
 孜,zi,90,common
 孝,xiao,857,common
 孟,meng,914,common
-孢,bao,1,common
+孢,bao,9,common
 季,ji,912,common
 孤,gu,911,common
 孥,nu,1,common
-学,xue,996,common
+学,xue,999,common
 孩,hai,228,common
 孪,luan,189,common
 孰,shu,150,common
@@ -241549,7 +241549,7 @@
 宗,zong,944,common
 官,guan,981,common
 宙,zhou,93,common
-定,ding,988,common
+定,ding,999,common
 宜,yi,947,common
 宝,bao,944,common
 实,shi,982,common
@@ -241558,7 +241558,7 @@
 客,ke,954,common
 宣,xuan,913,common
 室,shi,979,common
-宥,you,1,common
+宥,you,10,common
 宦,huan,222,common
 宫,gong,947,common
 宰,zai,856,common
@@ -241581,13 +241581,13 @@
 寞,mo,181,common
 察,cha,914,common
 寡,gua,843,common
-寤,wu,1,common
+寤,wu,4,common
 寥,liao,194,common
 寨,zhai,918,common
-寮,liao,1,common
-寰,huan,1,common
+寮,liao,3,common
+寰,huan,11,common
 寸,cun,898,common
-对,dui,1000,common
+对,dui,999,common
 寺,si,918,common
 导,dao,926,common
 寿,shou,847,common
@@ -241606,9 +241606,9 @@
 尤,you,924,common
 尥,liao,1,common
 尧,yao,116,common
-尬,ga,1,common
-就,jiu,1000,common
-尴,gan,1,common
+尬,ga,11,common
+就,jiu,999,common
+尴,gan,11,common
 尸,shi,883,common
 尹,yin,111,common
 尻,kao,1,common
@@ -241619,40 +241619,40 @@
 层,ceng,989,common
 屉,ti,399,common
 屋,wu,959,common
-屐,ji,1,common
+屐,ji,11,common
 屑,xie,124,common
 展,zhan,958,common
 屙,e,575,common
 屡,lv,919,common
-屣,xi,1,common
-屦,ju,1,common
+屣,xi,6,common
+屦,ju,5,common
 屮,che,1,common
-山,shan,992,common
+山,shan,999,common
 屹,qi,113,common
 屺,qi,1,common
 屿,yu,107,common
 岁,sui,998,common
 岂,qi,932,common
 岈,xia,1,common
-岌,ji,1,common
+岌,ji,10,common
 岍,qian,1,common
-岐,qi,1,common
-岑,cen,1,common
+岐,qi,5,common
+岑,cen,5,common
 岔,cha,779,common
-岖,qu,1,common
+岖,qu,7,common
 岗,gang,917,common
 岘,xian,1,common
 岙,ao,1,common
-岚,lan,1,common
+岚,lan,2,common
 岛,dao,956,common
 岜,ba,1,common
 岢,ke,1,common
 岣,gou,1,common
 岩,yan,906,common
-岫,xiu,1,common
+岫,xiu,2,common
 岬,jia,1,common
 岭,ling,880,common
-岱,dai,1,common
+岱,dai,2,common
 岳,yue,805,common
 岵,gu,1,common
 岷,min,1,common
@@ -241661,10 +241661,10 @@
 岿,kui,201,common
 峁,mao,1,common
 峄,yi,1,common
-峋,xun,1,common
+峋,xun,8,common
 峙,zhi,95,common
 峡,xia,795,common
-峥,cheng,1,common
+峥,cheng,8,common
 峦,luan,189,common
 峨,e,244,common
 峪,yu,107,common
@@ -241678,7 +241678,7 @@
 崎,qi,168,common
 崔,cui,848,common
 崖,ya,832,common
-崛,jue,1,common
+崛,jue,9,common
 崞,guo,1,common
 崤,yao,1,common
 崦,yan,1,common
@@ -241687,21 +241687,21 @@
 崭,zhan,100,common
 崮,gu,1,common
 崴,wai,1,common
-崽,zai,1,common
+崽,zai,16,common
 崾,yao,1,common
 嵇,ji,1,common
 嵊,sheng,1,common
 嵋,mei,1,common
-嵘,rong,1,common
+嵘,rong,8,common
 嵛,yu,1,common
 嵝,lou,1,common
-嵩,song,1,common
+嵩,song,7,common
 嵫,zi,1,common
 嵬,wei,1,common
 嵯,cuo,1,common
 嵴,ji,1,common
-嶂,zhang,1,common
-嶙,lin,1,common
+嶂,zhang,9,common
+嶙,lin,9,common
 嶝,deng,1,common
 嶷,ni,1,common
 巅,dian,695,common
@@ -241711,7 +241711,7 @@
 州,zhou,978,common
 巡,xun,893,common
 巢,chao,846,common
-工,gong,980,common
+工,gong,999,common
 左,zuo,973,common
 巧,qiao,925,common
 巨,ju,901,common
@@ -241719,7 +241719,7 @@
 巫,wu,752,common
 巯,qiu,1,common
 己,ji,937,common
-已,yi,1000,common
+已,yi,999,common
 巳,si,732,common
 巴,ba,975,common
 巽,sun,1,common
@@ -241731,13 +241731,13 @@
 帆,fan,776,common
 师,shi,981,common
 希,xi,130,common
-帏,wei,1,common
+帏,wei,6,common
 帐,zhang,923,common
 帔,pei,1,common
 帕,pa,761,common
 帖,tie,743,common
 帘,lian,195,common
-帙,zhi,1,common
+帙,zhi,3,common
 帚,zhou,94,common
 帛,bo,325,common
 帜,zhi,95,common
@@ -241746,28 +241746,28 @@
 帧,zhen,764,common
 席,xi,945,common
 帮,bang,985,common
-帷,wei,1,common
+帷,wei,28,common
 常,chang,989,common
-帻,ze,1,common
-帼,guo,1,common
+帻,ze,3,common
+帼,guo,7,common
 帽,mao,888,common
 幂,mi,279,common
-幄,wo,1,common
+幄,wo,13,common
 幅,fu,976,common
 幌,huang,221,common
-幔,man,1,common
-幛,zhang,1,common
+幔,man,10,common
+幛,zhang,3,common
 幞,fu,1,common
 幡,fan,635,common
 干,gan,989,common
 平,ping,984,common
-年,nian,1000,common
-并,bing,1000,common
+年,nian,999,common
+并,bing,999,common
 幸,xing,909,common
 幺,yao,571,common
 幻,huan,222,common
 幼,you,893,common
-幽,you,109,common
+幽,you,141,common
 庀,pi,1,common
 庆,qing,909,common
 庇,bi,339,common
@@ -241775,17 +241775,17 @@
 庋,gui,1,common
 序,xu,909,common
 庐,lu,190,common
-庑,wu,1,common
+庑,wu,2,common
 库,ku,928,common
 应,ying,979,common
-庖,pao,1,common
+庖,pao,11,common
 店,dian,975,common
 庙,miao,931,common
 庚,geng,746,common
 府,fu,946,common
 庞,pang,732,common
 废,fei,937,common
-庠,xiang,1,common
+庠,xiang,4,common
 庥,xiu,1,common
 座,zuo,995,common
 庭,ting,881,common
@@ -241794,29 +241794,29 @@
 庶,shu,149,common
 康,kang,926,common
 庸,yong,110,common
-庹,tuo,1,common
-庾,yu,1,common
+庹,tuo,3,common
+庾,yu,4,common
 廉,lian,859,common
 廊,lang,838,common
 廑,jin,1,common
 廒,ao,1,common
 廓,kuo,200,common
 廖,liao,193,common
-廛,chan,1,common
-廨,jie,1,common
-廪,lin,1,common
+廛,chan,4,common
+廨,jie,2,common
+廪,lin,4,common
 廴,yin,1,common
 延,yan,885,common
 廷,ting,139,common
 建,jian,989,common
 廾,gong,1,common
 廿,nian,469,common
-弁,bian,1,common
+弁,bian,2,common
 异,yi,939,common
 弃,qi,922,common
-弈,yi,1,common
+弈,yi,7,common
 弊,bi,842,common
-弋,yi,1,common
+弋,yi,10,common
 式,shi,988,common
 弑,shi,1,common
 弓,gong,834,common
@@ -241827,20 +241827,20 @@
 弥,mi,184,common
 弦,xian,878,common
 弧,hu,799,common
-弩,nu,1,common
+弩,nu,11,common
 弪,jing,1,common
-弭,mi,1,common
+弭,mi,5,common
 弯,wan,927,common
 弱,ruo,957,common
-弼,bi,1,common
-彀,gou,1,common
+弼,bi,5,common
+彀,gou,4,common
 彐,ji,1,common
 归,gui,976,common
 当,dang,990,common
 录,lu,926,common
 彖,hui,1,common
-彗,hui,1,common
-彘,zhi,1,common
+彗,hui,10,common
+彘,zhi,4,common
 彝,yi,113,common
 彡,xian,1,common
 形,xing,965,common
@@ -241861,73 +241861,73 @@
 徂,cu,1,common
 径,jing,881,common
 待,dai,954,common
-徇,xun,1,common
-很,hen,1000,common
-徉,yang,1,common
+徇,xun,16,common
+很,hen,999,common
+徉,yang,6,common
 律,lv,893,common
-後,hou,1,common
+後,hou,119,common
 徐,xu,956,common
 徒,tu,902,common
-徕,lai,1,common
+徕,lai,8,common
 徘,pai,175,common
-徜,chang,1,common
-徨,huang,1,common
+徜,chang,6,common
+徨,huang,8,common
 循,xun,859,common
-徭,yao,1,common
+徭,yao,7,common
 微,wei,957,common
 德,de,980,common
-徼,jiao,1,common
+徼,jiao,3,common
 徽,hui,841,common
-心,xin,996,common
+心,xin,999,common
 忄,xin,1,common
 必,bi,977,common
 忆,yi,838,common
 忉,dao,1,common
 忌,ji,874,common
 忍,ren,931,common
-忐,tan,1,common
-忑,te,1,common
-忖,cun,1,common
+忐,tan,11,common
+忑,te,11,common
+忖,cun,11,common
 志,zhi,962,common
 忘,wang,976,common
 忙,mang,985,common
 忝,tian,1,common
 忠,zhong,926,common
-忡,chong,1,common
-忤,wu,1,common
+忡,chong,27,common
+忤,wu,6,common
 忧,you,937,common
 快,kuai,997,common
 忭,bian,1,common
-忮,zhi,1,common
+忮,zhi,3,common
 忱,chen,297,common
 念,nian,961,common
-忸,niu,1,common
+忸,niu,6,common
 忻,xin,123,common
 忽,hu,935,common
-忾,kai,1,common
+忾,kai,5,common
 忿,fen,240,common
 态,tai,906,common
 怂,song,146,common
 怃,wu,1,common
 怄,ou,390,common
-怅,chang,1,common
-怆,chuang,1,common
+怅,chang,20,common
+怆,chuang,15,common
 怊,chao,1,common
 怍,zuo,1,common
-怏,yang,1,common
+怏,yang,17,common
 怒,nu,903,common
 怕,pa,985,common
 怖,bu,321,common
-怙,gu,1,common
+怙,gu,2,common
 怛,da,1,common
 怜,ling,195,common
 怠,dai,258,common
-怡,yi,1,common
+怡,yi,18,common
 急,ji,981,common
 怦,peng,1,common
 性,xing,989,common
 怨,yuan,918,common
-怩,ni,1,common
+怩,ni,5,common
 怪,guai,964,common
 怯,qie,833,common
 怵,chu,624,common
@@ -241941,11 +241941,11 @@
 恐,kong,928,common
 恒,heng,225,common
 恕,shu,865,common
-恙,yang,1,common
+恙,yang,3,common
 恚,hui,1,common
 恝,jia,1,common
 恢,hui,221,common
-恣,ci,1,common
+恣,ci,24,common
 恤,xu,121,common
 恧,er,1,common
 恨,hen,950,common
@@ -241955,45 +241955,45 @@
 恭,gong,233,common
 息,xi,908,common
 恳,ken,203,common
-恸,tong,1,common
-恹,yan,1,common
+恸,tong,25,common
+恹,yan,9,common
 恺,kai,1,common
-恻,ce,1,common
+恻,ce,17,common
 恼,nao,869,common
 恽,yun,1,common
 恿,yong,109,common
-悃,kun,1,common
+悃,kun,3,common
 悄,qiao,166,common
 悉,xi,869,common
-悌,di,1,common
+悌,di,5,common
 悍,han,227,common
-悒,yi,1,common
+悒,yi,2,common
 悔,hui,845,common
-悚,song,1,common
-悛,juan,1,common
+悚,song,16,common
+悛,juan,4,common
 悝,kui,1,common
 悟,wu,868,common
-悠,you,109,common
+悠,you,113,common
 患,huan,958,common
 悦,yue,105,common
 您,nin,993,common
-悫,que,1,common
+悫,que,3,common
 悬,xuan,906,common
-悭,qian,1,common
+悭,qian,4,common
 悯,min,182,common
-悱,fei,1,common
+悱,fei,6,common
 悲,bei,896,common
-悴,cui,1,common
+悴,cui,13,common
 悸,ji,217,common
-悻,xing,1,common
-情,qing,986,common
-惆,chou,1,common
+悻,xing,16,common
+情,qing,999,common
+惆,chou,8,common
 惊,jing,947,common
 惋,wan,135,common
 惑,huo,220,common
 惕,ti,140,common
-惘,wang,1,common
-惚,hu,1,common
+惘,wang,22,common
+惚,hu,8,common
 惜,xi,129,common
 惟,wei,134,common
 惠,hui,864,common
@@ -242002,64 +242002,64 @@
 惨,can,888,common
 惩,cheng,294,common
 惫,bei,346,common
-惬,qie,1,common
+惬,qie,10,common
 惭,can,316,common
 惮,dan,255,common
 惯,guan,910,common
 惰,duo,244,common
 想,xiang,999,common
-惴,zhui,1,common
+惴,zhui,10,common
 惶,huang,222,common
 惹,re,932,common
 惺,xing,123,common
-愀,jiu,1,common
+愀,jiu,2,common
 愁,chou,920,common
-愆,qian,1,common
+愆,qian,8,common
 愈,yu,958,common
 愉,yu,108,common
 愍,min,1,common
-愎,bi,1,common
-意,yi,976,common
-愕,e,1,common
+愎,bi,7,common
+意,yi,999,common
+愕,e,17,common
 愚,yu,840,common
-愠,yun,1,common
+愠,yun,7,common
 愣,leng,920,common
 愤,fen,239,common
-愦,kui,1,common
+愦,kui,2,common
 愧,kui,786,common
-愫,su,1,common
+愫,su,7,common
 愿,yuan,986,common
 慈,ci,272,common
 慊,jian,1,common
 慎,shen,154,common
 慑,she,155,common
 慕,mu,789,common
-慝,ni,1,common
+慝,ni,7,common
 慢,man,958,common
 慧,hui,221,common
 慨,kai,204,common
 慰,wei,133,common
-慵,yong,1,common
+慵,yong,5,common
 慷,kang,204,common
 憋,bie,878,common
 憎,zeng,662,common
-憔,jiao,1,common
-憝,dui,1,common
-憧,chong,1,common
-憩,qi,1,common
-憬,jing,1,common
+憔,jiao,9,common
+憝,dui,2,common
+憧,chong,13,common
+憩,qi,12,common
+憬,jing,8,common
 憷,chu,1,common
 憾,han,227,common
 懂,dong,976,common
 懈,xie,124,common
 懊,ao,466,common
-懋,mao,1,common
-懑,men,1,common
+懋,mao,2,common
+懑,men,8,common
 懒,lan,880,common
 懔,lin,1,common
 懦,nuo,176,common
-懵,meng,1,common
-懿,yi,1,common
+懵,meng,9,common
+懿,yi,3,common
 戈,ge,234,common
 戊,wu,131,common
 戋,jian,1,common
@@ -242068,14 +242068,14 @@
 戎,rong,634,common
 成,cheng,999,common
 戒,jie,892,common
-戕,ji,1,common
+戕,ji,7,common
 或,huo,999,common
 戗,qiang,361,common
 战,zhan,985,common
-戛,ga,1,common
-戟,ji,1,common
-戡,kan,1,common
-戢,ji,1,common
+戛,ga,11,common
+戟,ji,16,common
+戡,kan,2,common
+戢,ji,5,common
 戤,gai,1,common
 戥,deng,1,common
 截,jie,899,common
@@ -242085,16 +242085,16 @@
 戴,dai,970,common
 户,hu,987,common
 戽,hu,1,common
-戾,lei,1,common
-所,suo,1000,common
-扃,jiong,1,common
+戾,lei,22,common
+所,suo,999,common
+扃,jiong,4,common
 扇,shan,908,common
-扈,hu,1,common
-扉,fei,1,common
-手,shou,995,common
+扈,hu,16,common
+扉,fei,14,common
+手,shou,999,common
 扌,shou,1,common
 才,cai,999,common
-打,da,993,common
+打,da,999,common
 扔,reng,943,common
 托,tuo,953,common
 扣,kou,946,common
@@ -242112,7 +242112,7 @@
 扼,e,665,common
 找,zhao,996,common
 承,cheng,904,common
-技,ji,218,common
+技,ji,225,common
 抄,chao,906,common
 抉,jue,206,common
 抑,yi,113,common
@@ -242141,7 +242141,7 @@
 拇,mu,181,common
 拈,nian,758,common
 拉,la,985,common
-拊,fu,1,common
+拊,fu,4,common
 拎,lin,876,common
 拐,guai,902,common
 拒,ju,933,common
@@ -242158,7 +242158,7 @@
 拧,ning,888,common
 拨,bo,944,common
 拭,shi,152,common
-拮,jie,1,common
+拮,jie,6,common
 拯,zheng,97,common
 拱,gong,863,common
 拳,quan,917,common
@@ -242169,7 +242169,7 @@
 持,chi,967,common
 挂,gua,982,common
 指,zhi,994,common
-挈,qie,1,common
+挈,qie,3,common
 按,an,996,common
 挖,wa,965,common
 挚,zhi,95,common
@@ -242207,9 +242207,9 @@
 捣,dao,847,common
 捧,peng,948,common
 捩,lei,1,common
-捭,bai,1,common
+捭,bai,3,common
 据,ju,996,common
-捱,ai,1,common
+捱,ai,2,common
 捶,chui,830,common
 捷,jie,211,common
 捺,na,609,common
@@ -242218,7 +242218,7 @@
 掇,duo,244,common
 授,shou,911,common
 掉,diao,985,common
-掊,pou,1,common
+掊,pou,4,common
 掌,zhang,923,common
 掎,ji,1,common
 掏,tao,942,common
@@ -242236,15 +242236,15 @@
 措,cuo,263,common
 掬,ju,577,common
 掭,tian,1,common
-掮,jian,1,common
+掮,jian,3,common
 掰,bai,740,common
 掳,lu,190,common
 掷,zhi,865,common
 掺,chan,813,common
 掼,guan,515,common
-掾,yuan,1,common
-揄,yao,1,common
-揆,kui,1,common
+掾,yuan,5,common
+揄,yao,5,common
+揆,kui,6,common
 揉,rou,886,common
 揍,zou,797,common
 揎,xuan,1,common
@@ -242256,9 +242256,9 @@
 揩,kai,846,common
 揭,jie,870,common
 揲,die,1,common
-援,yuan,106,common
-揶,ye,1,common
-揸,zha,1,common
+援,yuan,147,common
+揶,ye,5,common
+揸,zha,4,common
 揽,lan,854,common
 揿,qin,1,common
 搀,chan,792,common
@@ -242289,13 +242289,13 @@
 摇,yao,955,common
 摈,bin,330,common
 摊,tan,922,common
-摒,bing,1,common
+摒,bing,10,common
 摔,shuai,919,common
 摞,luo,772,common
 摧,cui,266,common
 摭,shu,1,common
 摹,mo,181,common
-摺,zhe,1,common
+摺,zhe,2,common
 撂,liao,761,common
 撄,ying,1,common
 撅,jue,766,common
@@ -242311,9 +242311,9 @@
 播,bo,897,common
 撰,zhuan,833,common
 撵,nian,803,common
-撷,xie,1,common
+撷,xie,7,common
 撸,lu,773,common
-撺,cuan,1,common
+撺,cuan,11,common
 撼,han,645,common
 擀,gan,561,common
 擂,lei,738,common
@@ -242323,7 +242323,7 @@
 擒,qin,880,common
 擗,pi,1,common
 擞,sou,146,common
-擢,zhuo,1,common
+擢,zhuo,6,common
 擤,xing,487,common
 擦,ca,954,common
 攀,pan,861,common
@@ -242336,18 +242336,18 @@
 攴,pu,1,common
 攵,zhi,1,common
 收,shou,988,common
-攸,you,1,common
+攸,you,11,common
 改,gai,989,common
 攻,gong,954,common
 放,fang,993,common
 政,zheng,953,common
 故,gu,972,common
-效,xiao,125,common
+效,xiao,364,common
 敉,mi,1,common
 敌,di,962,common
 敏,min,894,common
 救,jiu,966,common
-敕,chi,1,common
+敕,chi,15,common
 敖,ao,675,common
 教,jiao,982,common
 敛,lian,826,common
@@ -242360,37 +242360,37 @@
 敲,qiao,942,common
 整,zheng,970,common
 敷,fu,745,common
-文,wen,987,common
+文,wen,999,common
 斋,zhai,822,common
 斌,bin,331,common
-斐,fei,1,common
+斐,fei,7,common
 斑,ban,756,common
-斓,lan,1,common
+斓,lan,7,common
 斗,dou,963,common
 料,liao,949,common
-斛,hu,1,common
+斛,hu,16,common
 斟,zhen,781,common
 斡,guan,132,common
 斤,jin,964,common
 斥,chi,289,common
 斧,fu,237,common
 斩,zhan,904,common
-斫,zhuo,1,common
+斫,zhuo,2,common
 断,duan,982,common
-斯,si,147,common
-新,xin,1000,common
-方,fang,994,common
-旃,dan,1,common
+斯,si,165,common
+新,xin,999,common
+方,fang,999,common
+旃,dan,3,common
 旄,mao,1,common
 旅,lv,949,common
-旆,pei,1,common
+旆,pei,2,common
 旋,xuan,869,common
-旎,ni,1,common
+旎,ni,8,common
 族,zu,948,common
-旒,liu,1,common
-旖,yi,1,common
+旒,liu,4,common
+旖,yi,8,common
 旗,qi,951,common
-无,wu,998,common
+无,wu,999,common
 既,ji,997,common
 旦,dan,765,common
 旧,jiu,988,common
@@ -242398,11 +242398,11 @@
 早,zao,995,common
 旬,xun,839,common
 旭,xu,121,common
-旮,ga,1,common
-旯,la,1,common
+旮,ga,9,common
+旯,la,9,common
 旰,gan,1,common
 旱,han,906,common
-时,shi,1000,common
+时,shi,999,common
 旷,kuang,566,common
 旺,wang,906,common
 昀,yun,1,common
@@ -242411,11 +242411,11 @@
 昆,kun,510,common
 昊,hao,1,common
 昌,chang,849,common
-明,ming,981,common
+明,ming,999,common
 昏,hun,890,common
 易,yi,971,common
 昕,xin,1,common
-昙,tan,1,common
+昙,tan,15,common
 昝,zan,1,common
 星,xing,965,common
 映,ying,879,common
@@ -242423,26 +242423,26 @@
 昧,mei,185,common
 昨,zuo,88,common
 昭,zhao,99,common
-是,shi,1000,common
+是,shi,999,common
 昱,yu,1,common
 昴,mao,1,common
-昵,ni,1,common
+昵,ni,14,common
 昶,chang,1,common
 昼,zhou,658,common
 显,xian,954,common
 晃,huang,927,common
 晋,jin,898,common
 晌,shang,760,common
-晏,yan,1,common
+晏,yan,2,common
 晒,shai,917,common
 晓,xiao,514,common
 晔,ye,1,common
 晕,yun,911,common
-晖,hui,1,common
+晖,hui,15,common
 晗,han,1,common
 晚,wan,986,common
 晟,cheng,1,common
-晡,bu,1,common
+晡,bu,5,common
 晤,wu,131,common
 晦,hui,221,common
 晨,chen,880,common
@@ -242450,25 +242450,25 @@
 晰,xi,130,common
 晴,qing,957,common
 晶,jing,209,common
-晷,gui,1,common
+晷,gui,5,common
 智,zhi,915,common
 晾,liang,747,common
 暂,zan,918,common
-暄,xuan,1,common
+暄,xuan,8,common
 暇,xia,128,common
 暌,kui,1,common
 暑,shu,149,common
 暗,an,954,common
-暝,ming,1,common
-暧,ai,1,common
+暝,ming,4,common
+暧,ai,7,common
 暨,ji,1,common
 暮,mu,180,common
 暹,xian,1,common
 暾,tun,1,common
 曙,shu,149,common
 曛,xun,1,common
-曦,xi,1,common
-曩,nang,1,common
+曦,xi,11,common
+曩,nang,4,common
 曰,yue,853,common
 曲,qu,959,common
 曳,ye,115,common
@@ -242476,16 +242476,16 @@
 曹,cao,911,common
 替,ti,966,common
 最,zui,999,common
-有,you,1000,common
+有,you,999,common
 朊,guan,1,common
 朋,peng,173,common
 服,fu,976,common
 朐,ju,1,common
 朔,shuo,147,common
-朕,zhen,1,common
+朕,zhen,3,common
 朗,lang,198,common
 望,wang,984,common
-朦,meng,1,common
+朦,meng,9,common
 木,mu,962,common
 未,wei,996,common
 末,mo,970,common
@@ -242503,11 +242503,11 @@
 村,cun,993,common
 杖,zhang,100,common
 杜,du,873,common
-杞,qi,1,common
+杞,qi,14,common
 束,shu,913,common
 杠,gang,784,common
 条,tiao,999,common
-来,lai,1000,common
+来,lai,999,common
 杨,yang,975,common
 杩,ma,1,common
 杪,miao,1,common
@@ -242515,13 +242515,13 @@
 杯,bei,983,common
 杰,jie,211,common
 杲,gao,1,common
-杵,chu,1,common
-杷,ba,1,common
-杼,zhu,1,common
+杵,chu,3,common
+杷,ba,6,common
+杼,zhu,4,common
 松,song,929,common
 极,ji,993,common
 构,gou,865,common
-枇,pi,1,common
+枇,pi,6,common
 枉,wang,794,common
 枋,fang,1,common
 析,xi,130,common
@@ -242533,14 +242533,14 @@
 枞,cong,1,common
 枢,shu,150,common
 枣,zao,865,common
-枥,li,1,common
+枥,li,4,common
 枧,jian,1,common
 枨,cheng,1,common
 枪,qiang,969,common
 枫,feng,662,common
-枭,xiao,1,common
+枭,xiao,14,common
 枰,ping,1,common
-枳,ji,1,common
+枳,ji,2,common
 枵,xiao,1,common
 架,jia,978,common
 枷,jia,792,common
@@ -242554,22 +242554,22 @@
 柔,rou,827,common
 柘,zhe,1,common
 柙,jia,1,common
-柝,tuo,1,common
+柝,tuo,2,common
 柞,ze,88,common
 柠,chu,177,common
 柢,di,1,common
-柩,jiu,1,common
+柩,jiu,8,common
 柬,jian,215,common
 柯,ke,787,common
 柰,nai,1,common
 柱,zhu,892,common
 柳,liu,910,common
 柿,shi,152,common
-栀,zhi,1,common
+栀,zhi,2,common
 栅,shan,101,common
 标,biao,930,common
 栈,zhan,100,common
-栉,zhi,1,common
+栉,zhi,14,common
 栊,long,1,common
 栋,dong,880,common
 栌,lu,1,common
@@ -242578,7 +242578,7 @@
 栓,shuan,704,common
 栗,li,758,common
 栝,gua,1,common
-栩,xu,1,common
+栩,xu,14,common
 株,zhu,952,common
 栲,kao,1,common
 栳,lao,1,common
@@ -242586,9 +242586,9 @@
 根,gen,986,common
 格,ge,936,common
 栽,zai,931,common
-栾,luan,1,common
-桀,jie,1,common
-桁,hang,1,common
+栾,luan,2,common
+桀,jie,11,common
+桁,hang,6,common
 桂,gui,875,common
 桃,tao,872,common
 桄,guang,1,common
@@ -242598,22 +242598,22 @@
 桉,an,1,common
 桊,juan,1,common
 桌,zhuo,923,common
-桎,zhi,1,common
+桎,zhi,7,common
 桐,tong,139,common
 桑,sang,873,common
 桓,huan,223,common
 桕,gao,1,common
-桠,ya,1,common
-桡,rao,1,common
+桠,ya,2,common
+桡,rao,5,common
 桢,zhen,1,common
 档,dang,884,common
 桤,qi,1,common
 桥,qiao,971,common
-桦,hua,1,common
+桦,hua,5,common
 桧,gui,1,common
 桨,jiang,806,common
 桩,zhuang,914,common
-桫,sha,1,common
+桫,sha,3,common
 桴,fu,1,common
 桶,tong,923,common
 桷,jiao,1,common
@@ -242621,8 +242621,8 @@
 梃,ting,1,common
 梅,mei,943,common
 梆,bang,421,common
-梏,gao,1,common
-梓,zi,1,common
+梏,gao,7,common
+梓,zi,12,common
 梗,geng,831,common
 梢,shao,850,common
 梦,meng,979,common
@@ -242632,9 +242632,9 @@
 梯,ti,141,common
 械,xie,124,common
 梳,shu,859,common
-梵,fan,1,common
+梵,fan,9,common
 检,jian,936,common
-棂,ling,1,common
+棂,ling,5,common
 棉,mian,907,common
 棍,gun,784,common
 棒,bang,904,common
@@ -242646,17 +242646,17 @@
 棰,chui,1,common
 棱,leng,747,common
 棵,ke,967,common
-棹,zhao,1,common
+棹,zhao,9,common
 棺,guan,230,common
 棼,fen,1,common
-椁,guo,1,common
+椁,guo,4,common
 椅,yi,113,common
 椋,liang,1,common
 植,zhi,869,common
 椐,ju,1,common
-椟,du,1,common
+椟,du,3,common
 椠,qian,1,common
-椤,luo,1,common
+椤,luo,2,common
 椭,tuo,137,common
 椰,ye,115,common
 椴,duan,1,common
@@ -242668,38 +242668,38 @@
 楚,chu,858,common
 楝,lian,1,common
 楞,leng,197,common
-楠,nan,1,common
-楣,mei,1,common
+楠,nan,7,common
+楣,mei,7,common
 楦,xuan,1,common
-楫,ji,1,common
-楮,chu,1,common
+楫,ji,7,common
+楮,chu,3,common
 楱,cou,1,common
 楸,qiu,1,common
-楹,ying,1,common
+楹,ying,14,common
 楼,lou,984,common
 榀,pin,1,common
-榄,lan,1,common
+榄,lan,23,common
 榆,yu,652,common
 榇,chen,1,common
-榈,lv,1,common
+榈,lv,6,common
 榉,ju,1,common
 榍,xiao,1,common
 榔,lang,198,common
-榕,rong,1,common
+榕,rong,6,common
 榘,ju,1,common
-榛,zhen,1,common
+榛,zhen,3,common
 榧,fei,1,common
 榨,zha,647,common
 榫,sun,1,common
-榭,xie,1,common
+榭,xie,5,common
 榱,cui,1,common
 榴,liu,192,common
 榷,que,162,common
-榻,ta,1,common
-槁,gao,1,common
+榻,ta,39,common
+槁,gao,6,common
 槊,shuo,1,common
 槌,chui,700,common
-槎,cha,1,common
+槎,cha,3,common
 槐,huai,775,common
 槔,gao,1,common
 槠,zhu,1,common
@@ -242714,14 +242714,14 @@
 横,heng,950,common
 樯,qiang,1,common
 樱,ying,111,common
-樵,qiao,1,common
-樽,zun,1,common
+樵,qiao,7,common
+樽,zun,9,common
 樾,yue,1,common
-橄,gan,1,common
+橄,gan,22,common
 橇,qiao,166,common
-橐,tuo,1,common
+橐,tuo,2,common
 橘,ju,623,common
-橛,jue,1,common
+橛,jue,2,common
 橡,xiang,126,common
 橥,zhu,1,common
 橱,chu,655,common
@@ -242744,10 +242744,10 @@
 欧,ou,951,common
 欲,yu,971,common
 欷,xi,1,common
-欹,yi,1,common
+欹,yi,2,common
 欺,qi,868,common
 款,kuan,973,common
-歃,sha,1,common
+歃,sha,2,common
 歆,xin,1,common
 歇,xie,903,common
 歉,qian,166,common
@@ -242764,18 +242764,18 @@
 殁,mo,1,common
 殂,cu,1,common
 殃,yang,117,common
-殄,tian,1,common
+殄,tian,5,common
 殆,dai,259,common
-殇,shang,1,common
+殇,shang,5,common
 殉,xun,119,common
 殊,shu,833,common
 残,can,934,common
-殍,piao,1,common
-殒,yun,1,common
-殓,lian,1,common
-殚,dan,1,common
+殍,piao,2,common
+殒,yun,4,common
+殓,lian,12,common
+殚,dan,6,common
 殛,ji,1,common
-殡,bin,1,common
+殡,bin,25,common
 殪,yi,1,common
 殳,shu,1,common
 殴,ou,176,common
@@ -242783,13 +242783,13 @@
 殷,yin,750,common
 殿,dian,895,common
 毁,hui,940,common
-毂,gu,1,common
+毂,gu,8,common
 毅,yi,112,common
 毋,wu,760,common
 母,mu,961,common
 每,mei,998,common
 毒,du,948,common
-毓,yu,1,common
+毓,yu,4,common
 毕,bi,921,common
 毖,bi,340,common
 毗,bi,172,common
@@ -242802,14 +242802,14 @@
 毳,cui,1,common
 毵,san,1,common
 毹,shu,1,common
-毽,jian,1,common
-氅,chang,1,common
+毽,jian,4,common
+氅,chang,5,common
 氆,pu,1,common
 氇,lu,1,common
 氍,qu,1,common
 氐,di,1,common
-民,min,989,common
-气,qi,990,common
+民,min,999,common
+气,qi,999,common
 氕,pie,1,common
 氖,nai,866,common
 氘,dao,1,common
@@ -242819,7 +242819,7 @@
 氟,fu,766,common
 氡,dong,504,common
 氢,qing,877,common
-氤,yin,1,common
+氤,yin,5,common
 氦,hai,256,common
 氧,yang,896,common
 氨,an,802,common
@@ -242827,8 +242827,8 @@
 氪,ke,1,common
 氮,dan,852,common
 氰,qing,164,common
-氲,yun,1,common
-水,shui,998,common
+氲,yun,5,common
+水,shui,999,common
 永,yong,945,common
 氽,tun,1,common
 汀,ding,139,common
@@ -242836,7 +242836,7 @@
 求,qiu,987,common
 汆,cuan,139,common
 汇,hui,918,common
-汊,cha,1,common
+汊,cha,3,common
 汐,xi,129,common
 汔,qi,1,common
 汕,shan,156,common
@@ -242846,7 +242846,7 @@
 江,jiang,984,common
 池,chi,908,common
 汨,mi,1,common
-汩,gu,1,common
+汩,gu,13,common
 汪,wang,887,common
 汰,tai,143,common
 汲,ji,576,common
@@ -242855,9 +242855,9 @@
 汽,qi,809,common
 汾,fen,240,common
 沅,yuan,1,common
-沆,hang,1,common
+沆,hang,4,common
 沉,chen,933,common
-沐,mu,1,common
+沐,mu,35,common
 沔,mian,1,common
 沙,sha,947,common
 沛,pei,173,common
@@ -242872,7 +242872,7 @@
 沫,mo,622,common
 沭,shu,1,common
 沮,ju,207,common
-沱,tuo,1,common
+沱,tuo,4,common
 沲,tuo,1,common
 河,he,984,common
 沸,fei,739,common
@@ -242886,12 +242886,12 @@
 泉,quan,912,common
 泐,le,1,common
 泓,hong,662,common
-泔,gan,1,common
-法,fa,997,common
+泔,gan,5,common
+法,fa,999,common
 泖,mao,1,common
 泗,si,1,common
 泞,chu,177,common
-泠,leng,1,common
+泠,leng,4,common
 泡,pao,961,common
 泣,qi,168,common
 泥,ni,977,common
@@ -242899,7 +242899,7 @@
 泪,lei,945,common
 泫,xian,1,common
 泮,pan,1,common
-泯,min,1,common
+泯,min,7,common
 泰,tai,934,common
 泱,yang,1,common
 泳,yong,110,common
@@ -242909,9 +242909,9 @@
 泻,xie,807,common
 泼,po,863,common
 泽,ze,102,common
-泾,jing,1,common
+泾,jing,7,common
 洁,jie,819,common
-洄,hui,1,common
+洄,hui,3,common
 洇,yan,1,common
 洋,yang,956,common
 洌,lie,1,common
@@ -242933,8 +242933,8 @@
 活,huo,988,common
 洼,wa,779,common
 派,pai,990,common
-流,liu,985,common
-浃,jia,1,common
+流,liu,999,common
+浃,jia,6,common
 浆,jiang,214,common
 浇,jiao,887,common
 浈,zhen,1,common
@@ -242942,15 +242942,15 @@
 测,ce,928,common
 浍,kuai,1,common
 济,ji,936,common
-浏,liu,1,common
+浏,liu,13,common
 浑,hun,824,common
 浓,nong,919,common
 浔,xun,1,common
 浙,zhe,854,common
-浜,bang,1,common
+浜,bang,2,common
 浞,zhuo,1,common
 浠,xi,1,common
-浣,huan,1,common
+浣,huan,6,common
 浦,pu,748,common
 浩,hao,227,common
 浪,lang,934,common
@@ -242966,8 +242966,8 @@
 涌,yong,941,common
 涎,xian,127,common
 涑,su,1,common
-涓,juan,1,common
-涔,cen,1,common
+涓,juan,11,common
+涔,cen,8,common
 涕,ti,140,common
 涛,tao,142,common
 涝,lao,783,common
@@ -242984,13 +242984,13 @@
 涫,guan,1,common
 涮,shuan,736,common
 涯,ya,119,common
-液,ye,114,common
+液,ye,139,common
 涵,han,228,common
 涸,gu,226,common
 涿,zhuo,1,common
 淀,dian,248,common
 淄,zi,90,common
-淅,xi,1,common
+淅,xi,9,common
 淆,xiao,125,common
 淇,qi,1,common
 淋,lin,937,common
@@ -242998,7 +242998,7 @@
 淑,shu,150,common
 淖,nao,179,common
 淘,tao,798,common
-淙,cong,1,common
+淙,cong,10,common
 淝,fei,1,common
 淞,song,1,common
 淠,pei,1,common
@@ -243017,28 +243017,28 @@
 渊,yuan,825,common
 渌,lu,1,common
 渍,zi,90,common
-渎,du,1,common
+渎,du,21,common
 渐,jian,214,common
 渔,yu,838,common
 渖,shen,1,common
 渗,shen,776,common
-渚,zhu,1,common
+渚,zhu,3,common
 渝,yu,895,common
 渡,du,919,common
 渣,zha,817,common
 渤,bo,324,common
-渥,wo,1,common
+渥,wo,13,common
 温,wen,942,common
-渫,die,1,common
+渫,die,2,common
 渭,wei,133,common
 港,gang,959,common
-渲,xuan,1,common
+渲,xuan,8,common
 游,you,969,common
 渺,miao,182,common
 湃,bai,175,common
-湄,mei,1,common
+湄,mei,2,common
 湍,tuan,137,common
-湎,mian,1,common
+湎,mian,6,common
 湓,pen,1,common
 湔,jian,1,common
 湖,hu,966,common
@@ -243054,7 +243054,7 @@
 源,yuan,959,common
 溘,ke,1,common
 溜,liu,919,common
-溟,ming,1,common
+溟,ming,4,common
 溢,yi,859,common
 溥,pu,1,common
 溧,li,1,common
@@ -243065,11 +243065,11 @@
 溶,rong,817,common
 溷,hun,1,common
 溻,ta,1,common
-溽,ru,1,common
+溽,ru,2,common
 滁,chu,282,common
-滂,pang,1,common
+滂,pang,4,common
 滇,dian,813,common
-滋,zi,90,common
+滋,zi,105,common
 滏,fu,1,common
 滓,zai,90,common
 滔,tao,142,common
@@ -243095,8 +243095,8 @@
 演,yan,959,common
 漠,mo,181,common
 漤,lan,1,common
-漩,xuan,1,common
-漪,yi,1,common
+漩,xuan,7,common
+漪,yi,6,common
 漫,man,871,common
 漭,mang,1,common
 漯,lei,1,common
@@ -243105,23 +243105,23 @@
 漶,huan,1,common
 漾,yang,671,common
 潆,ying,1,common
-潇,xiao,1,common
+潇,xiao,18,common
 潋,lian,1,common
 潍,wei,134,common
 潘,pan,872,common
 潜,qian,871,common
 潞,lu,190,common
-潢,huang,1,common
+潢,huang,8,common
 潭,tan,766,common
 潮,chao,945,common
 潲,shao,1,common
-潴,zhu,1,common
-潸,shan,1,common
-潺,chan,1,common
+潴,zhu,2,common
+潸,shan,13,common
+潺,chan,13,common
 潼,tong,1,common
 澈,che,299,common
 澉,gan,1,common
-澌,si,1,common
+澌,si,2,common
 澍,shu,1,common
 澎,peng,173,common
 澜,lan,199,common
@@ -243131,22 +243131,22 @@
 激,ji,872,common
 濂,lian,1,common
 濉,sui,1,common
-濑,lai,1,common
+濑,lai,7,common
 濒,bin,331,common
 濞,bi,1,common
 濠,hao,1,common
-濡,ru,1,common
+濡,ru,15,common
 濮,pu,1,common
-濯,di,1,common
-瀚,han,1,common
-瀛,ying,1,common
-瀣,xie,1,common
+濯,di,3,common
+瀚,han,11,common
+瀛,ying,4,common
+瀣,xie,4,common
 瀵,fen,1,common
 瀹,yao,1,common
 灌,guan,919,common
 灏,hao,1,common
 灞,ba,1,common
-火,huo,980,common
+火,huo,999,common
 灬,huo,1,common
 灭,mie,941,common
 灰,hui,951,common
@@ -243181,7 +243181,7 @@
 烂,lan,928,common
 烃,ting,139,common
 烈,lie,814,common
-烊,yang,1,common
+烊,yang,3,common
 烘,hong,696,common
 烙,lao,742,common
 烛,zhu,737,common
@@ -243209,7 +243209,7 @@
 焯,chao,1,common
 焰,yan,117,common
 焱,yan,1,common
-然,ran,939,common
+然,ran,999,common
 煅,duan,453,common
 煊,nuan,1,common
 煌,huang,222,common
@@ -243217,7 +243217,7 @@
 煜,yu,1,common
 煞,sha,850,common
 煤,mei,963,common
-煦,xu,1,common
+煦,xu,9,common
 照,zhao,976,common
 煨,wei,659,common
 煮,zhu,905,common
@@ -243231,41 +243231,41 @@
 熏,xun,835,common
 熔,rong,712,common
 熘,liu,567,common
-熠,yi,1,common
+熠,yi,12,common
 熬,ao,924,common
 熳,man,1,common
-熹,xi,1,common
+熹,xi,3,common
 燃,ran,869,common
 燎,liao,690,common
 燔,fan,1,common
 燕,yan,875,common
 燠,ao,1,common
 燥,zao,102,common
-燧,sui,1,common
+燧,sui,8,common
 燮,xie,1,common
 燹,xian,1,common
 爝,jue,1,common
-爨,cuan,1,common
+爨,cuan,8,common
 爬,pa,964,common
 爰,yuan,1,common
 爱,ai,995,common
 父,fu,938,common
 爷,ye,941,common
 爹,die,943,common
-爻,xiao,1,common
+爻,xiao,3,common
 爽,shuang,821,common
 爿,ban,1,common
 片,pian,993,common
 版,ban,981,common
 牌,pai,972,common
-牍,du,1,common
-牒,die,1,common
-牖,you,1,common
+牍,du,25,common
+牒,die,15,common
+牖,you,3,common
 牙,ya,942,common
 牛,niu,980,common
 牝,pin,1,common
 牢,lao,903,common
-牦,mao,1,common
+牦,mao,8,common
 牧,mu,890,common
 牮,jian,1,common
 牯,gu,1,common
@@ -243277,12 +243277,12 @@
 牿,gao,1,common
 犀,xi,129,common
 犁,li,802,common
-犄,ji,1,common
+犄,ji,6,common
 犊,du,632,common
 犋,ju,124,common
-犍,jian,1,common
+犍,jian,4,common
 犏,pian,1,common
-犒,kao,1,common
+犒,kao,8,common
 犟,jiang,648,common
 犬,quan,841,common
 犭,quan,1,common
@@ -243290,7 +243290,7 @@
 犰,chou,1,common
 犴,an,1,common
 状,zhuang,919,common
-犷,guang,1,common
+犷,guang,8,common
 犸,ma,1,common
 犹,you,903,common
 狁,yun,1,common
@@ -243298,69 +243298,69 @@
 狃,niu,1,common
 狄,di,600,common
 狈,bei,346,common
-狍,pao,1,common
-狎,jia,1,common
+狍,pao,3,common
+狎,jia,8,common
 狐,hu,740,common
-狒,fei,1,common
+狒,fei,2,common
 狗,gou,969,common
 狙,ju,207,common
 狞,ning,177,common
 狠,hen,898,common
 狡,jiao,213,common
 狨,rong,1,common
-狩,shou,1,common
+狩,shou,10,common
 独,du,958,common
 狭,xia,796,common
 狮,shi,153,common
-狯,kuai,1,common
+狯,kuai,2,common
 狰,zheng,97,common
 狱,yu,829,common
-狲,sun,1,common
+狲,sun,6,common
 狳,yu,1,common
 狴,bi,1,common
 狷,juan,1,common
 狸,li,197,common
-狺,yan,1,common
+狺,yan,3,common
 狻,suan,1,common
 狼,lang,918,common
 猁,li,1,common
 猃,xian,1,common
 猊,ni,1,common
 猓,guo,1,common
-猕,mi,1,common
+猕,mi,11,common
 猖,chang,305,common
 猗,e,1,common
 猛,meng,945,common
 猜,cai,928,common
-猝,cu,1,common
+猝,cu,24,common
 猞,she,1,common
-猡,luo,1,common
-猢,hu,1,common
-猥,wei,1,common
+猡,luo,2,common
+猢,hu,6,common
+猥,wei,12,common
 猩,xing,123,common
 猪,zhu,967,common
 猫,mao,951,common
-猬,wei,1,common
+猬,wei,5,common
 献,xian,959,common
 猱,nao,1,common
 猴,hou,846,common
-猷,qiu,1,common
+猷,qiu,5,common
 猸,mei,1,common
 猹,cha,1,common
 猾,hua,223,common
 猿,yuan,759,common
 獍,jing,1,common
-獐,zhang,1,common
+獐,zhang,3,common
 獒,ao,194,common
-獗,jue,1,common
-獠,liao,1,common
+獗,jue,8,common
+獠,liao,4,common
 獬,xie,1,common
 獭,ta,144,common
 獯,xun,1,common
 獾,huan,704,common
 玉,yu,949,common
 玎,ding,1,common
-玑,ji,1,common
+玑,ji,2,common
 玖,jiu,723,common
 玛,ma,187,common
 玢,bin,1,common
@@ -243370,20 +243370,20 @@
 环,huan,968,common
 现,xian,980,common
 玲,ling,192,common
-玳,dai,1,common
-玷,dian,1,common
-玺,xi,1,common
+玳,dai,5,common
+玷,dian,9,common
+玺,xi,8,common
 玻,bo,328,common
-珀,po,1,common
+珀,po,5,common
 珂,ke,1,common
-珈,jia,1,common
+珈,jia,3,common
 珉,min,1,common
 珊,shan,157,common
-珍,zhen,98,common
+珍,zhen,141,common
 珐,fa,242,common
-珑,long,1,common
-珙,gong,1,common
-珞,luo,1,common
+珑,long,25,common
+珙,gong,2,common
+珞,luo,5,common
 珠,zhu,938,common
 珥,er,1,common
 珧,yao,1,common
@@ -243392,7 +243392,7 @@
 珲,hui,1,common
 球,qiu,972,common
 琅,lang,198,common
-理,li,966,common
+理,li,982,common
 琉,liu,192,common
 琊,ya,1,common
 琏,lian,1,common
@@ -243400,10 +243400,10 @@
 琚,ju,1,common
 琛,chen,1,common
 琢,zhuo,91,common
-琥,hu,1,common
+琥,hu,5,common
 琦,qi,1,common
 琨,kun,1,common
-琪,qi,1,common
+琪,qi,3,common
 琬,wan,1,common
 琮,cong,1,common
 琰,yan,1,common
@@ -243412,12 +243412,12 @@
 琵,pi,172,common
 琶,ba,175,common
 琼,qiong,946,common
-瑁,mao,1,common
+瑁,mao,5,common
 瑗,yuan,1,common
-瑙,nao,1,common
+瑙,nao,6,common
 瑚,hu,224,common
 瑛,ying,1,common
-瑜,yu,1,common
+瑜,yu,8,common
 瑞,rui,159,common
 瑟,se,158,common
 瑭,tang,1,common
@@ -243425,7 +243425,7 @@
 瑶,yao,116,common
 瑷,ai,1,common
 瑾,jin,1,common
-璀,cui,1,common
+璀,cui,7,common
 璁,cong,1,common
 璃,li,195,common
 璇,xuan,1,common
@@ -243433,9 +243433,9 @@
 璎,ying,1,common
 璐,lu,1,common
 璜,huang,1,common
-璞,pu,1,common
-璧,bi,1,common
-璨,can,1,common
+璞,pu,3,common
+璧,bi,21,common
+璨,can,7,common
 璩,ju,1,common
 璺,wen,1,common
 瓒,zan,1,common
@@ -243447,13 +243447,13 @@
 瓤,rang,520,common
 瓦,wa,962,common
 瓮,weng,712,common
-瓯,ou,1,common
-瓴,ling,1,common
+瓯,ou,3,common
+瓴,ling,6,common
 瓶,ping,948,common
 瓷,ci,843,common
 瓿,pou,1,common
 甄,zhen,403,common
-甍,meng,1,common
+甍,meng,3,common
 甏,bang,1,common
 甑,zeng,1,common
 甓,pi,1,common
@@ -243461,27 +243461,27 @@
 甙,dai,1,common
 甚,shen,966,common
 甜,tian,926,common
-生,sheng,993,common
+生,sheng,999,common
 甥,sheng,153,common
-用,yong,1000,common
+用,yong,999,common
 甩,shuai,899,common
 甫,fu,238,common
-甬,yong,1,common
+甬,yong,10,common
 甭,beng,886,common
 甯,ning,1,common
 田,tian,977,common
 由,you,999,common
 甲,jia,964,common
 申,shen,841,common
-电,dian,992,common
+电,dian,999,common
 男,nan,982,common
 甸,dian,248,common
 画,hua,989,common
 甾,zai,1,common
-畀,bi,1,common
+畀,bi,2,common
 畅,chang,837,common
 畈,fan,1,common
-畋,tian,1,common
+畋,tian,2,common
 界,jie,970,common
 畎,quan,1,common
 畏,wei,824,common
@@ -243489,17 +243489,17 @@
 畛,zhen,1,common
 略,lve,960,common
 畦,qi,633,common
-畲,she,1,common
+畲,she,5,common
 畴,chou,286,common
 畸,ji,219,common
-畹,wan,1,common
-畿,ji,1,common
+畹,wan,2,common
+畿,ji,6,common
 疃,tuan,190,common
 疆,jiang,805,common
 疑,yi,940,common
 疒,chuang,1,common
 疔,ding,112,common
-疖,jie,1,common
+疖,jie,2,common
 疗,liao,194,common
 疙,ge,234,common
 疚,jiu,207,common
@@ -243517,7 +243517,7 @@
 疱,pao,343,common
 疲,pi,172,common
 疳,gan,1,common
-疴,e,1,common
+疴,e,3,common
 疵,ci,273,common
 疸,da,1,common
 疹,zhen,98,common
@@ -243531,7 +243531,7 @@
 痈,yong,546,common
 痉,jing,209,common
 痊,quan,162,common
-痍,yi,1,common
+痍,yi,8,common
 痒,yang,787,common
 痔,zhi,95,common
 痕,hen,226,common
@@ -243544,16 +243544,16 @@
 痤,cuo,1,common
 痦,wu,1,common
 痧,sha,355,common
-痨,lao,1,common
+痨,lao,6,common
 痪,huan,222,common
-痫,xian,1,common
+痫,xian,5,common
 痰,tan,873,common
-痱,fei,1,common
+痱,fei,3,common
 痴,chi,830,common
 痹,bi,339,common
-痼,gu,1,common
-痿,wei,1,common
-瘀,yu,1,common
+痼,gu,6,common
+痿,wei,4,common
+瘀,yu,3,common
 瘁,cui,265,common
 瘃,zhu,1,common
 瘅,dan,1,common
@@ -243563,11 +243563,11 @@
 瘕,jia,1,common
 瘗,yi,1,common
 瘘,lou,1,common
-瘙,sao,1,common
+瘙,sao,2,common
 瘛,chi,1,common
 瘟,wen,133,common
-瘠,ji,1,common
-瘢,ban,1,common
+瘠,ji,12,common
+瘢,ban,4,common
 瘤,liu,769,common
 瘦,shou,935,common
 瘩,da,261,common
@@ -243579,7 +243579,7 @@
 瘴,zhang,99,common
 瘵,ji,1,common
 瘸,que,791,common
-瘼,mo,1,common
+瘼,mo,2,common
 瘾,yin,803,common
 瘿,ying,1,common
 癀,huang,1,common
@@ -243587,23 +243587,23 @@
 癌,ai,808,common
 癍,ban,78,common
 癔,yi,1,common
-癖,pi,1,common
+癖,pi,16,common
 癜,dian,1,common
-癞,lai,1,common
+癞,lai,7,common
 癣,xuan,450,common
-癫,dian,1,common
-癯,qu,1,common
+癫,dian,16,common
+癯,qu,4,common
 癸,gui,719,common
 登,deng,968,common
 皂,zao,102,common
 皆,jie,967,common
 皇,huang,581,common
-皈,fan,1,common
+皈,fan,7,common
 皋,gao,235,common
-皎,jiao,1,common
+皎,jiao,9,common
 皑,ai,493,common
-皓,hao,1,common
-皙,xi,1,common
+皓,hao,14,common
+皙,xi,6,common
 皤,fan,1,common
 皮,pi,960,common
 皱,zhou,909,common
@@ -243624,75 +243624,75 @@
 盖,gai,976,common
 盗,dao,908,common
 盘,pan,966,common
-盥,guan,1,common
+盥,guan,3,common
 目,mu,953,common
 盱,xu,1,common
 盲,mang,186,common
 直,zhi,983,common
-相,xiang,997,common
-盹,dun,1,common
+相,xiang,999,common
+盹,dun,9,common
 盼,pan,924,common
 眄,mian,1,common
-眇,miao,1,common
-眈,dan,1,common
+眇,miao,3,common
+眈,dan,19,common
 眉,mei,900,common
 看,kan,971,common
 眍,kou,40,common
 眙,chi,1,common
-眚,sheng,1,common
+眚,sheng,4,common
 真,zhen,995,common
 眠,mian,183,common
 眢,wan,1,common
-眦,zi,1,common
+眦,zi,5,common
 眭,kui,1,common
 眯,mi,896,common
 眵,chi,1,common
 眶,kuang,201,common
 眷,juan,206,common
-眸,mou,1,common
+眸,mou,23,common
 眺,tiao,140,common
-眼,yan,985,common
+眼,yan,999,common
 睁,zheng,930,common
 睃,jun,1,common
 睇,di,1,common
-睐,lai,1,common
-睑,jian,1,common
-睚,ya,1,common
+睐,lai,8,common
+睑,jian,5,common
+睚,ya,3,common
 睛,jing,687,common
 睡,shui,973,common
-睢,sui,1,common
+睢,sui,5,common
 督,du,246,common
-睥,bi,1,common
+睥,bi,3,common
 睦,mu,180,common
-睨,ni,1,common
+睨,ni,15,common
 睫,jie,211,common
 睬,cai,686,common
 睹,du,785,common
-睽,gui,1,common
-睾,gao,1,common
-睿,rui,1,common
+睽,gui,22,common
+睾,gao,4,common
+睿,rui,8,common
 瞀,mao,1,common
 瞄,miao,760,common
 瞅,chou,917,common
-瞌,ke,1,common
+瞌,ke,13,common
 瞍,sou,1,common
 瞎,xia,908,common
-瞑,mian,1,common
+瞑,mian,14,common
 瞒,man,889,common
 瞟,piao,808,common
-瞠,cheng,1,common
+瞠,cheng,10,common
 瞢,meng,1,common
 瞥,pie,859,common
 瞧,qiao,955,common
 瞩,zhu,93,common
 瞪,deng,925,common
 瞬,shun,148,common
-瞰,gan,1,common
+瞰,gan,14,common
 瞳,tong,139,common
 瞵,lin,1,common
 瞻,zhan,680,common
-瞽,gu,1,common
-矍,jue,1,common
+瞽,gu,4,common
+矍,jue,5,common
 矗,chu,281,common
 矛,mao,674,common
 矢,shi,152,common
@@ -243705,7 +243705,7 @@
 短,duan,986,common
 矮,ai,907,common
 矶,ji,1,common
-矸,an,1,common
+矸,an,5,common
 矽,xi,130,common
 矾,fan,350,common
 矿,kuang,938,common
@@ -243722,20 +243722,20 @@
 砘,dun,421,common
 砚,yan,647,common
 砜,feng,1,common
-砝,fa,1,common
+砝,fa,5,common
 砟,zha,1,common
-砣,tuo,1,common
-砥,di,1,common
+砣,tuo,3,common
+砥,di,12,common
 砦,chai,1,common
 砧,zhen,98,common
 砩,fei,1,common
 砬,la,1,common
-砭,bian,1,common
+砭,bian,4,common
 破,po,980,common
 砷,shen,154,common
 砸,za,927,common
 砹,ai,1,common
-砺,li,1,common
+砺,li,12,common
 砻,long,1,common
 砼,tong,1,common
 砾,li,196,common
@@ -243765,7 +243765,7 @@
 碘,dian,742,common
 碚,bei,1,common
 碛,qi,1,common
-碜,chen,1,common
+碜,chen,6,common
 碟,die,833,common
 碡,du,1,common
 碣,jie,1,common
@@ -243785,9 +243785,9 @@
 磐,pan,175,common
 磔,jie,1,common
 磕,ke,862,common
-磙,gun,1,common
+磙,gun,4,common
 磨,mo,939,common
-磬,qing,1,common
+磬,qing,5,common
 磲,qu,1,common
 磴,deng,1,common
 磺,huang,222,common
@@ -243796,40 +243796,40 @@
 礓,jiang,1,common
 礞,meng,1,common
 礤,ca,1,common
-礴,bo,1,common
+礴,bo,16,common
 礻,shi,1,common
 礼,li,952,common
 社,she,977,common
-祀,si,1,common
+祀,si,28,common
 祁,qi,597,common
 祆,xian,1,common
 祈,qi,168,common
-祉,zhi,1,common
+祉,zhi,13,common
 祓,ba,1,common
 祖,zu,866,common
-祗,zhi,1,common
-祚,zuo,1,common
-祜,gu,1,common
+祗,zhi,2,common
+祚,zuo,9,common
+祜,gu,2,common
 祝,zhu,910,common
 神,shen,985,common
 祟,sui,145,common
-祠,ci,1,common
+祠,ci,32,common
 祢,mi,1,common
 祥,xiang,896,common
-祧,tiao,1,common
+祧,tiao,4,common
 票,piao,972,common
 祯,zhen,1,common
 祷,dao,251,common
 祸,huo,905,common
 祺,qi,1,common
-禀,bin,1,common
+禀,bin,34,common
 禁,jin,931,common
 禄,lu,190,common
 禊,xi,1,common
 福,fu,947,common
 禚,gao,1,common
 禧,xi,1,common
-禳,rang,1,common
+禳,rang,2,common
 禹,yu,107,common
 禺,ou,1,common
 离,li,986,common
@@ -243846,11 +243846,11 @@
 秒,miao,953,common
 秕,bi,1,common
 租,zu,934,common
-秣,mo,1,common
+秣,mo,9,common
 秦,qin,930,common
 秧,yang,781,common
 秩,zhi,95,common
-秫,shu,1,common
+秫,shu,4,common
 秭,zi,1,common
 积,ji,941,common
 秸,jie,212,common
@@ -243863,47 +243863,47 @@
 程,cheng,916,common
 稍,shao,957,common
 税,shui,950,common
-稔,nian,1,common
+稔,nian,13,common
 稗,bai,439,common
 稚,zhi,95,common
-稞,ke,1,common
+稞,ke,7,common
 稠,chou,703,common
-稣,su,1,common
+稣,su,9,common
 稳,wen,939,common
-稷,ji,1,common
+稷,ji,9,common
 稹,zhen,1,common
 稻,dao,872,common
 稼,jia,216,common
 稿,gao,926,common
 穆,mu,758,common
-穑,se,1,common
+穑,se,7,common
 穗,sui,791,common
-穰,rang,1,common
+穰,rang,4,common
 穴,xue,812,common
 究,jiu,208,common
 穷,qiong,967,common
 穸,xi,1,common
-穹,qiong,1,common
+穹,qiong,15,common
 空,kong,960,common
 穿,chuan,987,common
 窀,zhun,1,common
 突,tu,927,common
 窃,qie,890,common
 窆,bian,1,common
-窈,yao,1,common
+窈,yao,6,common
 窍,qiao,165,common
 窑,yao,902,common
 窒,zhi,95,common
-窕,tiao,1,common
+窕,tiao,6,common
 窗,chuang,944,common
 窜,cuan,889,common
 窝,wo,939,common
-窠,ke,1,common
+窠,ke,17,common
 窥,kui,201,common
-窦,dou,1,common
+窦,dou,11,common
 窬,yu,1,common
 窭,ju,1,common
-窳,yu,1,common
+窳,yu,2,common
 窿,long,191,common
 立,li,987,common
 竖,shu,872,common
@@ -243913,28 +243913,28 @@
 章,zhang,983,common
 竣,jun,205,common
 童,tong,840,common
-竦,song,1,common
+竦,song,5,common
 竭,jie,211,common
 端,duan,969,common
 竹,zhu,933,common
-竽,yu,1,common
+竽,yu,3,common
 竿,gan,236,common
-笃,du,1,common
+笃,du,14,common
 笄,ji,1,common
 笆,ba,459,common
-笈,ji,1,common
-笊,zhao,1,common
+笈,ji,2,common
+笊,zhao,2,common
 笋,sun,710,common
-笏,hu,1,common
+笏,hu,17,common
 笑,xiao,989,common
 笔,bi,987,common
 笕,jian,1,common
 笙,sheng,608,common
 笛,di,762,common
-笞,chi,1,common
-笠,li,1,common
-笤,tiao,1,common
-笥,si,1,common
+笞,chi,4,common
+笠,li,9,common
+笤,tiao,5,common
+笥,si,3,common
 符,fu,821,common
 笨,ben,854,common
 笪,da,1,common
@@ -243942,16 +243942,16 @@
 第,di,249,common
 笮,ze,1,common
 笱,gou,1,common
-笳,jia,1,common
-笸,po,1,common
+笳,jia,3,common
+笸,po,3,common
 笺,jian,216,common
 笼,long,862,common
 笾,bian,1,common
 筅,xian,1,common
 筇,qiong,1,common
-等,deng,1000,common
+等,deng,999,common
 筋,jin,832,common
-筌,quan,1,common
+筌,quan,2,common
 筏,fa,242,common
 筐,kuang,840,common
 筑,zhu,919,common
@@ -243959,15 +243959,15 @@
 答,da,973,common
 策,ce,914,common
 筘,kou,1,common
-筚,bi,1,common
+筚,bi,2,common
 筛,shai,784,common
-筝,zheng,1,common
+筝,zheng,15,common
 筠,jun,1,common
 筢,pa,1,common
-筮,shi,1,common
+筮,shi,3,common
 筱,xiao,1,common
 筲,shao,1,common
-筵,yan,1,common
+筵,yan,18,common
 筷,kuai,201,common
 筹,chou,861,common
 筻,gang,1,common
@@ -243983,25 +243983,25 @@
 管,guan,994,common
 箢,wan,1,common
 箦,ze,1,common
-箧,qie,1,common
+箧,qie,10,common
 箨,tuo,1,common
 箩,luo,592,common
-箪,dan,1,common
+箪,dan,6,common
 箫,xiao,642,common
 箬,ruo,1,common
 箭,jian,908,common
 箱,xiang,925,common
-箴,han,1,common
-箸,zhu,1,common
-篁,huang,1,common
+箴,han,9,common
+箸,zhu,10,common
+篁,huang,3,common
 篆,zhuan,92,common
 篇,pian,989,common
 篌,hou,1,common
-篑,kui,1,common
+篑,kui,21,common
 篓,lou,599,common
 篙,gao,235,common
 篚,fei,1,common
-篝,gou,1,common
+篝,gou,6,common
 篡,cuan,267,common
 篥,li,1,common
 篦,bi,249,common
@@ -244009,33 +244009,33 @@
 篮,lan,832,common
 篱,li,197,common
 篷,peng,726,common
-篼,dou,1,common
-篾,mie,1,common
+篼,dou,3,common
+篾,mie,2,common
 簇,cu,798,common
 簋,gui,1,common
-簌,su,1,common
+簌,su,16,common
 簏,lu,1,common
 簖,duan,1,common
 簟,dian,1,common
 簦,deng,1,common
 簧,huang,222,common
-簪,zan,1,common
+簪,zan,13,common
 簸,bo,412,common
 簿,bo,321,common
 籀,zhou,1,common
-籁,lai,1,common
+籁,lai,22,common
 籍,ji,218,common
 米,mi,993,common
 籴,di,257,common
 类,lei,994,common
-籼,xian,1,common
+籼,xian,5,common
 籽,zi,90,common
 粉,fen,928,common
-粑,ba,1,common
+粑,ba,6,common
 粒,li,937,common
 粕,po,170,common
 粗,cu,945,common
-粜,tiao,1,common
+粜,tiao,3,common
 粝,li,1,common
 粞,xi,1,common
 粟,su,671,common
@@ -244044,17 +244044,17 @@
 粪,fen,876,common
 粮,liang,964,common
 粱,liang,194,common
-粲,can,1,common
+粲,can,8,common
 粳,geng,209,common
 粹,cui,265,common
-粼,lin,1,common
+粼,lin,11,common
 精,jing,958,common
-糅,niu,1,common
+糅,niu,6,common
 糇,hou,1,common
-糈,xu,1,common
+糈,xu,2,common
 糊,hu,940,common
-糌,zan,1,common
-糍,ci,1,common
+糌,zan,2,common
+糍,ci,3,common
 糕,gao,762,common
 糖,tang,925,common
 糗,chou,1,common
@@ -244079,16 +244079,16 @@
 纟,si,1,common
 纠,jiu,817,common
 纡,yu,1,common
-纣,zhou,1,common
+纣,zhou,5,common
 级,ji,984,common
-纨,wan,1,common
+纨,wan,6,common
 纩,kuang,1,common
-纪,ji,217,common
+纪,ji,290,common
 纫,ren,160,common
 纬,wei,134,common
-纭,yun,1,common
+纭,yun,13,common
 纯,chun,945,common
-纰,pi,1,common
+纰,pi,4,common
 纱,sha,852,common
 纲,gang,861,common
 纳,na,924,common
@@ -244102,17 +244102,17 @@
 线,xian,987,common
 绀,gan,1,common
 绁,xie,1,common
-绂,fu,1,common
+绂,fu,2,common
 练,lian,948,common
 组,zu,986,common
 绅,shen,154,common
 细,xi,973,common
 织,zhi,879,common
 终,zhong,957,common
-绉,zhou,1,common
+绉,zhou,6,common
 绊,ban,773,common
 绋,fu,1,common
-绌,chu,1,common
+绌,chu,8,common
 绍,shao,155,common
 绎,yi,112,common
 经,jing,995,common
@@ -244120,7 +244120,7 @@
 绑,bang,859,common
 绒,rong,811,common
 结,jie,968,common
-绔,ku,1,common
+绔,ku,6,common
 绕,rao,952,common
 绗,hang,23,common
 绘,hui,871,common
@@ -244130,7 +244130,7 @@
 绞,jiao,841,common
 统,tong,952,common
 绠,geng,1,common
-绡,xiao,1,common
+绡,xiao,3,common
 绢,juan,749,common
 绣,xiu,872,common
 绥,sui,145,common
@@ -244139,31 +244139,31 @@
 绨,ti,1,common
 绩,ji,219,common
 绪,xu,659,common
-绫,ling,1,common
+绫,ling,2,common
 续,xu,919,common
-绮,qi,1,common
-绯,fei,1,common
+绮,qi,10,common
+绯,fei,12,common
 绱,shang,576,common
 绲,gun,598,common
 绳,sheng,877,common
 维,wei,887,common
 绵,mian,183,common
-绶,shou,1,common
+绶,shou,7,common
 绷,beng,751,common
 绸,chou,819,common
 绺,liu,724,common
-绻,quan,1,common
+绻,quan,4,common
 绽,zhan,100,common
 绾,wan,711,common
 缀,chuo,91,common
-缁,zi,1,common
+缁,zi,7,common
 缂,ke,1,common
 缃,xiang,1,common
 缄,jian,693,common
 缅,mian,183,common
 缆,lan,199,common
 缇,ti,1,common
-缈,miao,1,common
+缈,miao,8,common
 缋,hui,1,common
 缌,si,1,common
 缍,duo,1,common
@@ -244179,37 +244179,37 @@
 缘,yuan,903,common
 缙,jin,1,common
 缚,fu,816,common
-缛,ru,1,common
-缜,zhen,1,common
+缛,ru,6,common
+缜,zhen,7,common
 缝,feng,934,common
 缟,gao,1,common
 缠,chan,893,common
 缡,li,1,common
-缢,yi,1,common
-缣,jian,1,common
-缤,bin,1,common
-缥,piao,1,common
+缢,yi,5,common
+缣,jian,15,common
+缤,bin,14,common
+缥,piao,8,common
 缦,man,1,common
 缧,lei,1,common
 缨,ying,111,common
 缫,sao,552,common
 缬,xie,1,common
-缭,liao,1,common
+缭,liao,17,common
 缮,shan,156,common
 缯,zeng,1,common
-缰,jiang,1,common
-缱,qian,1,common
+缰,jiang,12,common
+缱,qian,4,common
 缳,huan,1,common
 缵,zuan,1,common
-缶,fou,1,common
+缶,fou,2,common
 缸,gang,862,common
 缺,que,962,common
-罂,ying,1,common
-罄,qing,1,common
-罅,hu,1,common
+罂,ying,7,common
+罄,qing,10,common
+罅,hu,3,common
 罐,guan,868,common
 网,wang,981,common
-罔,wang,1,common
+罔,wang,9,common
 罕,han,228,common
 罗,luo,960,common
 罘,fou,1,common
@@ -244222,9 +244222,9 @@
 罱,nan,1,common
 署,shu,889,common
 罴,pi,1,common
-罹,li,1,common
+罹,li,5,common
 罾,zeng,1,common
-羁,ji,1,common
+羁,ji,29,common
 羌,qiang,166,common
 美,mei,997,common
 羔,gao,235,common
@@ -244236,37 +244236,37 @@
 羧,suo,1,common
 羯,jie,1,common
 羰,tan,1,common
-羲,xi,1,common
-羸,lei,1,common
+羲,xi,2,common
+羸,lei,6,common
 羼,chan,1,common
 羽,yu,828,common
 羿,yi,1,common
 翁,weng,865,common
 翅,chi,774,common
-翊,yi,1,common
+翊,yi,3,common
 翌,yi,112,common
-翎,ling,1,common
+翎,ling,9,common
 翔,xiang,126,common
-翕,he,1,common
+翕,he,5,common
 翘,qiao,870,common
 翠,cui,265,common
-翡,fei,1,common
-翥,zhu,1,common
-翦,jian,1,common
-翩,pian,1,common
-翮,ge,1,common
+翡,fei,7,common
+翥,zhu,5,common
+翦,jian,3,common
+翩,pian,41,common
+翮,ge,6,common
 翰,han,228,common
 翱,ao,470,common
-翳,yi,1,common
+翳,yi,5,common
 翻,fan,974,common
 翼,yi,838,common
-老,lao,998,common
+老,lao,999,common
 考,kao,960,common
 耄,mao,1,common
 者,zhe,995,common
-耆,qi,1,common
+耆,qi,9,common
 耋,die,1,common
-而,er,1000,common
+而,er,999,common
 耍,shua,922,common
 耐,nai,931,common
 耒,lei,1,common
@@ -244278,7 +244278,7 @@
 耠,he,1,common
 耢,lao,1,common
 耥,tang,1,common
-耦,ou,1,common
+耦,ou,16,common
 耧,lou,197,common
 耨,nou,1,common
 耩,gou,1,common
@@ -244287,25 +244287,25 @@
 耳,er,946,common
 耵,ding,1,common
 耶,ye,115,common
-耷,da,1,common
+耷,da,9,common
 耸,song,872,common
 耻,chi,290,common
 耽,dan,258,common
 耿,geng,668,common
 聂,nie,649,common
 聃,dan,1,common
-聆,ling,1,common
+聆,ling,10,common
 聊,liao,895,common
 聋,long,810,common
-职,zhi,96,common
+职,zhi,494,common
 聍,ning,1,common
-聒,gua,1,common
+聒,gua,7,common
 联,lian,957,common
 聘,pin,879,common
 聚,ju,938,common
-聩,kui,1,common
+聩,kui,7,common
 聪,cong,270,common
-聱,ao,1,common
+聱,ao,2,common
 聿,yu,1,common
 肀,yu,1,common
 肃,su,145,common
@@ -244314,7 +244314,7 @@
 肇,zhao,99,common
 肋,lei,697,common
 肌,ji,219,common
-肓,huang,1,common
+肓,huang,7,common
 肖,xiao,948,common
 肘,zhou,686,common
 肚,du,915,common
@@ -244332,7 +244332,7 @@
 肫,tun,1,common
 肭,na,1,common
 肮,ang,476,common
-肱,gong,1,common
+肱,gong,10,common
 育,yu,917,common
 肷,qian,1,common
 肼,jing,1,common
@@ -244343,50 +244343,50 @@
 胁,xie,124,common
 胂,shen,1,common
 胃,wei,871,common
-胄,zhou,1,common
+胄,zhou,9,common
 胆,dan,872,common
 背,bei,970,common
 胍,gu,1,common
 胎,tai,845,common
 胗,zhen,1,common
-胙,zuo,1,common
+胙,zuo,4,common
 胚,pei,174,common
-胛,jia,1,common
+胛,jia,6,common
 胜,sheng,976,common
 胝,zhi,1,common
 胞,bao,410,common
 胡,hu,964,common
-胤,yin,1,common
-胥,xu,1,common
-胧,long,1,common
+胤,yin,2,common
+胥,xu,15,common
+胧,long,8,common
 胨,dong,1,common
 胩,ka,1,common
 胪,lu,1,common
-胫,jing,1,common
+胫,jing,8,common
 胬,nu,1,common
-胭,yan,1,common
+胭,yan,7,common
 胯,kua,609,common
 胰,yi,571,common
-胱,guang,1,common
+胱,guang,5,common
 胲,gai,1,common
 胳,ge,234,common
-胴,dong,1,common
+胴,dong,4,common
 胶,jiao,878,common
 胸,xiong,925,common
 胺,an,478,common
 胼,pian,1,common
-能,neng,1000,common
+能,neng,999,common
 脂,zhi,96,common
 脆,cui,827,common
 脊,ji,218,common
-脍,kuai,1,common
+脍,kuai,6,common
 脎,sa,1,common
 脏,zang,941,common
 脐,qi,168,common
 脑,nao,959,common
 脒,mi,1,common
 脓,nong,688,common
-脔,luan,1,common
+脔,luan,6,common
 脖,bo,324,common
 脘,guan,1,common
 脞,cuo,1,common
@@ -244414,15 +244414,15 @@
 腮,sai,835,common
 腰,yao,955,common
 腱,jian,166,common
-腴,yu,1,common
+腴,yu,10,common
 腹,fu,884,common
 腺,xian,712,common
 腻,ni,822,common
-腼,mian,1,common
+腼,mian,7,common
 腽,wa,1,common
 腾,teng,872,common
 腿,tui,974,common
-膂,lv,1,common
+膂,lv,4,common
 膈,ge,405,common
 膊,bo,324,common
 膏,gao,731,common
@@ -244436,7 +244436,7 @@
 膨,peng,173,common
 膪,zhai,1,common
 膳,shan,156,common
-膺,ying,1,common
+膺,ying,14,common
 膻,shan,180,common
 臁,lian,1,common
 臃,yong,110,common
@@ -244445,16 +244445,16 @@
 臌,gu,1,common
 臣,chen,937,common
 臧,zang,643,common
-自,zi,997,common
+自,zi,999,common
 臬,gao,1,common
 至,zhi,998,common
 致,zhi,977,common
 臻,zhen,98,common
 臼,jiu,589,common
-臾,yong,1,common
+臾,yong,10,common
 舁,yu,1,common
 舂,chong,518,common
-舄,xi,1,common
+舄,xi,9,common
 舅,jiu,844,common
 舆,yu,108,common
 舌,she,863,common
@@ -244462,16 +244462,16 @@
 舐,shi,1,common
 舒,shu,814,common
 舔,tian,816,common
-舛,chuan,1,common
+舛,chuan,3,common
 舜,shun,148,common
 舞,wu,959,common
 舟,zhou,909,common
 舡,gang,1,common
-舢,shan,1,common
+舢,shan,4,common
 舣,yi,1,common
 舨,ban,1,common
 航,hang,868,common
-舫,fang,1,common
+舫,fang,6,common
 舭,bi,1,common
 舯,zhong,1,common
 舰,jian,848,common
@@ -244481,11 +244481,11 @@
 舵,duo,674,common
 舶,bo,325,common
 舷,xian,563,common
-舸,ge,1,common
+舸,ge,2,common
 船,chuan,985,common
 舻,lu,1,common
 舾,xi,1,common
-艄,shao,1,common
+艄,shao,4,common
 艇,ting,775,common
 艉,wei,1,common
 艋,meng,1,common
@@ -244514,23 +244514,23 @@
 芒,mang,186,common
 芗,xiang,1,common
 芘,bi,1,common
-芙,fu,1,common
+芙,fu,13,common
 芜,wu,131,common
 芝,zhi,97,common
 芟,shan,1,common
 芡,qian,1,common
 芤,kou,1,common
-芨,ji,1,common
+芨,ji,5,common
 芩,qin,1,common
-芪,qi,1,common
+芪,qi,3,common
 芬,fen,240,common
 芭,ba,464,common
 芯,xin,790,common
 芰,ji,1,common
-花,hua,995,common
+花,hua,999,common
 芳,fang,241,common
 芴,hu,1,common
-芷,zhi,1,common
+芷,zhi,3,common
 芹,qin,164,common
 芽,ya,852,common
 苁,cong,1,common
@@ -244538,13 +244538,13 @@
 苇,wei,134,common
 苈,li,1,common
 苊,e,1,common
-苋,xian,1,common
+苋,xian,4,common
 苌,chang,1,common
 苍,cang,316,common
-苎,zhu,1,common
+苎,zhu,4,common
 苏,su,942,common
-苒,ran,1,common
-苓,ling,1,common
+苒,ran,4,common
+苓,ling,7,common
 苔,tai,144,common
 苕,shao,1,common
 苗,miao,925,common
@@ -244553,7 +244553,7 @@
 苟,gou,232,common
 苠,min,1,common
 苡,yi,1,common
-苣,ju,1,common
+苣,ju,3,common
 苤,pi,1,common
 苦,ku,979,common
 苫,shan,590,common
@@ -244569,23 +244569,23 @@
 茆,mao,1,common
 茇,ba,1,common
 茈,chai,1,common
-茉,mo,1,common
+茉,mo,4,common
 茌,chi,1,common
 茎,jing,817,common
-茏,long,1,common
+茏,long,6,common
 茑,niao,1,common
-茔,ying,1,common
+茔,ying,5,common
 茕,qiong,1,common
-茗,ming,1,common
+茗,ming,7,common
 茚,yin,1,common
 茛,gen,1,common
 茨,ci,273,common
 茫,mang,186,common
-茭,jiao,1,common
-茯,fu,1,common
+茭,jiao,3,common
+茯,fu,4,common
 茱,zhu,1,common
 茳,jiang,1,common
-茴,hui,1,common
+茴,hui,4,common
 茵,yin,112,common
 茶,cha,964,common
 茹,ru,293,common
@@ -244596,19 +244596,19 @@
 荆,jing,743,common
 荇,xing,1,common
 草,cao,982,common
-荏,ren,1,common
+荏,ren,6,common
 荐,jian,215,common
 荒,huang,908,common
 荔,li,196,common
 荚,jia,547,common
 荛,rao,1,common
 荜,bi,1,common
-荞,qiao,1,common
-荟,hui,1,common
+荞,qiao,6,common
+荟,hui,12,common
 荡,dang,900,common
 荣,rong,902,common
 荤,hun,712,common
-荦,luo,1,common
+荦,luo,7,common
 荧,ying,110,common
 荩,jin,1,common
 荪,sun,1,common
@@ -244618,43 +244618,43 @@
 荮,zhou,1,common
 药,yao,983,common
 荷,he,747,common
-荸,bi,1,common
+荸,bi,3,common
 荻,di,458,common
 荽,sui,1,common
-莅,li,1,common
+莅,li,6,common
 莆,fu,170,common
 莉,li,196,common
 莒,ju,1,common
-莓,mei,1,common
-莛,ting,1,common
+莓,mei,9,common
+莛,ting,3,common
 莜,di,1,common
-莠,you,1,common
+莠,you,6,common
 莨,lang,1,common
 莪,e,1,common
 莰,kan,1,common
 莱,lai,199,common
 莲,lian,905,common
 莳,shi,1,common
-莴,wo,1,common
+莴,wo,5,common
 莶,xian,1,common
 获,huo,975,common
-莸,you,1,common
+莸,you,7,common
 莹,ying,111,common
-莺,ying,1,common
+莺,ying,11,common
 莼,chun,1,common
 莽,mang,186,common
 菀,wan,1,common
-菁,jing,1,common
+菁,jing,6,common
 菇,gu,232,common
 菊,ju,898,common
 菌,jun,840,common
 菏,ge,226,common
 菔,bo,1,common
-菖,chang,1,common
+菖,chang,7,common
 菘,song,1,common
 菜,cai,980,common
 菝,ba,1,common
-菟,tu,1,common
+菟,tu,3,common
 菠,bo,328,common
 菡,han,1,common
 菥,xi,1,common
@@ -244663,13 +244663,13 @@
 菰,gu,1,common
 菱,ling,816,common
 菲,fei,241,common
-菹,ju,1,common
-菽,shu,1,common
+菹,ju,2,common
+菽,shu,3,common
 萁,qi,1,common
-萃,cui,1,common
+萃,cui,24,common
 萄,tao,141,common
 萆,bei,1,common
-萋,qi,1,common
+萋,qi,4,common
 萍,ping,526,common
 萎,wei,134,common
 萏,dan,1,common
@@ -244679,12 +244679,12 @@
 萝,luo,188,common
 萤,ying,471,common
 营,ying,968,common
-萦,ying,1,common
+萦,ying,14,common
 萧,xiao,766,common
 萨,sa,158,common
 萱,xuan,1,common
 萸,yu,1,common
-萼,e,1,common
+萼,e,5,common
 葆,bao,1,common
 葑,feng,1,common
 葙,xiang,1,common
@@ -244692,15 +244692,15 @@
 葜,qia,1,common
 葡,pu,170,common
 董,dong,879,common
-葩,ba,1,common
+葩,ba,10,common
 葫,hu,224,common
 葬,zang,886,common
-葭,jia,1,common
+葭,jia,2,common
 葱,cong,827,common
 葳,wei,1,common
 葶,ting,1,common
 葸,si,1,common
-葺,qi,1,common
+葺,qi,10,common
 蒂,di,509,common
 蒇,chan,1,common
 蒈,kai,1,common
@@ -244711,33 +244711,33 @@
 蒗,lang,1,common
 蒙,meng,678,common
 蒜,suan,739,common
-蒡,bang,1,common
+蒡,bang,2,common
 蒯,jing,1,common
 蒲,pu,828,common
 蒴,shuo,1,common
 蒸,zheng,849,common
 蒹,jian,1,common
-蒺,ji,1,common
+蒺,ji,3,common
 蒽,en,1,common
 蓁,qin,1,common
 蓄,xu,857,common
 蓉,rong,160,common
-蓊,weng,1,common
-蓍,shi,1,common
-蓐,ru,1,common
+蓊,weng,2,common
+蓍,shi,4,common
+蓐,ru,2,common
 蓑,suo,145,common
-蓓,bei,1,common
+蓓,bei,3,common
 蓖,bi,341,common
 蓝,lan,946,common
 蓟,ji,218,common
 蓠,li,1,common
 蓣,yu,1,common
 蓥,ying,1,common
-蓦,mo,1,common
+蓦,mo,18,common
 蓬,peng,824,common
 蓰,xi,1,common
 蓼,liao,1,common
-蓿,su,1,common
+蓿,su,6,common
 蔌,su,1,common
 蔑,mie,182,common
 蔗,zhe,98,common
@@ -244746,16 +244746,16 @@
 蔸,dou,1,common
 蔹,lian,1,common
 蔺,lin,1,common
-蔻,kou,1,common
+蔻,kou,3,common
 蔼,ai,491,common
 蔽,bi,808,common
-蕃,bo,1,common
+蕃,bo,13,common
 蕈,jun,1,common
 蕊,rui,159,common
 蕖,qu,1,common
-蕙,hui,1,common
+蕙,hui,3,common
 蕞,cuo,1,common
-蕤,rui,1,common
+蕤,rui,2,common
 蕨,jue,1,common
 蕲,qi,1,common
 蕹,weng,1,common
@@ -244763,30 +244763,30 @@
 蕻,hong,1,common
 蕾,lei,197,common
 薅,hao,436,common
-薇,wei,1,common
+薇,wei,12,common
 薏,yi,1,common
 薛,xue,861,common
 薜,bi,1,common
 薤,jiu,1,common
 薨,hong,1,common
 薪,xin,879,common
-薮,sou,1,common
+薮,sou,9,common
 薯,shu,149,common
 薰,xun,635,common
 薷,ru,1,common
-薹,tai,1,common
+薹,tai,3,common
 藁,gao,1,common
 藐,miao,183,common
-藓,xian,1,common
+藓,xian,5,common
 藕,ou,769,common
-藜,li,1,common
+藜,li,4,common
 藤,teng,839,common
 藩,fan,242,common
 藻,zao,103,common
-藿,huo,1,common
+藿,huo,4,common
 蘅,heng,1,common
 蘑,mo,181,common
-蘖,nie,1,common
+蘖,nie,6,common
 蘧,qu,1,common
 蘩,fan,1,common
 蘼,mi,1,common
@@ -244794,15 +244794,15 @@
 虎,hu,948,common
 虏,lu,190,common
 虑,bi,189,common
-虔,qian,1,common
+虔,qian,18,common
 虚,xu,945,common
 虞,yu,759,common
-虢,guo,1,common
-虬,jiu,1,common
+虢,guo,5,common
+虬,jiu,3,common
 虮,ji,1,common
 虱,shi,153,common
-虺,hui,1,common
-虻,meng,1,common
+虺,hui,2,common
+虻,meng,3,common
 虼,ge,1,common
 虽,sui,990,common
 虿,chai,1,common
@@ -244812,95 +244812,95 @@
 蚊,wen,133,common
 蚋,na,1,common
 蚍,bi,1,common
-蚓,yin,1,common
+蚓,yin,9,common
 蚜,ya,119,common
 蚝,hao,619,common
-蚣,gong,1,common
+蚣,gong,5,common
 蚤,zao,103,common
 蚧,jie,1,common
 蚨,fu,1,common
 蚩,chi,1,common
-蚪,dou,1,common
+蚪,dou,6,common
 蚬,xian,1,common
-蚯,qiu,1,common
+蚯,qiu,7,common
 蚰,you,1,common
-蚱,zha,1,common
+蚱,zha,17,common
 蚴,you,1,common
 蚵,e,1,common
 蚶,gan,1,common
 蚺,ran,1,common
 蛀,zhu,559,common
-蛄,gu,1,common
+蛄,gu,2,common
 蛉,ling,1,common
 蛊,chong,231,common
 蛋,dan,929,common
-蛎,li,1,common
+蛎,li,6,common
 蛏,cheng,1,common
-蛐,qu,1,common
+蛐,qu,15,common
 蛑,mou,1,common
 蛔,hui,221,common
 蛘,yang,1,common
 蛙,wa,765,common
 蛛,zhu,93,common
 蛞,gua,1,common
-蛟,jiao,1,common
+蛟,jiao,9,common
 蛩,qiong,1,common
-蛭,zhi,1,common
+蛭,zhi,2,common
 蛮,man,882,common
 蛰,zhe,99,common
 蛱,jia,1,common
 蛲,nao,1,common
-蛳,si,1,common
-蛴,qi,1,common
+蛳,si,3,common
+蛴,qi,2,common
 蛹,yong,619,common
 蜀,shu,872,common
 蜂,feng,799,common
 蜇,zhe,541,common
-蜈,wu,1,common
-蜉,fu,1,common
-蜊,li,1,common
-蜍,chu,1,common
+蜈,wu,5,common
+蜉,fu,2,common
+蜊,li,4,common
+蜍,chu,4,common
 蜒,yan,118,common
-蜓,ting,1,common
+蜓,ting,11,common
 蜕,shui,137,common
 蜗,wo,132,common
 蜘,zhi,96,common
-蜚,fei,1,common
+蜚,fei,13,common
 蜜,mi,804,common
 蜞,qi,1,common
 蜡,la,782,common
-蜢,meng,1,common
+蜢,meng,5,common
 蜣,qiang,1,common
-蜥,xi,1,common
+蜥,xi,5,common
 蜩,diao,1,common
-蜮,yu,1,common
+蜮,yu,3,common
 蜱,pi,1,common
-蜴,yi,1,common
-蜷,juan,1,common
-蜻,qing,1,common
+蜴,yi,5,common
+蜷,juan,14,common
+蜻,qing,12,common
 蜾,guo,1,common
-蜿,wan,1,common
+蜿,wan,8,common
 蝇,ying,575,common
-蝈,guo,1,common
+蝈,guo,11,common
 蝉,chan,749,common
-蝌,ke,1,common
+蝌,ke,6,common
 蝓,yu,1,common
 蝗,huang,222,common
-蝙,bian,1,common
-蝠,fu,1,common
-蝣,you,1,common
+蝙,bian,7,common
+蝠,fu,7,common
+蝣,you,2,common
 蝤,jiu,1,common
 蝥,mao,1,common
-蝮,fu,1,common
+蝮,fu,3,common
 蝰,kui,1,common
 蝴,hu,224,common
 蝶,die,247,common
 蝻,nan,1,common
-蝼,lou,1,common
+蝼,lou,5,common
 蝽,chuan,1,common
 蝾,rong,1,common
-螂,lang,1,common
-螃,bang,1,common
+螂,lang,13,common
+螃,bang,7,common
 螅,xi,1,common
 螈,yuan,1,common
 螋,sou,1,common
@@ -244909,45 +244909,45 @@
 螗,tang,1,common
 螟,ming,182,common
 螨,man,1,common
-螬,cao,1,common
+螬,cao,2,common
 螭,chi,1,common
 螯,ao,412,common
-螳,tang,1,common
+螳,tang,8,common
 螵,piao,1,common
 螺,luo,717,common
-螽,zhong,1,common
-蟀,shuai,1,common
-蟆,ma,1,common
+螽,zhong,2,common
+蟀,shuai,7,common
+蟆,ma,14,common
 蟊,mao,1,common
-蟋,xi,1,common
-蟑,zhang,1,common
+蟋,xi,7,common
+蟑,zhang,6,common
 蟒,mang,560,common
 蟓,xiang,1,common
 蟛,peng,1,common
-蟠,pan,1,common
-蟥,huang,1,common
+蟠,pan,11,common
+蟥,huang,2,common
 蟪,hui,1,common
 蟮,chan,1,common
 蟹,xie,849,common
-蟾,chan,1,common
+蟾,chan,17,common
 蠃,luo,1,common
 蠊,lian,1,common
 蠓,meng,1,common
 蠕,ru,159,common
 蠖,huo,1,common
 蠛,mie,1,common
-蠡,li,1,common
+蠡,li,2,common
 蠢,chun,274,common
 蠲,chu,1,common
 蠹,du,820,common
 蠼,jue,1,common
-衄,niu,1,common
+衄,niu,2,common
 衅,xin,123,common
 衍,yan,117,common
 衔,xian,851,common
 街,jie,973,common
 衡,heng,225,common
-衢,qu,1,common
+衢,qu,18,common
 衣,yi,947,common
 衤,yi,1,common
 补,bu,970,common
@@ -244955,23 +244955,23 @@
 衩,cha,1,common
 衫,shan,863,common
 衬,chen,815,common
-衮,gun,1,common
-衲,na,1,common
+衮,gun,4,common
+衲,na,6,common
 衷,zhong,94,common
-衽,ren,1,common
+衽,ren,2,common
 衾,qin,1,common
-衿,jin,1,common
+衿,jin,5,common
 袁,yuan,926,common
 袄,ao,771,common
-袅,niao,1,common
-袈,jia,1,common
+袅,niao,27,common
+袈,jia,6,common
 袋,dai,933,common
 袍,pao,174,common
 袒,tan,143,common
 袖,xiu,834,common
 袜,mo,136,common
 袢,fan,1,common
-袤,mao,1,common
+袤,mao,7,common
 袭,xi,914,common
 袱,fu,60,common
 袷,he,1,common
@@ -244985,38 +244985,38 @@
 裒,pou,1,common
 裔,yi,112,common
 裕,yu,106,common
-裘,qiu,1,common
-裟,sha,1,common
-裢,lian,1,common
+裘,qiu,31,common
+裟,sha,6,common
+裢,lian,3,common
 裣,lian,1,common
 裤,ku,863,common
 裥,jian,1,common
-裨,bei,1,common
+裨,bei,6,common
 裰,duo,1,common
 裱,biao,598,common
 裴,fei,174,common
 裸,luo,767,common
 裹,guo,894,common
-裾,ju,1,common
+裾,ju,4,common
 褂,gua,231,common
-褊,bian,1,common
+褊,bian,2,common
 褒,bao,408,common
-褓,bao,1,common
-褙,bei,1,common
-褛,lv,1,common
-褡,da,1,common
+褓,bao,5,common
+褙,bei,2,common
+褛,lv,5,common
+褡,da,3,common
 褥,ru,159,common
-褫,chi,1,common
+褫,chi,3,common
 褰,qian,1,common
-褴,lan,1,common
-襁,qiang,1,common
+褴,lan,5,common
+襁,qiang,5,common
 襄,xiang,126,common
 襞,bi,1,common
 襟,jin,740,common
 襦,ru,1,common
 襻,pan,1,common
 西,xi,989,common
-要,yao,1000,common
+要,yao,999,common
 覆,fu,863,common
 观,guan,983,common
 规,gui,900,common
@@ -245024,25 +245024,25 @@
 视,shi,967,common
 觇,zhan,1,common
 览,lan,199,common
-觊,ji,1,common
+觊,ji,6,common
 觋,xi,1,common
-觌,di,1,common
-觎,yu,1,common
+觌,di,2,common
+觎,yu,6,common
 觏,gou,1,common
-觐,jin,1,common
-觑,qu,1,common
+觐,jin,2,common
+觑,qu,14,common
 觖,jue,1,common
 觚,gu,1,common
-觞,shang,1,common
-觥,gong,1,common
+觞,shang,21,common
+觥,gong,5,common
 觫,su,1,common
 觯,zhi,1,common
 觳,hu,1,common
-訇,hong,1,common
-訾,zi,1,common
-詈,li,1,common
+訇,hong,4,common
+訾,zi,7,common
+詈,li,3,common
 詹,zhan,574,common
-誉,yu,106,common
+誉,yu,136,common
 誊,teng,381,common
 誓,shi,845,common
 謇,jian,1,common
@@ -245055,11 +245055,11 @@
 讣,fu,237,common
 认,ren,952,common
 讥,ji,219,common
-讦,jie,1,common
-讧,hong,1,common
+讦,jie,2,common
+讧,hong,5,common
 讨,tao,948,common
 让,rang,999,common
-讪,shan,1,common
+讪,shan,23,common
 讫,qi,167,common
 训,xun,905,common
 议,yi,952,common
@@ -245067,10 +245067,10 @@
 记,ji,986,common
 讲,jiang,997,common
 讳,hui,636,common
-讴,ou,1,common
+讴,ou,10,common
 讵,ju,1,common
 讶,ya,118,common
-讷,ne,1,common
+讷,ne,13,common
 讹,e,661,common
 论,lun,986,common
 讼,song,146,common
@@ -245078,19 +245078,19 @@
 设,she,980,common
 访,fang,958,common
 诀,jue,205,common
-证,zheng,97,common
-诂,gu,1,common
+证,zheng,430,common
+诂,gu,5,common
 诃,he,1,common
 评,ping,946,common
 诅,zu,89,common
 诈,zha,784,common
 诉,su,899,common
-诊,zhen,98,common
-诋,di,1,common
+诊,zhen,152,common
+诋,di,9,common
 诌,zhou,384,common
 词,ci,975,common
-诎,qu,1,common
-诏,zhao,1,common
+诎,qu,5,common
+诏,zhao,33,common
 译,yi,923,common
 诒,yi,1,common
 诓,kuang,633,common
@@ -245098,29 +245098,29 @@
 试,shi,968,common
 诖,gua,1,common
 诗,shi,983,common
-诙,hui,1,common
+诙,hui,8,common
 诚,cheng,910,common
 诛,zhu,556,common
 诜,shen,1,common
 话,hua,997,common
 诞,dan,255,common
-诟,gou,1,common
-诠,quan,1,common
+诟,gou,6,common
+诠,quan,8,common
 诡,gui,229,common
 询,xun,120,common
 诣,yi,112,common
-诤,zheng,1,common
+诤,zheng,10,common
 该,gai,999,common
 详,xiang,882,common
 诧,cha,309,common
-诨,hun,1,common
-诩,xu,1,common
+诨,hun,11,common
+诩,xu,6,common
 诫,jie,211,common
 诬,wu,132,common
 语,yu,983,common
-诮,qiao,1,common
+诮,qiao,5,common
 误,wu,937,common
-诰,gao,1,common
+诰,gao,8,common
 诱,you,108,common
 诲,hui,220,common
 诳,kuang,662,common
@@ -245132,10 +245132,10 @@
 诼,zhuo,1,common
 诽,fei,240,common
 课,ke,962,common
-诿,wei,1,common
-谀,yu,1,common
+诿,wei,10,common
+谀,yu,12,common
 谂,shen,1,common
-谄,chan,1,common
+谄,chan,15,common
 谅,liang,786,common
 谆,zhun,91,common
 谇,sui,1,common
@@ -245145,33 +245145,33 @@
 谌,chen,1,common
 谍,die,247,common
 谎,huang,792,common
-谏,jian,1,common
+谏,jian,29,common
 谐,xie,124,common
-谑,xue,1,common
-谒,ye,1,common
+谑,xue,11,common
+谒,ye,23,common
 谓,wei,924,common
 谔,e,1,common
-谕,yu,1,common
+谕,yu,9,common
 谖,xuan,1,common
 谗,chan,307,common
 谘,zi,1,common
-谙,an,1,common
+谙,an,12,common
 谚,yan,117,common
-谛,di,1,common
+谛,di,17,common
 谜,mi,867,common
 谝,pian,1,common
-谟,mo,1,common
+谟,mo,4,common
 谠,dang,1,common
 谡,su,1,common
 谢,xie,946,common
 谣,yao,641,common
 谤,bang,412,common
-谥,shi,1,common
+谥,shi,3,common
 谦,qian,167,common
-谧,mi,1,common
+谧,mi,12,common
 谨,jin,874,common
 谩,man,186,common
-谪,zhe,1,common
+谪,zhe,9,common
 谫,jian,1,common
 谬,miu,182,common
 谭,tan,814,common
@@ -245179,17 +245179,17 @@
 谯,qiao,1,common
 谰,lan,199,common
 谱,pu,883,common
-谲,jue,1,common
-谳,yan,1,common
+谲,jue,11,common
+谳,yan,4,common
 谴,qian,166,common
-谵,zhan,1,common
-谶,chen,1,common
+谵,zhan,2,common
+谶,chen,4,common
 豆,dou,906,common
-豇,gang,1,common
-豉,chi,1,common
+豇,gang,2,common
+豉,chi,2,common
 豌,wan,136,common
-豕,shi,1,common
-豚,tun,1,common
+豕,shi,12,common
+豚,tun,24,common
 象,xiang,976,common
 豢,huan,222,common
 豪,hao,227,common
@@ -245232,20 +245232,20 @@
 贸,mao,185,common
 费,fei,982,common
 贺,he,881,common
-贻,yi,1,common
+贻,yi,21,common
 贼,zei,935,common
-贽,zhi,1,common
+贽,zhi,2,common
 贿,hui,221,common
-赀,zi,1,common
+赀,zi,14,common
 赁,lin,572,common
 赂,lu,190,common
 赃,zang,103,common
 资,zi,915,common
-赅,gai,1,common
+赅,gai,6,common
 赆,jin,1,common
 赇,qiu,1,common
-赈,zhen,1,common
-赉,lai,1,common
+赈,zhen,21,common
+赉,lai,2,common
 赊,she,632,common
 赋,fu,860,common
 赌,du,896,common
@@ -245261,7 +245261,7 @@
 赙,fu,1,common
 赛,sai,955,common
 赜,ze,1,common
-赝,yan,1,common
+赝,yan,4,common
 赞,zan,867,common
 赠,zeng,881,common
 赡,shan,156,common
@@ -245269,41 +245269,41 @@
 赣,gan,769,common
 赤,chi,896,common
 赦,she,155,common
-赧,nan,1,common
-赭,zhe,1,common
+赧,nan,5,common
+赭,zhe,2,common
 走,zou,999,common
-赳,jiu,1,common
+赳,jiu,9,common
 赴,fu,973,common
 赵,zhao,972,common
 赶,gan,966,common
 起,qi,999,common
 趁,chen,905,common
-趄,ju,1,common
+趄,ju,8,common
 超,chao,969,common
 越,yue,996,common
 趋,qu,933,common
 趑,zi,1,common
-趔,lie,1,common
+趔,lie,5,common
 趟,tang,946,common
-趱,zan,1,common
+趱,zan,2,common
 趴,pa,879,common
 趵,bao,1,common
 趸,dun,466,common
 趺,die,1,common
 趼,jian,1,common
 趾,zhi,96,common
-趿,sa,1,common
+趿,sa,2,common
 跃,yue,895,common
-跄,qiang,1,common
-跆,tai,1,common
+跄,qiang,9,common
+跆,tai,7,common
 跋,ba,790,common
 跌,die,914,common
-跎,tuo,1,common
+跎,tuo,7,common
 跏,jia,1,common
 跑,pao,991,common
 跖,zhe,1,common
-跗,fu,1,common
-跚,shan,1,common
+跗,fu,2,common
+跚,shan,7,common
 跛,bo,671,common
 距,ju,939,common
 跟,gen,993,common
@@ -245317,54 +245317,54 @@
 跳,tiao,979,common
 践,jian,215,common
 跷,qiao,732,common
-跸,bi,1,common
-跹,xian,1,common
+跸,bi,6,common
+跹,xian,3,common
 跺,duo,727,common
-跻,ji,1,common
+跻,ji,10,common
 跽,ji,1,common
-踅,chi,1,common
-踉,lang,1,common
+踅,chi,3,common
+踉,lang,8,common
 踊,yong,110,common
 踌,chou,286,common
 踏,ta,934,common
 踔,chuo,1,common
 踞,ju,206,common
-踟,chi,1,common
+踟,chi,2,common
 踢,ti,933,common
-踣,bo,1,common
+踣,bo,2,common
 踩,cai,927,common
 踪,zong,89,common
 踬,zhi,1,common
 踮,dian,628,common
-踯,zhi,1,common
-踵,zhong,1,common
+踯,zhi,4,common
+踵,zhong,19,common
 踺,jian,1,common
-踽,ju,1,common
+踽,ju,6,common
 蹀,die,1,common
 蹁,pian,1,common
-蹂,rou,1,common
+蹂,rou,8,common
 蹄,ti,822,common
-蹇,jian,1,common
+蹇,jian,6,common
 蹈,dao,758,common
-蹉,cuo,1,common
+蹉,cuo,5,common
 蹋,ta,144,common
 蹑,nie,646,common
-蹒,pan,1,common
-蹙,cu,1,common
+蹒,pan,7,common
+蹙,cu,9,common
 蹦,beng,885,common
-蹩,bie,1,common
+蹩,bie,5,common
 蹬,deng,845,common
 蹭,ceng,788,common
 蹯,fan,1,common
-蹰,chu,1,common
-蹴,cu,1,common
-蹶,jue,1,common
+蹰,chu,2,common
+蹴,cu,32,common
+蹶,jue,14,common
 蹼,pu,317,common
 蹿,cuan,801,common
 躁,zao,103,common
-躅,zhu,1,common
+躅,zhu,7,common
 躇,chu,283,common
-躏,lin,1,common
+躏,lin,7,common
 躐,lie,1,common
 躔,chan,1,common
 躜,zuan,1,common
@@ -245376,48 +245376,48 @@
 軎,wei,1,common
 轨,gui,846,common
 轩,xuan,121,common
-轫,ren,1,common
+轫,ren,3,common
 转,zhuan,949,common
 轭,e,1,common
 轮,lun,981,common
 软,ruan,954,common
 轰,hong,857,common
-轱,gu,1,common
+轱,gu,9,common
 轲,ke,1,common
-轳,lu,1,common
+轳,lu,5,common
 轴,zhou,864,common
 轵,zhi,1,common
-轶,yi,1,common
+轶,yi,10,common
 轷,hu,1,common
-轸,zhen,1,common
+轸,zhen,6,common
 轹,li,1,common
-轺,yao,1,common
+轺,yao,7,common
 轻,qing,980,common
-轼,shi,1,common
+轼,shi,2,common
 载,zai,963,common
 轾,zhi,1,common
 轿,jiao,849,common
 辁,quan,1,common
-辂,lu,1,common
+辂,lu,3,common
 较,jiao,996,common
-辄,zhe,1,common
+辄,zhe,14,common
 辅,fu,562,common
 辆,liang,986,common
-辇,nian,1,common
+辇,nian,14,common
 辈,bei,888,common
 辉,hui,221,common
 辊,gun,229,common
 辋,wang,1,common
 辍,chuo,744,common
-辎,zi,1,common
-辏,cou,1,common
+辎,zi,7,common
+辏,cou,2,common
 辐,fu,238,common
 辑,ji,799,common
 输,shu,957,common
-辔,pei,1,common
+辔,pei,11,common
 辕,yuan,451,common
 辖,xia,846,common
-辘,lu,1,common
+辘,lu,31,common
 辙,zhe,726,common
 辚,lin,1,common
 辛,xin,792,common
@@ -245442,7 +245442,7 @@
 迎,ying,959,common
 运,yun,977,common
 近,jin,997,common
-迓,ya,1,common
+迓,ya,3,common
 返,fan,936,common
 迕,wu,1,common
 进,jin,997,common
@@ -245451,34 +245451,34 @@
 连,lian,996,common
 迟,chi,931,common
 迢,tiao,140,common
-迤,yi,1,common
-迥,jiong,1,common
-迦,jia,1,common
+迤,yi,10,common
+迥,jiong,14,common
+迦,jia,7,common
 迨,dai,1,common
-迩,er,1,common
+迩,er,22,common
 迪,di,250,common
 迭,die,863,common
 迮,ze,1,common
 述,shu,999,common
 迳,jing,1,common
 迷,mi,938,common
-迹,ji,219,common
+迹,ji,239,common
 退,tui,986,common
 送,song,995,common
-适,gua,151,common
+适,gua,208,common
 逃,tao,961,common
 逄,pang,1,common
-逅,gou,1,common
+逅,gou,6,common
 逆,ni,920,common
 选,xuan,978,common
 逊,xun,775,common
-逋,bu,1,common
-逍,xiao,1,common
+逋,bu,2,common
+逍,xiao,16,common
 透,tou,959,common
 逐,zhu,883,common
 逑,qiu,1,common
 递,di,921,common
-途,tu,138,common
+途,tu,190,common
 逖,di,1,common
 逗,dou,875,common
 通,tong,975,common
@@ -245486,12 +245486,12 @@
 逝,shi,151,common
 逞,cheng,748,common
 速,su,939,common
-逡,jun,1,common
-逦,li,1,common
+逡,jun,5,common
+逦,li,4,common
 逭,guan,1,common
 逯,lu,1,common
-逵,kui,1,common
-逶,wei,1,common
+逵,kui,2,common
+逶,wei,5,common
 逸,yi,113,common
 逻,luo,188,common
 逼,bi,956,common
@@ -245501,32 +245501,32 @@
 遄,chuan,1,common
 遇,yu,958,common
 遏,e,692,common
-遐,xia,1,common
-遑,huang,1,common
-遒,qiu,1,common
-道,dao,996,common
-遘,gou,1,common
+遐,xia,33,common
+遑,huang,11,common
+遒,qiu,4,common
+道,dao,999,common
+遘,gou,2,common
 遛,liu,719,common
-遢,ta,1,common
+遢,ta,5,common
 遣,qian,167,common
 遥,yao,116,common
-遨,ao,1,common
+遨,ao,6,common
 遭,zao,960,common
 遮,zhe,872,common
-遴,lin,1,common
+遴,lin,7,common
 遵,zun,88,common
-遽,ju,1,common
+遽,ju,13,common
 邀,yao,907,common
-邂,xie,1,common
-邃,sui,1,common
-邈,miao,1,common
-邋,la,1,common
+邂,xie,6,common
+邃,sui,12,common
+邈,miao,4,common
+邋,la,5,common
 邑,yi,113,common
 邓,deng,901,common
 邕,yong,1,common
 邗,han,1,common
 邙,mang,1,common
-邛,qiong,1,common
+邛,qiong,2,common
 邝,kuang,1,common
 邡,fang,1,common
 邢,xing,741,common
@@ -245540,13 +245540,13 @@
 邴,bing,1,common
 邵,shao,781,common
 邶,bei,1,common
-邸,di,1,common
+邸,di,18,common
 邹,zou,89,common
 邺,ye,1,common
 邻,lin,871,common
 邾,zhu,1,common
 郁,yu,736,common
-郄,qie,1,common
+郄,qie,3,common
 郅,zhi,1,common
 郇,xun,1,common
 郊,jiao,737,common
@@ -245597,14 +245597,14 @@
 酣,han,677,common
 酤,gu,1,common
 酥,su,785,common
-酩,ming,1,common
+酩,ming,3,common
 酪,lao,198,common
 酬,chou,287,common
 酮,tong,139,common
 酯,zhi,1,common
 酰,xian,1,common
 酱,jiang,823,common
-酲,cheng,1,common
+酲,cheng,3,common
 酴,tu,1,common
 酵,jiao,212,common
 酶,mei,833,common
@@ -245623,32 +245623,32 @@
 醒,xing,943,common
 醚,mi,184,common
 醛,quan,162,common
-醢,hai,1,common
+醢,hai,4,common
 醣,tang,1,common
-醪,lao,1,common
+醪,lao,5,common
 醭,bu,277,common
-醮,jiao,1,common
+醮,jiao,2,common
 醯,xi,1,common
-醴,li,1,common
+醴,li,3,common
 醵,ju,1,common
-醺,xun,1,common
+醺,xun,10,common
 采,cai,955,common
 釉,you,671,common
 释,shi,836,common
-里,li,1000,common
+里,li,999,common
 野,ye,947,common
 量,liang,987,common
 金,jin,992,common
 釜,fu,237,common
 鉴,jian,215,common
 銎,qiong,1,common
-銮,luan,1,common
+銮,luan,4,common
 鋈,wo,1,common
 錾,zan,1,common
 鍪,mou,1,common
 鎏,liu,1,common
 鏊,ao,1,common
-鏖,ao,1,common
+鏖,ao,6,common
 鐾,bi,1,common
 鑫,xin,1,common
 钅,jin,1,common
@@ -245667,7 +245667,7 @@
 钓,diao,799,common
 钔,men,1,common
 钕,nv,1,common
-钗,chai,1,common
+钗,chai,5,common
 钙,gai,841,common
 钚,bu,1,common
 钛,tai,573,common
@@ -245698,7 +245698,7 @@
 钷,po,1,common
 钸,bu,1,common
 钹,bo,347,common
-钺,yue,1,common
+钺,yue,5,common
 钻,zuan,963,common
 钼,mu,1,common
 钽,tan,1,common
@@ -245707,10 +245707,10 @@
 铁,tie,976,common
 铂,bo,326,common
 铃,ling,851,common
-铄,shuo,1,common
+铄,shuo,10,common
 铆,mao,528,common
 铈,shi,1,common
-铉,xuan,1,common
+铉,xuan,2,common
 铋,bi,1,common
 铌,ni,1,common
 铍,pi,1,common
@@ -245727,23 +245727,23 @@
 铝,lv,893,common
 铞,diao,1,common
 铟,yin,1,common
-铠,kai,1,common
+铠,kai,6,common
 铡,zha,693,common
-铢,zhu,1,common
-铤,ding,1,common
+铢,zhu,14,common
+铤,ding,7,common
 铥,diu,1,common
-铧,hua,1,common
-铨,quan,1,common
+铧,hua,2,common
+铨,quan,3,common
 铩,sha,1,common
 铪,ha,1,common
 铬,ge,234,common
 铭,ming,705,common
-铮,zheng,1,common
+铮,zheng,20,common
 铯,se,1,common
 铰,jiao,682,common
 铱,yi,507,common
 铲,chan,816,common
-铳,chong,1,common
+铳,chong,8,common
 铴,tang,1,common
 铵,an,1,common
 银,yin,954,common
@@ -245754,11 +245754,11 @@
 铼,lai,1,common
 铽,te,1,common
 链,lian,910,common
-铿,keng,1,common
+铿,keng,6,common
 销,xiao,914,common
 锁,suo,923,common
 锂,li,1,common
-锃,zeng,1,common
+锃,zeng,6,common
 锄,chu,779,common
 锅,guo,932,common
 锆,gao,1,common
@@ -245770,10 +245770,10 @@
 锌,xin,811,common
 锍,liu,1,common
 锎,kai,1,common
-锏,jian,1,common
+锏,jian,7,common
 锐,rui,159,common
 锑,ti,357,common
-锒,lang,1,common
+锒,lang,2,common
 锓,qin,1,common
 锔,ju,260,common
 锕,a,1,common
@@ -245787,7 +245787,7 @@
 锞,ke,1,common
 锟,kun,1,common
 锡,xi,758,common
-锢,gu,1,common
+锢,gu,8,common
 锣,luo,815,common
 锤,chui,801,common
 锥,zhui,91,common
@@ -245802,9 +245802,9 @@
 锯,ju,779,common
 锰,meng,715,common
 锱,zi,1,common
-锲,qie,1,common
+锲,qie,6,common
 锴,kai,1,common
-锵,qiang,1,common
+锵,qiang,7,common
 锶,si,1,common
 锷,e,1,common
 锸,cha,1,common
@@ -245816,32 +245816,32 @@
 锿,ai,1,common
 镀,du,711,common
 镁,mei,761,common
-镂,lou,1,common
+镂,lou,8,common
 镄,fei,1,common
 镅,mei,1,common
 镆,mo,1,common
 镇,zhen,984,common
 镉,ge,1,common
 镊,nie,177,common
-镌,juan,1,common
+镌,juan,7,common
 镍,nie,682,common
 镎,na,1,common
 镏,liu,1,common
 镑,bang,636,common
-镒,yi,1,common
+镒,yi,2,common
 镓,jia,1,common
 镔,bin,1,common
-镖,biao,1,common
+镖,biao,15,common
 镗,tang,1,common
 镘,man,1,common
 镙,luo,1,common
 镛,yong,1,common
 镜,jing,910,common
 镝,di,1,common
-镞,zu,1,common
+镞,zu,4,common
 镟,xuan,1,common
 镡,tan,1,common
-镢,jue,1,common
+镢,jue,6,common
 镣,liao,488,common
 镤,pu,1,common
 镥,lu,1,common
@@ -245850,15 +245850,15 @@
 镩,cuan,1,common
 镪,qiang,1,common
 镫,deng,356,common
-镬,huo,1,common
+镬,huo,3,common
 镭,lei,494,common
-镯,zhuo,1,common
+镯,zhuo,13,common
 镰,lian,502,common
 镱,yi,1,common
 镲,cha,1,common
-镳,biao,1,common
+镳,biao,6,common
 镶,xiang,816,common
-门,men,995,common
+门,men,999,common
 闩,shuan,538,common
 闪,shan,945,common
 闫,yan,1,common
@@ -245866,7 +245866,7 @@
 问,wen,997,common
 闯,chuang,960,common
 闰,run,576,common
-闱,wei,1,common
+闱,wei,10,common
 闲,xian,923,common
 闳,hong,1,common
 间,jian,960,common
@@ -245877,48 +245877,48 @@
 闹,nao,972,common
 闺,gui,229,common
 闻,wen,960,common
-闼,ta,1,common
+闼,ta,5,common
 闽,min,847,common
-闾,lv,1,common
+闾,lv,19,common
 阀,fa,694,common
 阁,ge,234,common
-阃,kun,1,common
-阄,jiu,1,common
+阃,kun,6,common
+阄,jiu,2,common
 阅,yue,898,common
 阆,lang,1,common
 阈,yu,1,common
 阉,yan,734,common
 阊,chang,1,common
-阋,xi,1,common
+阋,xi,2,common
 阌,wen,1,common
-阍,hun,1,common
+阍,hun,2,common
 阎,yan,760,common
 阏,e,1,common
 阐,chan,306,common
 阑,lan,199,common
 阒,qu,1,common
 阔,kuo,871,common
-阕,que,1,common
-阖,he,1,common
+阕,que,4,common
+阖,he,3,common
 阗,tian,1,common
-阙,que,1,common
+阙,que,25,common
 阜,bu,237,common
 阝,yi,1,common
 队,dui,994,common
-阡,qian,1,common
+阡,qian,5,common
 阢,wu,1,common
-阪,ban,1,common
+阪,ban,2,common
 阮,ruan,159,common
-阱,jing,1,common
+阱,jing,11,common
 防,fang,971,common
 阳,yang,928,common
 阴,yin,965,common
 阵,zhen,937,common
 阶,jie,828,common
-阻,zu,89,common
+阻,zu,166,common
 阼,zuo,1,common
 陀,tuo,137,common
-陂,bei,1,common
+陂,bei,7,common
 附,fu,977,common
 际,ji,217,common
 陇,long,749,common
@@ -245926,18 +245926,18 @@
 陉,xing,1,common
 陋,lou,190,common
 限,xian,924,common
-陔,gai,1,common
+陔,gai,3,common
 陕,shan,822,common
 陛,bi,337,common
-陟,bu,1,common
+陟,bu,6,common
 院,yuan,985,common
 除,chu,989,common
 陧,nie,1,common
 陨,yun,104,common
 险,xian,934,common
 陪,pei,955,common
-陬,zou,1,common
-陲,chui,1,common
+陬,zou,3,common
+陲,chui,9,common
 陴,pi,1,common
 陵,ling,883,common
 陷,xian,902,common
@@ -245963,37 +245963,37 @@
 雅,ya,914,common
 集,ji,982,common
 雇,gu,886,common
-雉,zhi,1,common
+雉,zhi,8,common
 雌,ci,831,common
 雍,yong,110,common
 雎,ju,1,common
 雏,chu,282,common
-雒,luo,1,common
+雒,luo,2,common
 雕,diao,843,common
-雠,chou,1,common
+雠,chou,5,common
 雨,yu,977,common
 雩,yu,1,common
 雪,xue,964,common
 雯,wen,1,common
-雳,li,1,common
+雳,li,11,common
 雷,lei,892,common
 雹,bao,405,common
 雾,wu,927,common
-霁,ji,1,common
+霁,ji,2,common
 霄,xiao,126,common
-霆,ting,1,common
+霆,ting,12,common
 震,zhen,914,common
 霈,pei,1,common
 霉,mei,806,common
 霍,huo,817,common
 霎,sha,333,common
-霏,fei,1,common
+霏,fei,13,common
 霓,ni,178,common
 霖,lin,193,common
 霜,shuang,841,common
 霞,xia,853,common
 霪,yin,1,common
-霭,ai,1,common
+霭,ai,12,common
 霰,san,1,common
 霸,ba,873,common
 霹,pi,172,common
@@ -246003,31 +246003,31 @@
 非,fei,997,common
 靠,kao,994,common
 靡,mi,184,common
-面,mian,994,common
-靥,ye,1,common
+面,mian,999,common
+靥,ye,6,common
 靳,jin,210,common
 靴,xue,720,common
 靶,ba,774,common
-靼,da,1,common
+靼,da,4,common
 鞅,yang,1,common
 鞍,an,485,common
-鞑,da,1,common
+鞑,da,4,common
 鞒,qiao,1,common
 鞔,man,1,common
 鞘,qiao,805,common
 鞠,ju,733,common
 鞣,rou,634,common
-鞫,ju,1,common
+鞫,ju,3,common
 鞭,bian,847,common
 鞯,jian,1,common
 鞲,gou,1,common
-鞴,bei,1,common
+鞴,bei,6,common
 韦,wei,742,common
 韧,ren,160,common
 韩,han,959,common
-韪,wei,1,common
+韪,wei,3,common
 韫,yun,1,common
-韬,tao,1,common
+韬,tao,10,common
 韭,jiu,208,common
 音,yin,948,common
 韵,yun,865,common
@@ -246042,48 +246042,48 @@
 顼,xu,1,common
 顽,wan,136,common
 顾,gu,952,common
-颀,qi,1,common
+颀,qi,5,common
 颁,ban,433,common
 颂,song,840,common
 颃,hang,1,common
-预,yu,106,common
+预,yu,324,common
 颅,lu,190,common
 领,ling,977,common
 颇,po,974,common
 颊,jia,806,common
 颍,ying,1,common
-颏,ke,1,common
+颏,ke,5,common
 颐,yi,114,common
 频,pin,171,common
 颓,tui,137,common
-颔,han,1,common
+颔,han,6,common
 颖,ying,110,common
 颗,ke,979,common
 题,ti,968,common
-颚,e,1,common
+颚,e,3,common
 颛,zhuan,1,common
 颜,yan,800,common
 额,e,937,common
 颞,nie,1,common
 颟,man,1,common
 颠,dian,846,common
-颡,sang,1,common
+颡,sang,3,common
 颢,hao,1,common
 颥,ru,1,common
-颦,pin,1,common
+颦,pin,10,common
 颧,quan,162,common
-风,feng,992,common
+风,feng,999,common
 飑,biao,1,common
-飒,sa,1,common
-飓,ju,1,common
+飒,sa,14,common
+飓,ju,6,common
 飕,sou,333,common
 飘,piao,930,common
-飙,biao,1,common
+飙,biao,20,common
 飚,biao,1,common
 飞,fei,985,common
-飧,sun,1,common
-飨,xiang,1,common
-餍,yan,1,common
+飧,sun,4,common
+飨,xiang,7,common
+餍,yan,2,common
 餐,can,897,common
 餮,tie,1,common
 饔,yong,1,common
@@ -246091,11 +246091,11 @@
 饣,shi,1,common
 饥,ji,821,common
 饧,xing,1,common
-饨,tun,1,common
+饨,tun,7,common
 饩,xi,1,common
-饪,ren,1,common
-饫,yu,1,common
-饬,chi,1,common
+饪,ren,7,common
+饫,yu,2,common
+饬,chi,15,common
 饭,fan,974,common
 饮,yin,969,common
 饯,jian,214,common
@@ -246108,11 +246108,11 @@
 饷,xiang,833,common
 饺,jiao,212,common
 饼,bing,854,common
-饽,bo,1,common
+饽,bo,12,common
 饿,e,936,common
 馀,yu,1,common
 馁,nei,179,common
-馄,hun,1,common
+馄,hun,7,common
 馅,xian,711,common
 馆,guan,917,common
 馇,cha,1,common
@@ -246121,18 +246121,18 @@
 馋,chan,754,common
 馍,mo,786,common
 馏,liu,418,common
-馐,xiu,1,common
-馑,jin,1,common
+馐,xiu,2,common
+馑,jin,4,common
 馒,man,187,common
 馓,san,1,common
-馔,zhuan,1,common
+馔,zhuan,8,common
 馕,nang,709,common
 首,shou,994,common
-馗,kui,1,common
+馗,kui,3,common
 馘,guo,1,common
 香,xiang,968,common
-馥,fu,1,common
-馨,xin,1,common
+馥,fu,7,common
+馨,xin,20,common
 马,ma,990,common
 驭,yu,106,common
 驯,xun,120,common
@@ -246140,105 +246140,105 @@
 驱,qu,870,common
 驳,bo,824,common
 驴,lv,903,common
-驵,zang,1,common
+驵,zang,2,common
 驶,shi,819,common
-驷,si,1,common
-驸,fu,1,common
+驷,si,4,common
+驸,fu,6,common
 驹,ju,655,common
-驺,zou,1,common
+驺,zou,5,common
 驻,zhu,981,common
 驼,tuo,137,common
 驽,nu,1,common
 驾,jia,920,common
-驿,yi,1,common
+驿,yi,12,common
 骀,tai,1,common
-骁,xiao,1,common
+骁,xiao,17,common
 骂,ma,959,common
 骄,jiao,213,common
 骅,hua,1,common
 骆,luo,270,common
 骇,hai,228,common
-骈,pian,1,common
-骊,li,1,common
+骈,pian,10,common
+骊,li,10,common
 骋,cheng,293,common
 验,yan,859,common
 骏,jun,205,common
 骐,qi,1,common
 骒,ke,1,common
 骓,zhui,1,common
-骖,can,1,common
+骖,can,2,common
 骗,pian,933,common
 骘,zhi,1,common
 骚,sao,731,common
-骛,wu,1,common
-骜,ao,1,common
+骛,wu,6,common
+骜,ao,3,common
 骝,liu,1,common
-骞,qian,1,common
+骞,qian,2,common
 骟,shan,88,common
 骡,luo,666,common
-骢,cong,1,common
+骢,cong,3,common
 骣,chan,1,common
 骤,zhou,93,common
-骥,ji,1,common
-骧,xiang,1,common
+骥,ji,14,common
+骧,xiang,2,common
 骨,gu,948,common
-骰,gu,1,common
+骰,gu,5,common
 骱,jie,1,common
 骶,di,1,common
-骷,ku,1,common
+骷,ku,5,common
 骸,hai,228,common
 骺,hou,1,common
-骼,ge,1,common
+骼,ge,8,common
 髀,bi,1,common
 髁,ke,1,common
 髂,ka,1,common
-髅,lou,1,common
+髅,lou,7,common
 髋,kuan,1,common
 髌,bin,1,common
 髑,du,1,common
 髓,sui,145,common
 高,gao,999,common
 髟,biao,1,common
-髡,kun,1,common
-髦,mao,1,common
+髡,kun,3,common
+髦,mao,15,common
 髫,tiao,1,common
 髭,zi,1,common
 髯,ran,1,common
 髹,xiu,1,common
-髻,ji,1,common
+髻,ji,12,common
 鬃,zong,89,common
 鬈,juan,1,common
 鬏,jiu,1,common
-鬓,bin,1,common
-鬟,huan,1,common
-鬣,lie,1,common
-鬯,chang,1,common
-鬻,yu,1,common
+鬓,bin,25,common
+鬟,huan,3,common
+鬣,lie,3,common
+鬯,chang,5,common
+鬻,yu,9,common
 鬼,gui,947,common
 魁,kui,200,common
 魂,hun,907,common
 魃,ba,1,common
-魅,mei,1,common
-魇,yan,1,common
+魅,mei,19,common
+魇,yan,6,common
 魈,xiao,1,common
-魉,liang,1,common
-魍,wang,1,common
+魉,liang,3,common
+魍,wang,3,common
 魏,wei,910,common
 魑,chi,1,common
 魔,mo,868,common
 鱼,yu,980,common
-鱿,you,1,common
+鱿,you,6,common
 鲁,lu,889,common
 鲂,fang,1,common
 鲅,ba,1,common
 鲆,ping,1,common
-鲇,nian,1,common
+鲇,nian,3,common
 鲈,lu,1,common
 鲋,fu,1,common
 鲍,bao,748,common
 鲎,hou,1,common
 鲐,tai,1,common
-鲑,gui,1,common
+鲑,gui,4,common
 鲒,jie,1,common
 鲔,wei,1,common
 鲕,er,1,common
@@ -246246,8 +246246,8 @@
 鲛,jiao,1,common
 鲜,xian,964,common
 鲞,xiang,1,common
-鲟,xun,1,common
-鲠,geng,1,common
+鲟,xun,5,common
+鲠,geng,2,common
 鲡,li,1,common
 鲢,lian,1,common
 鲣,jian,1,common
@@ -246255,17 +246255,17 @@
 鲥,shi,1,common
 鲦,tiao,1,common
 鲧,gun,1,common
-鲨,sha,1,common
+鲨,sha,7,common
 鲩,huan,1,common
 鲫,ji,1,common
 鲭,qing,1,common
 鲮,ling,1,common
 鲰,zou,1,common
 鲱,fei,1,common
-鲲,kun,1,common
+鲲,kun,3,common
 鲳,chang,1,common
 鲴,gu,1,common
-鲵,ni,1,common
+鲵,ni,5,common
 鲶,nian,1,common
 鲷,diao,1,common
 鲸,jing,735,common
@@ -246275,15 +246275,15 @@
 鲽,die,1,common
 鳃,sai,622,common
 鳄,e,410,common
-鳅,qiu,1,common
+鳅,qiu,6,common
 鳆,fu,1,common
 鳇,huang,1,common
 鳊,bian,1,common
 鳋,sao,1,common
-鳌,ao,1,common
+鳌,ao,6,common
 鳍,qi,673,common
 鳎,ta,1,common
-鳏,guan,1,common
+鳏,guan,4,common
 鳐,yao,1,common
 鳓,le,1,common
 鳔,biao,9,common
@@ -246293,7 +246293,7 @@
 鳘,min,1,common
 鳙,yong,1,common
 鳜,gui,1,common
-鳝,shan,1,common
+鳝,shan,6,common
 鳞,lin,729,common
 鳟,zun,1,common
 鳢,li,1,common
@@ -246303,90 +246303,90 @@
 鸣,ming,915,common
 鸥,ou,176,common
 鸦,ya,119,common
-鸨,bao,1,common
-鸩,zhen,1,common
-鸪,gu,1,common
+鸨,bao,6,common
+鸩,zhen,5,common
+鸪,gu,4,common
 鸫,dong,1,common
 鸬,lu,1,common
 鸭,ya,926,common
 鸯,yang,117,common
-鸱,chi,1,common
+鸱,chi,3,common
 鸲,qu,1,common
 鸳,yuan,106,common
 鸵,tuo,137,common
-鸶,si,1,common
-鸷,zhi,1,common
+鸶,si,3,common
+鸷,zhi,2,common
 鸸,er,1,common
-鸹,gua,1,common
+鸹,gua,3,common
 鸺,xiu,1,common
 鸽,ge,780,common
-鸾,luan,1,common
+鸾,luan,25,common
 鸿,hong,225,common
-鹁,bo,1,common
+鹁,bo,2,common
 鹂,li,1,common
 鹃,juan,206,common
 鹅,e,828,common
 鹆,yu,1,common
 鹇,xian,1,common
 鹈,ti,1,common
-鹉,wu,1,common
+鹉,wu,10,common
 鹊,que,162,common
 鹋,miao,1,common
-鹌,an,1,common
+鹌,an,5,common
 鹎,bei,1,common
 鹏,peng,173,common
-鹑,chun,1,common
+鹑,chun,5,common
 鹕,hu,1,common
-鹗,e,1,common
+鹗,e,3,common
 鹚,ci,1,common
 鹛,mei,1,common
-鹜,wu,1,common
-鹞,yao,1,common
+鹜,wu,7,common
+鹞,yao,4,common
 鹣,jian,1,common
 鹤,he,860,common
-鹦,ying,1,common
-鹧,zhe,1,common
+鹦,ying,14,common
+鹧,zhe,4,common
 鹨,liu,1,common
 鹩,liao,1,common
 鹪,jiao,1,common
 鹫,jiu,375,common
 鹬,yu,1,common
-鹭,lu,1,common
+鹭,lu,10,common
 鹰,ying,858,common
 鹱,hu,1,common
 鹳,guan,522,common
 鹾,cuo,1,common
 鹿,lu,869,common
-麂,ji,1,common
+麂,ji,3,common
 麇,jun,1,common
 麈,zhu,1,common
-麋,mi,1,common
-麒,qi,1,common
+麋,mi,6,common
+麒,qi,5,common
 麓,lu,190,common
 麝,she,251,common
-麟,lin,1,common
-麸,fu,1,common
+麟,lin,17,common
+麸,fu,2,common
 麻,ma,894,common
-麾,hao,1,common
+麾,hao,22,common
 黄,huang,985,common
 黉,hong,1,common
 黍,shu,149,common
 黎,li,898,common
 黏,nian,561,common
 默,mo,838,common
-黛,dai,1,common
-黜,chu,1,common
-黝,you,1,common
+黛,dai,7,common
+黜,chu,13,common
+黝,you,18,common
 黟,yi,1,common
-黠,xia,1,common
-黢,qu,1,common
+黠,xia,9,common
+黢,qu,7,common
 黥,jing,1,common
-黧,li,1,common
-黩,du,1,common
+黧,li,3,common
+黩,du,11,common
 黪,can,1,common
-黯,an,1,common
+黯,an,25,common
 黹,zhi,1,common
-黻,fu,1,common
+黻,fu,2,common
 黼,fu,1,common
 黾,min,1,common
 鼋,yuan,1,common
@@ -246406,21 +246406,21 @@
 鼽,bi,1,common
 鼾,han,364,common
 齄,zha,1,common
-齑,ji,1,common
+齑,ji,4,common
 齿,chi,853,common
 龀,chen,1,common
-龃,ju,1,common
+龃,ju,5,common
 龄,ling,192,common
 龅,bao,1,common
 龆,tiao,1,common
-龇,zi,1,common
-龉,yu,1,common
-龊,chuo,1,common
+龇,zi,4,common
+龉,yu,6,common
+龊,chuo,7,common
 龋,qu,163,common
-龌,wo,1,common
+龌,wo,6,common
 龙,long,972,common
 龚,gong,757,common
-龛,kan,1,common
+龛,kan,11,common
 龠,yue,1,common
 一了,yi liao,5,common
 一代巨擘,yi dai ju bo,5,common
@@ -250060,7 +250060,7 @@
 一黑一白,yi hei yi bai,2,common
 一鼻子,yi bi zi,5,common
 一鼻孔,yi bi kong,5,common
-丁,ding,74,common
+丁,ding,568,common
 丁丁冬冬,ding ding dong dong,5,common
 丁上,ding shang,5,common
 丁下,ding xia,5,common
@@ -250262,12 +250262,12 @@
 七除八扣,qi chu ba kou,5,common
 七零後,qi ling hou,2,common
 七香,qi xiang,1,common
-万,wan,56,common
+万,wan,999,common
 万旗,wan qi,5,common
 丈夫的,zhang fu de,55,common
 丈量土地,zhang liang tu di,2,common
 丈量法,zhang liang fa,5,common
-三,san,127,common
+三,san,999,common
 三一重工,san yi zhong gong,5,common
 三丁包,san ding bao,2,common
 三七二十一,san qi er shi yi,2,common
@@ -251324,7 +251324,7 @@
 下面是,xia mian shi,2,common
 下面的,xia mian de,2,common
 下鼻甲,xia bi jia,5,common
-不,bu,595,common
+不,bu,999,common
 不一定啊,bu yi ding a,2,common
 不一定能,bu yi ding neng,63,common
 不一定行,bu yi ding xing,2,common
@@ -253164,7 +253164,7 @@
 丑日,chou ri,5,common
 丑月,chou yue,5,common
 丑牛,chou niu,5,common
-且,qie,113,common
+且,qie,128,common
 且不,qie bu,5,common
 且不能,qie bu neng,5,common
 且不要,qie bu yao,2,common
@@ -253951,8 +253951,8 @@
 久雨,jiu yu,5,common
 久音,jiu yin,1,common
 乇,tuo,5,common
-么,me,110,common
-义,yi,2,common
+么,me,144,common
+义,yi,999,common
 之一,zhi yi,158,common
 之一者,zhi yi zhe,5,common
 之一部,zhi yi bu,2,common
@@ -254184,11 +254184,11 @@
 乏燃料,fa ran liao,5,common
 乏燃料棒,fa ran liao bang,5,common
 乏用,fa yong,1,common
-乐,le,1,common
+乐,le,738,common
 乒乓外交,ping pang wai jiao,5,common
 乒乓球拍,ping pang qiu pai,5,common
 乒乓球桌,ping pang qiu zhuo,5,common
-乔,qiao,1,common
+乔,qiao,84,common
 乖不乖,guai bu guai,2,common
 乖乖地,guai guai di,5,common
 乖乖女,guai guai nv,2,common
@@ -254215,7 +254215,7 @@
 乖迕,guai wu,5,common
 乖阻,guai zu,1,common
 乖隔,guai ge,5,common
-乘,cheng,66,common
+乘,cheng,246,common
 乘上,cheng shang,5,common
 乘了,cheng le,5,common
 乘以,cheng yi,60,common
@@ -254772,7 +254772,7 @@
 也非,ye fei,5,common
 也非常,ye fei chang,81,common
 乩童,ji tong,5,common
-乱,luan,1,common
+乱,luan,578,common
 乳中,ru zhong,2,common
 乳光,ru guang,5,common
 乳化液,ru hua ye,5,common
@@ -254920,7 +254920,7 @@
 乾重,qian zhong,5,common
 乾隆皇帝,qian long huang di,5,common
 乾雷,qian lei,5,common
-了,le,1000,common
+了,le,999,common
 了一,le yi,65,common
 了下,le xia,60,common
 了不得了,le bu de le,5,common
@@ -255417,7 +255417,7 @@
 二首歌,er shou ge,5,common
 二鬼子,er gui zi,5,common
 亍,chu,5,common
-于,yu,64,common
+于,yu,662,common
 于丹,yu dan,55,common
 于仁泰,yu ren tai,5,common
 于佳卉,yu jia hui,5,common
@@ -255862,17 +255862,17 @@
 井穴,jing xue,1,common
 井道,jing dao,2,common
 井野,jing ye,2,common
-些,xie,122,common
+些,xie,184,common
 些事,xie shi,2,common
 些娘大,xie niang da,2,common
 些年,xie nian,5,common
-亟,ji,5,common
+亟,ji,8,common
 亟待,ji dai,5,common
 亟待提高,ji dai ti gao,2,common
 亟思,ji si,1,common
 亟欲,ji yu,5,common
 亟需,ji xu,5,common
-亡,wang,57,common
+亡,wang,362,common
 亡了,wang le,5,common
 亡兄,wang xiong,5,common
 亡命天涯,wang ming tian ya,2,common
@@ -255884,7 +255884,7 @@
 亡父,wang fu,5,common
 亡秦必楚,wang qin bi chu,2,common
 亡者,wang zhe,5,common
-亢,kang,5,common
+亢,kang,51,common
 亢宗,kang zong,1,common
 亢直,kang zhi,5,common
 亢身,kang shen,1,common
@@ -256090,7 +256090,7 @@
 享受美食,xiang shou mei shi,5,common
 享有盛名,xiang you sheng ming,2,common
 享用着,xiang yong zhe,2,common
-京,jing,66,common
+京,jing,241,common
 京中,jing zhong,2,common
 京九,jing jiu,5,common
 京哈,jing ha,5,common
@@ -256145,7 +256145,7 @@
 亮菌,liang jun,5,common
 亮菌甲素,liang jun jia su,5,common
 亮起,liang qi,5,common
-亲,qin,2,common
+亲,qin,764,common
 亳州,bo zhou,5,common
 亳州市,bo zhou shi,5,common
 人丁旺盛,ren ding wang sheng,5,common
@@ -256501,7 +256501,7 @@
 人鬼不分,ren gui bu fen,5,common
 人鬼情未了,ren gui qing wei le,2,common
 人鬼殊途,ren gui shu tu,5,common
-什,shen,59,common
+什,shen,85,common
 什琴斯尼,shen qin si ni,2,common
 什科夫,shen ke fu,2,common
 什菜,shen cai,5,common
@@ -256523,10 +256523,10 @@
 仁美,ren mei,2,common
 仄仄平平仄,ze ze ping ping ze,2,common
 仄日,ze ri,1,common
-仅,jin,2,common
+仅,jin,48,common
 仆倒,pu dao,5,common
 仆街,pu jie,5,common
-仇,chou,57,common
+仇,chou,117,common
 仇外心理,chou wai xin li,5,common
 仇富心理,chou fu xin li,2,common
 仇恨罪,chou hen zui,5,common
@@ -256590,7 +256590,7 @@
 今秋,jin qiu,5,common
 今者有小人之言,jin zhe you xiao ren zhi yan,2,common
 今起,jin qi,5,common
-介,jie,59,common
+介,jie,298,common
 介乎,jie hu,5,common
 介休,jie xiu,5,common
 介休市,jie xiu shi,5,common
@@ -256633,7 +256633,7 @@
 仍要,reng yao,5,common
 仍需,reng xu,5,common
 仍需要,reng xu yao,5,common
-从,cong,1,common
+从,cong,624,common
 仔,zai,66,common
 仕途坎坷,shi tu kan ke,2,common
 他,ta,472,common
@@ -257437,7 +257437,7 @@
 件好事,jian hao shi,5,common
 件工,jian gong,1,common
 件色,jian se,1,common
-价,jia,5,common
+价,jia,552,common
 任一,ren yi,5,common
 任丘,ren qiu,5,common
 任丘市,ren qiu shi,5,common
@@ -257501,7 +257501,7 @@
 任盈盈,ren ying ying,5,common
 任重,ren zhong,5,common
 任雪,ren xue,2,common
-份,fen,86,common
+份,fen,139,common
 份上,fen shang,55,common
 仿人,fang ren,2,common
 仿似,fang shi,5,common
@@ -257648,7 +257648,7 @@
 伐罪,fa zui,1,common
 伐薪,fa xin,1,common
 伐鼓,fa gu,1,common
-休,xiu,64,common
+休,xiu,350,common
 休三天,xiu san tian,2,common
 休了,xiu le,5,common
 休伊特,xiu yi te,5,common
@@ -257681,11 +257681,11 @@
 休耕地,xiu geng di,5,common
 休要,xiu yao,2,common
 休言,xiu yan,2,common
-会,hui,1,common
-传,chuan,1,common
+会,hui,999,common
+传,chuan,755,common
 伢崽,ya zai,5,common
 伧,cang,1,common
-伯,bo,62,common
+伯,bo,141,common
 伯仁,bo ren,2,common
 伯克利,bo ke li,57,common
 伯利,bo li,5,common
@@ -257774,10 +257774,10 @@
 伸臂,shen bi,2,common
 伸舌,shen she,2,common
 伸起,shen qi,5,common
-伺,ci,5,common
+伺,ci,38,common
 伺候着,ci hou zhe,5,common
 伺服,ci fu,5,common
-似,shi,73,common
+似,shi,195,common
 似乎是,shi hu shi,68,common
 似乎有,shi hu you,5,common
 似可,shi ke,2,common
@@ -257800,7 +257800,7 @@
 似鬼,shi gui,2,common
 伽,ga,55,common
 伽利略伽利雷,ga li lve ga li lei,2,common
-佃,dian,5,common
+佃,dian,22,common
 但丁,dan ding,5,common
 但不,dan bu,61,common
 但不一定,dan bu yi ding,5,common
@@ -258204,7 +258204,7 @@
 佘山,she shan,2,common
 佘祥林,she xiang lin,2,common
 佘祥林案,she xiang lin an,2,common
-余,yu,60,common
+余,yu,563,common
 余先生,yu xian sheng,2,common
 余光生,yu guang sheng,5,common
 余天,yu tian,5,common
@@ -258219,7 +258219,7 @@
 余筱萍,yu xiao ping,5,common
 余雪明,yu xue ming,5,common
 佚名,yi ming,5,common
-佛,fu,74,common
+佛,fu,323,common
 佛七,fu qi,1,common
 佛佗,fu tuo,5,common
 佛修根,fu xiu gen,2,common
@@ -258926,7 +258926,7 @@
 侍神令,shi shen ling,2,common
 侍童,shi tong,5,common
 侑卮,you zhi,1,common
-侗,dong,5,common
+侗,dong,11,common
 侗人,dong ren,5,common
 供上,gong shang,2,common
 供不上,gong bu shang,2,common
@@ -259038,9 +259038,9 @@
 依靠在,yi kao zai,5,common
 依靠着,yi kao zhe,5,common
 依靠自己,yi kao zi ji,5,common
-侠,xia,1,common
-侥,jiao,1,common
-侧,ce,1,common
+侠,xia,53,common
+侥,jiao,21,common
+侧,ce,173,common
 侮辱他人,wu ru ta ren,2,common
 侮辱性,wu ru xing,5,common
 侮辱罪,wu ru zui,2,common
@@ -259083,7 +259083,7 @@
 侵略性,qin lve xing,5,common
 侵略成性,qin lve cheng xing,5,common
 侵略者,qin lve zhe,5,common
-便,bian,117,common
+便,bian,356,common
 便一直,bian yi zhi,5,common
 便一起,bian yi qi,2,common
 便上前,bian shang qian,2,common
@@ -259216,7 +259216,7 @@
 俄皇,e huang,5,common
 俄美,e mei,2,common
 俄裔,e yi,2,common
-俊,jun,66,common
+俊,jun,121,common
 俊俏的,jun qiao de,2,common
 俊平,jun ping,2,common
 俊拔,jun ba,5,common
@@ -259446,9 +259446,9 @@
 俞文豹,yu wen bao,5,common
 俞斌,yu bin,2,common
 俞樾,yu yue,2,common
-俟,qi,5,common
+俟,qi,18,common
 俟我於城隅,qi wo yu cheng yu,2,common
-信,xin,112,common
+信,xin,910,common
 信上,xin shang,5,common
 信不,xin bu,2,common
 信不信,xin bu xin,5,common
@@ -259556,7 +259556,7 @@
 信道容量,xin dao rong liang,2,common
 信陵君,xin ling jun,5,common
 信靠,xin kao,5,common
-俩,lia,1,common
+俩,lia,15,common
 修一下,xiu yi xia,5,common
 修一修,xiu yi xiu,2,common
 修不了,xiu bu le,2,common
@@ -259893,7 +259893,7 @@
 倪家,ni jia,2,common
 倪梁康,ni liang kang,2,common
 倪萍,ni ping,5,common
-倭,wo,5,common
+倭,wo,21,common
 倭寇船,wo kou chuan,5,common
 倮黑,luo hei,1,common
 值不值,zhi bu zhi,5,common
@@ -260105,7 +260105,7 @@
 偏靠,pian kao,5,common
 偏靠在,pian kao zai,5,common
 偏高,pian gao,62,common
-偕,xie,5,common
+偕,xie,24,common
 做一,zuo yi,5,common
 做一下,zuo yi xia,58,common
 做一些,zuo yi xie,87,common
@@ -260527,7 +260527,7 @@
 偷跳,tou tiao,5,common
 偷逃,tou tao,5,common
 偷食禁果,tou shi jin guo,5,common
-偻,lou,1,common
+偻,lou,16,common
 傀儡政府,gui lei zheng fu,5,common
 傅克斯,fu ke si,5,common
 傅友德,fu you de,2,common
@@ -260661,7 +260661,7 @@
 像蝴蝶,xiang hu die,2,common
 像要,xiang yao,2,common
 像距,xiang ju,5,common
-僧,seng,57,common
+僧,seng,115,common
 僧孺,seng ru,5,common
 僧帽,seng mao,2,common
 僧帽猴,seng mao hou,5,common
@@ -260670,7 +260670,7 @@
 僧袍,seng pao,5,common
 僭主,jian zhu,5,common
 僭主政治,jian zhu zheng zhi,5,common
-僮,tong,5,common
+僮,tong,29,common
 僵事,jiang shi,5,common
 僵住,jiang zhu,5,common
 僵固,jiang gu,5,common
@@ -260685,7 +260685,7 @@
 僵直性脊椎炎,jiang zhi xing ji chui yan,5,common
 僵着,jiang zhe,2,common
 僵硬的,jiang ying de,5,common
-僻,pi,5,common
+僻,pi,105,common
 僻道,pi dao,5,common
 儋州,dan zhou,5,common
 儋州市,dan zhou shi,5,common
@@ -260693,7 +260693,7 @@
 儒家文化,ru jia wen hua,5,common
 儒家的,ru jia de,5,common
 儒林外史,ru lin wai shi,5,common
-儿,er,5,common
+儿,er,999,common
 兀是,wu shi,1,common
 兀然,wu ran,2,common
 兀突骨,wu tu gu,2,common
@@ -261254,7 +261254,7 @@
 克雷斯波,ke lei si bo,5,common
 克雷格,ke lei ge,5,common
 克雷默,ke lei mo,5,common
-免,mian,68,common
+免,mian,290,common
 免丁,mian ding,1,common
 免不,mian bu,2,common
 免了,mian le,5,common
@@ -261295,7 +261295,7 @@
 免疫能力,mian yi neng li,5,common
 免遭,mian zao,5,common
 免除了,mian chu le,5,common
-兑,dui,1,common
+兑,dui,67,common
 兔兔,tu tu,55,common
 兔八哥,tu ba ge,2,common
 兔女郎,tu nv lang,5,common
@@ -261322,7 +261322,7 @@
 兜着走,dou zhe zou,5,common
 兜胸,dou xiong,1,common
 兜膝,dou xi,1,common
-入,ru,111,common
+入,ru,902,common
 入不了,ru bu le,5,common
 入世後,ru shi hou,2,common
 入主中原,ru zhu zhong yuan,5,common
@@ -262061,7 +262061,7 @@
 公里的,gong li de,2,common
 公鹿,gong lu,5,common
 公鼠,gong shu,5,common
-六,liu,95,common
+六,liu,566,common
 六一居士,liu yi ju shi,2,common
 六七,liu qi,55,common
 六七十,liu qi shi,5,common
@@ -262369,7 +262369,7 @@
 兵科,bing ke,5,common
 兵籍表,bing ji biao,2,common
 兵部侍郎,bing bu shi lang,2,common
-其,qi,159,common
+其,qi,479,common
 其一,qi yi,65,common
 其一是,qi yi shi,5,common
 其三,qi san,56,common
@@ -262517,7 +262517,7 @@
 典要,dian yao,1,common
 典身,dian shen,1,common
 典雅大方,dian ya da fang,2,common
-兹,zi,1,common
+兹,zi,13,common
 兼了,jian le,5,common
 兼作,jian zuo,2,common
 兼修,jian xiu,5,common
@@ -262540,13 +262540,13 @@
 冀南,ji nan,2,common
 冀州,ji zhou,5,common
 冀州市,ji zhou shi,5,common
-内,nei,1,common
+内,nei,827,common
 冉冉上升,ran ran shang sheng,5,common
 冉冉升起,ran ran sheng qi,5,common
 冉有,ran you,5,common
 冉求,ran qiu,1,common
 冉魏,ran wei,1,common
-册,ce,5,common
+册,ce,132,common
 再一,zai yi,5,common
 再一次,zai yi ci,75,common
 再三催促,zai san cui cu,2,common
@@ -262795,7 +262795,7 @@
 再陪,zai pei,5,common
 再障,zai zhang,5,common
 再高,zai gao,55,common
-冒,mao,70,common
+冒,mao,186,common
 冒上去,mao shang qu,5,common
 冒了,mao le,5,common
 冒冷汗,mao leng han,5,common
@@ -262886,8 +262886,8 @@
 冬雨,dong yu,5,common
 冬雪,dong xue,5,common
 冬青木,dong qing mu,2,common
-冯,feng,1,common
-冰,bing,78,common
+冯,feng,9,common
+冰,bing,340,common
 冰上,bing shang,5,common
 冰上曲棍球,bing shang qu gun qiu,5,common
 冰上表演,bing shang biao yan,5,common
@@ -263412,7 +263412,7 @@
 函洞,han dong,5,common
 函覆,han fu,5,common
 函送,han song,5,common
-凿,zao,1,common
+凿,zao,86,common
 刀上,dao shang,2,common
 刀上的,dao shang de,2,common
 刀下,dao xia,5,common
@@ -264047,7 +264047,7 @@
 利隆圭,li long gui,5,common
 利雅得,li ya de,5,common
 利默里克,li mo li ke,5,common
-刮,gua,59,common
+刮,gua,95,common
 刮一次,gua yi ci,2,common
 刮上,gua shang,5,common
 刮下,gua xia,5,common
@@ -264249,7 +264249,7 @@
 券商,quan shang,112,common
 券後,quan hou,5,common
 券破,quan po,1,common
-刹,sha,1,common
+刹,sha,57,common
 刺上,ci shang,5,common
 刺上去,ci shang qu,5,common
 刺下,ci xia,5,common
@@ -264354,7 +264354,7 @@
 剃掉,ti diao,5,common
 剃毛,ti mao,5,common
 剃毛器,ti mao qi,2,common
-削,xue,56,common
+削,xue,138,common
 削下,xue xia,2,common
 削了,xue le,5,common
 削你,xue ni,2,common
@@ -264594,12 +264594,12 @@
 剔牙,ti ya,5,common
 剔着,ti zhe,5,common
 剔骨,ti gu,2,common
-剖,pou,5,common
+剖,pou,64,common
 剖成,pou cheng,5,common
 剜掉,wan diao,2,common
-剡,shan,5,common
-剥,bo,1,common
-剧,ju,1,common
+剡,shan,13,common
+剥,bo,70,common
+剧,ju,419,common
 剩下,sheng xia,86,common
 剩下的,sheng xia de,117,common
 剩下的人,sheng xia de ren,5,common
@@ -264651,7 +264651,7 @@
 剪藏,jian cang,5,common
 剪裁法,jian cai fa,5,common
 剪起,jian qi,5,common
-副,fu,117,common
+副,fu,140,common
 副主任,fu zhu ren,5,common
 副主席,fu zhu xi,5,common
 副主教,fu zhu jiao,5,common
@@ -264731,7 +264731,7 @@
 割蹬,ge deng,1,common
 剽匪,piao fei,1,common
 剽首,piao shou,1,common
-剿,jiao,5,common
+剿,jiao,48,common
 剿共,jiao gong,5,common
 剿平,jiao ping,5,common
 劈下,pi xia,2,common
@@ -265203,7 +265203,7 @@
 劫色,jie se,2,common
 劫走,jie zou,5,common
 劫走了,jie zou le,2,common
-劲,jin,1,common
+劲,jin,245,common
 勃列日涅夫,bo lie ri nie fu,5,common
 勃利,bo li,5,common
 勃固,bo gu,5,common
@@ -265230,7 +265230,7 @@
 勉思,mian si,1,common
 勉生,mian sheng,1,common
 勐海,meng hai,5,common
-勒,lei,69,common
+勒,lei,73,common
 勒交,lei jiao,1,common
 勒借,lei jie,2,common
 勒克,lei ke,5,common
@@ -265482,7 +265482,7 @@
 化隆,hua long,5,common
 化雨,hua yu,5,common
 化雪,hua xue,2,common
-北,bei,86,common
+北,bei,391,common
 北一,bei yi,5,common
 北一女,bei yi nv,5,common
 北一女中,bei yi nv zhong,5,common
@@ -265695,13 +265695,13 @@
 北食,bei shi,1,common
 北高加索,bei gao jia suo,2,common
 北麓,bei lu,5,common
-匙,shi,5,common
+匙,shi,49,common
 匙扣,shi kou,5,common
 匝匝,za za,1,common
 匡威,kuang wei,5,common
 匡扶社稷,kuang fu she ji,5,common
 匡衡,kuang heng,2,common
-匣,xia,5,common
+匣,xia,31,common
 匣式,xia shi,5,common
 匪人,fei ren,5,common
 匪共,fei gong,5,common
@@ -265719,13 +265719,13 @@
 匪石,fei shi,1,common
 匪躬,fei gong,1,common
 匪酋,fei qiu,5,common
-匮,kui,1,common
+匮,kui,26,common
 匹克,pi ke,5,common
 匹配度,pi pei du,5,common
 匹配模式,pi pei mo shi,2,common
 匹面,pi mian,2,common
-区,qu,1,common
-匾,bian,5,common
+区,qu,581,common
+匾,bian,16,common
 匾短,bian duan,1,common
 匾窄,bian zhai,1,common
 匾食,bian shi,1,common
@@ -266263,12 +266263,12 @@
 升降梯,sheng jiang ti,5,common
 升音,sheng yin,2,common
 升麻,sheng ma,2,common
-午,wu,57,common
+午,wu,186,common
 午安,wu an,5,common
 午後,wu hou,57,common
 午餐後,wu can hou,2,common
 午餐肉,wu can rou,5,common
-卉,hui,5,common
+卉,hui,19,common
 半下,ban xia,5,common
 半下午,ban xia wu,2,common
 半乳糖,ban ru tang,5,common
@@ -266435,7 +266435,7 @@
 卑鄙者,bei bi zhe,2,common
 卑陋,bei lou,5,common
 卑高,bei gao,1,common
-卒,zu,55,common
+卒,zu,111,common
 卒於,zu yu,5,common
 卓依婷,zhuo yi ting,2,common
 卓家,zhuo jia,2,common
@@ -266454,8 +266454,8 @@
 卓越成就,zhuo yue cheng jiu,2,common
 卓越的,zhuo yue de,55,common
 卓越的人,zhuo yue de ren,2,common
-单,dan,1,common
-南,nan,91,common
+单,dan,582,common
+南,nan,521,common
 南一中,nan yi zhong,5,common
 南三角座,nan san jiao zuo,5,common
 南丹,nan dan,5,common
@@ -266677,7 +266677,7 @@
 博路定,bo lu ding,2,common
 博野,bo ye,5,common
 博雅塔,bo ya ta,2,common
-卜,bo,55,common
+卜,bo,77,common
 卜人,bo ren,5,common
 卜卜,bo bo,5,common
 卜卜米,bo bo mi,5,common
@@ -266712,7 +266712,7 @@
 占拜,zhan bai,2,common
 占星家,zhan xing jia,5,common
 占身,zhan shen,5,common
-卡,ka,131,common
+卡,ka,172,common
 卡上,ka shang,5,common
 卡不,ka bu,2,common
 卡不到,ka bu dao,2,common
@@ -266852,7 +266852,7 @@
 卡雷卡,ka lei ka,2,common
 卡面,ka mian,5,common
 卡魔拉,ka mo la,5,common
-卤,lu,1,common
+卤,lu,30,common
 卦影,gua ying,1,common
 卯兔,mao tu,5,common
 卯後酒,mao hou jiu,2,common
@@ -267017,7 +267017,7 @@
 即要求,ji yao qiu,2,common
 即送,ji song,2,common
 即逝,ji shi,2,common
-卵,luan,57,common
+卵,luan,59,common
 卵孔,luan kong,1,common
 卵巢功能,luan chao gong neng,2,common
 卵巢早衰,luan chao zao shuai,2,common
@@ -267031,7 +267031,7 @@
 卵翼之下,luan yi zhi xia,5,common
 卵裂,luan lie,5,common
 卵鞘,luan qiao,2,common
-卷,juan,64,common
+卷,juan,202,common
 卷一,juan yi,5,common
 卷七,juan qi,2,common
 卷三,juan san,5,common
@@ -267051,7 +267051,7 @@
 卷福,juan fu,5,common
 卷粉,juan fen,2,common
 卷腹,juan fu,5,common
-卸,xie,56,common
+卸,xie,62,common
 卸下,xie xia,5,common
 卸下了,xie xia le,5,common
 卸下去,xie xia qu,5,common
@@ -267073,7 +267073,7 @@
 卸的,xie de,5,common
 卿公,qing gong,1,common
 卿本佳人,qing ben jia ren,2,common
-厂,chang,5,common
+厂,chang,82,common
 厂字旁,chang zi pang,5,common
 厂部,chang bu,5,common
 厄休拉,e xiu la,2,common
@@ -267082,8 +267082,8 @@
 厄德高,e de gao,2,common
 厄洛斯,e luo si,5,common
 厄里斯,e li si,2,common
-厉,li,1,common
-厘,li,5,common
+厉,li,102,common
+厘,li,32,common
 厚一些,hou yi xie,2,common
 厚了,hou le,5,common
 厚交,hou jiao,1,common
@@ -267232,7 +267232,7 @@
 原音,yuan yin,5,common
 厥初,jue chu,1,common
 厥後,jue hou,5,common
-厦,sha,2,common
+厦,sha,19,common
 去一次,qu yi ci,5,common
 去一趟,qu yi tang,5,common
 去上班,qu shang ban,2,common
@@ -267428,9 +267428,9 @@
 去陪他,qu pei ta,2,common
 去陪她,qu pei ta,2,common
 去香港,qu xiang gang,55,common
-县,xian,1,common
+县,xian,77,common
 叁,san,1,common
-参,can,1,common
+参,can,272,common
 又一,you yi,58,common
 又一代,you yi dai,2,common
 又一位,you yi wei,5,common
@@ -268110,7 +268110,7 @@
 叛逆性,pan ni xing,2,common
 叛逆的,pan ni de,5,common
 叛逆者,pan ni zhe,5,common
-叠,die,2,common
+叠,die,46,common
 口上,kou shang,5,common
 口下留情,kou xia liu qing,2,common
 口中,kou zhong,68,common
@@ -268286,7 +268286,7 @@
 古街,gu jie,2,common
 古隆中,gu long zhong,2,common
 古雅典,gu ya dian,5,common
-句,ju,74,common
+句,ju,191,common
 句中,ju zhong,5,common
 句句,ju ju,5,common
 句句真研,ju ju zhen yan,2,common
@@ -268380,7 +268380,7 @@
 另配,ling pei,2,common
 另附,ling fu,5,common
 另需,ling xu,2,common
-叨,dao,5,common
+叨,dao,48,common
 叨叨絮絮,dao dao xu xu,5,common
 叨叨魏,dao dao wei,2,common
 叩出,kou chu,5,common
@@ -268782,7 +268782,7 @@
 叫醒你,jiao xing ni,2,common
 叫醒她,jiao xing ta,2,common
 叫鬼,jiao gui,5,common
-召,zhao,56,common
+召,zhao,74,common
 召公,zhao gong,2,common
 召回率,zhao hui lv,5,common
 召妓,zhao ji,5,common
@@ -269280,7 +269280,7 @@
 可食用,ke shi yong,5,common
 可食用性,ke shi yong xing,2,common
 可香了,ke xiang le,2,common
-台,tai,68,common
+台,tai,535,common
 台墨,tai mo,5,common
 台察,tai cha,5,common
 台山,tai shan,5,common
@@ -269405,8 +269405,8 @@
 右舷,you xian,5,common
 右足,you zu,2,common
 右路,you lu,55,common
-叵,po,5,common
-叶,ye,5,common
+叵,po,10,common
+叶,ye,260,common
 叶恭弘,ye gong hong,5,common
 叶音,ye yin,5,common
 司乘,si cheng,2,common
@@ -269439,8 +269439,8 @@
 叼毛,diao mao,2,common
 叼着,diao zhe,5,common
 叼走,diao zou,5,common
-叽,ji,2,common
-吁,xu,5,common
+叽,ji,24,common
+吁,xu,34,common
 吁了,xu le,5,common
 各一,ge yi,2,common
 各一人,ge yi ren,2,common
@@ -269689,7 +269689,7 @@
 各餐,ge can,5,common
 各高校,ge gao xiao,5,common
 吆喝着,yao he zhe,2,common
-合,he,84,common
+合,he,999,common
 合一下,he yi xia,2,common
 合一起,he yi qi,2,common
 合上,he shang,5,common
@@ -270387,7 +270387,7 @@
 向量化,xiang liang hua,5,common
 向量和,xiang liang he,2,common
 向香港,xiang xiang gang,2,common
-吓,xia,2,common
+吓,xia,42,common
 吖啶,ya ding,5,common
 君主政治,jun zhu zheng zhi,5,common
 君君,jun jun,5,common
@@ -270438,7 +270438,7 @@
 吡喹酮,bi kui tong,2,common
 吡嗪酰胺,bi qin xian an,2,common
 吡拉西坦,bi la xi tan,5,common
-否,fou,73,common
+否,fou,89,common
 否定一切,fou ding yi qie,5,common
 否定之否定,fou ding zhi fou ding,5,common
 否定了,fou ding le,55,common
@@ -270453,8 +270453,8 @@
 吧唧吧唧,ba ji ba ji,5,common
 吧嗒吧嗒,ba da ba da,2,common
 吧托女,ba tuo nv,5,common
-吨,dun,5,common
-含,han,80,common
+吨,dun,12,common
+含,han,160,common
 含上,han shang,5,common
 含下,han xia,5,common
 含不含,han bu han,2,common
@@ -270519,11 +270519,11 @@
 含量最高,han liang zui gao,5,common
 含金,han jin,5,common
 含霜,han shuang,1,common
-听,ting,5,common
-吭,keng,5,common
+听,ting,375,common
+吭,keng,26,common
 吭哧吭哧,keng chi keng chi,5,common
 吮指,shun zhi,2,common
-吱,zhi,5,common
+吱,zhi,26,common
 吱吱叫,zhi zhi jiao,5,common
 吱吱地,zhi zhi di,2,common
 吱呀,zhi ya,5,common
@@ -270764,7 +270764,7 @@
 呀,ya,179,common
 呀呀呀,ya ya ya,5,common
 呃呃呃,e e e,2,common
-呆,dai,72,common
+呆,dai,82,common
 呆下去,dai xia qu,5,common
 呆不下去,dai bu xia qu,5,common
 呆不住了,dai bu zhu le,2,common
@@ -270807,7 +270807,7 @@
 呈答,cheng da,1,common
 呈酸性,cheng suan xing,2,common
 呈黑,cheng hei,2,common
-告,gao,66,common
+告,gao,415,common
 告一段落,gao yi duan luo,5,common
 告上,gao shang,5,common
 告上法庭,gao shang fa ting,5,common
@@ -270837,9 +270837,9 @@
 呋喃唑酮,fu nan zuo tong,2,common
 呋喃妥因,fu nan tuo yin,2,common
 呋塞米,fu sai mi,2,common
-呐,na,1,common
+呐,na,18,common
 呗,bei,100,common
-员,yuan,1,common
+员,yuan,621,common
 呢,ne,421,common
 呢喃着,ne nan zhe,2,common
 呢大衣,ne da yi,2,common
@@ -270967,7 +270967,7 @@
 周速,zhou su,5,common
 周郎,zhou lang,5,common
 周雅淑,zhou ya shu,5,common
-呱,gu,5,common
+呱,gu,27,common
 呱呱呱,gu gu gu,2,common
 呱呱落地,gu gu luo di,2,common
 呱噪,gu zao,1,common
@@ -270990,7 +270990,7 @@
 味道了,wei dao le,5,common
 味道好,wei dao hao,5,common
 味道很好,wei dao hen hao,5,common
-呵,he,72,common
+呵,he,82,common
 呵令,he ling,5,common
 呷了一口,ga le yi kou,2,common
 呷哺,ga bu,5,common
@@ -271073,7 +271073,7 @@
 命苦啊,ming ku a,2,common
 命途坎坷,ming tu kan ke,5,common
 命道,ming dao,1,common
-咀,ju,5,common
+咀,ju,8,common
 咀嚼出,ju jue chu,5,common
 咀嚼片,ju jue pian,2,common
 咂咂嘴,za za zui,2,common
@@ -271097,7 +271097,7 @@
 咋看,za kan,5,common
 咋着,za zhe,2,common
 咋知道,za zhi dao,2,common
-和,he,632,common
+和,he,639,common
 和不足,he bu zu,5,common
 和了,he le,5,common
 和交流,he jiao liu,5,common
@@ -271182,7 +271182,7 @@
 和那些,he na xie,57,common
 和郭沫若同志,he guo mo ruo tong zhi,2,common
 和金,he jin,2,common
-咎,jiu,5,common
+咎,jiu,22,common
 咎徵,jiu zheng,5,common
 咒印,zhou yin,5,common
 咒怨,zhou yuan,5,common
@@ -271190,7 +271190,7 @@
 咒水,zhou shui,1,common
 咒符,zhou fu,5,common
 咒詈,zhou li,1,common
-咔,ka,5,common
+咔,ka,8,common
 咔咔,ka ka,59,common
 咔嗒咔嗒,ka da ka da,5,common
 咕咕,gu gu,5,common
@@ -271296,7 +271296,7 @@
 咸宜,xian yi,5,common
 咸淳,xian chun,2,common
 咻咻咻,xiu xiu xiu,2,common
-咽,yan,56,common
+咽,yan,60,common
 咽不下,yan bu xia,5,common
 咽乾,yan qian,5,common
 咽喉炎,yan hou yan,5,common
@@ -271648,7 +271648,7 @@
 哪集,na ji,5,common
 哪首,na shou,5,common
 哪首歌,na shou ge,5,common
-哭,ku,99,common
+哭,ku,109,common
 哭上,ku shang,5,common
 哭上去,ku shang qu,2,common
 哭不出,ku bu chu,2,common
@@ -271713,7 +271713,7 @@
 哽着,geng zhe,5,common
 唁信,yan xin,5,common
 唆使者,suo shi zhe,5,common
-唇,chun,5,common
+唇,chun,48,common
 唉呀,ai ya,5,common
 唉唉叫,ai ai jiao,5,common
 唉唷,ai yo,1,common
@@ -272002,13 +272002,13 @@
 啦啦啦,la la la,56,common
 啦啦啦啦,la la la la,5,common
 啦瘌,la la,1,common
-啪,pa,5,common
+啪,pa,16,common
 啪唧,pa ji,2,common
 啪啦啪啦,pa la pa la,2,common
 啪啪,pa pa,5,common
 啪啪啪,pa pa pa,5,common
 啵啵,bo bo,5,common
-啻,chi,5,common
+啻,chi,10,common
 啼啼,ti ti,2,common
 啼笑,ti xiao,5,common
 啾叫,jiu jiao,5,common
@@ -272135,7 +272135,7 @@
 喘息着,chuan xi zhe,2,common
 喘振,chuan zhen,5,common
 喘着,chuan zhe,5,common
-喙,hui,5,common
+喙,hui,7,common
 喙子,hui zi,1,common
 喙突,hui tu,2,common
 喜之郎,xi zhi lang,2,common
@@ -272246,7 +272246,7 @@
 喝高,he gao,2,common
 喝高了,he gao le,5,common
 喝黑咖啡,he hei ka fei,5,common
-喳,zha,5,common
+喳,zha,36,common
 喳喳叫,zha zha jiao,5,common
 喵咪,miao mi,2,common
 喵喵,miao miao,5,common
@@ -272268,7 +272268,7 @@
 嗅着,xiu zhe,2,common
 嗑,ke,5,common
 嗑瓜子,ke gua zi,5,common
-嗒,da,5,common
+嗒,da,12,common
 嗒嗒,da da,5,common
 嗓子好,sang zi hao,2,common
 嗓子疼,sang zi teng,5,common
@@ -272353,7 +272353,7 @@
 嘬,chuai,5,common
 嘬了,chuai le,2,common
 嘭嘭,peng peng,2,common
-嘲,chao,5,common
+嘲,chao,47,common
 嘲惹,chao re,1,common
 嘲歌,chao ge,1,common
 嘲笑的,chao xiao de,5,common
@@ -272427,7 +272427,7 @@
 噱,jue,5,common
 噶了,ga le,2,common
 噶哈巫族,ga ha wu zu,5,common
-嚓,ca,5,common
+嚓,ca,6,common
 嚓嚓,ca ca,5,common
 嚯嚯,huo huo,5,common
 嚷出,rang chu,5,common
@@ -273006,7 +273006,7 @@
 因雨,yin yu,5,common
 因雨取消,yin yu qu xiao,5,common
 因雨延期,yin yu yan qi,5,common
-囤,dun,5,common
+囤,dun,9,common
 囤了,dun le,5,common
 囤子,dun zi,1,common
 囤菜,dun cai,2,common
@@ -273028,7 +273028,7 @@
 困死,kun si,5,common
 困的,kun de,5,common
 困竭,kun jie,5,common
-囱,cong,1,common
+囱,cong,7,common
 固原,gu yuan,5,common
 固原市,gu yuan shi,5,common
 固如,gu ru,5,common
@@ -273082,7 +273082,7 @@
 固非,gu fei,1,common
 囿於,you yu,5,common
 圃事,pu shi,1,common
-圈,quan,72,common
+圈,quan,156,common
 圈中,quan zhong,5,common
 圈中人,quan zhong ren,2,common
 圈了,quan le,5,common
@@ -273195,7 +273195,7 @@
 土默特,tu mo te,2,common
 土默特右旗,tu mo te you qi,5,common
 土默特左旗,tu mo te zuo qi,5,common
-圣,sheng,5,common
+圣,sheng,151,common
 在一,zai yi,55,common
 在一些,zai yi xie,67,common
 在一份,zai yi fen,5,common
@@ -273995,7 +273995,7 @@
 圭璋,gui zhang,1,common
 圭璧,gui bi,1,common
 圭窬,gui yu,1,common
-地,di,368,common
+地,di,999,common
 地上爬的,di shang pa de,2,common
 地下偶像,di xia ou xiang,2,common
 地下墓穴,di xia mu xue,2,common
@@ -274170,7 +274170,7 @@
 坎特伯雷,kan te bo lei,5,common
 坎特伯雷大主教,kan te bo lei da zhu jiao,5,common
 坎阱,kan jing,1,common
-坏,huai,5,common
+坏,huai,112,common
 坐一下,zuo yi xia,2,common
 坐一坐,zuo yi zuo,5,common
 坐上去,zuo shang qu,5,common
@@ -274364,9 +274364,9 @@
 垛句,duo ju,1,common
 垛字,duo zi,1,common
 垢泥,gou ni,5,common
-垣,yuan,5,common
+垣,yuan,16,common
 垣曲,yuan qu,5,common
-垦,ken,2,common
+垦,ken,55,common
 垮下,kua xia,5,common
 垮下去,kua xia qu,5,common
 垮了,kua le,5,common
@@ -274412,7 +274412,7 @@
 埃里克,ai li ke,5,common
 埃里克森,ai li ke sen,5,common
 埃雷拉,ai lei la,5,common
-埋,mai,64,common
+埋,mai,80,common
 埋下,mai xia,5,common
 埋下了,mai xia le,5,common
 埋下去,mai xia qu,5,common
@@ -274501,7 +274501,7 @@
 城邦,cheng bang,58,common
 城防工事,cheng fang gong shi,5,common
 埏,shan,5,common
-埔,pu,5,common
+埔,pu,10,common
 埔心,pu xin,5,common
 埔里,pu li,5,common
 域中有四大,yu zhong you si da,2,common
@@ -274512,7 +274512,7 @@
 域控制器,yu kong zhi qi,2,common
 埭堰,dai yan,1,common
 埴土,zhi tu,5,common
-培,pei,59,common
+培,pei,86,common
 培元,pei yuan,2,common
 培因,pei yin,1,common
 培基,pei ji,5,common
@@ -274838,7 +274838,7 @@
 塘塞,tang sai,5,common
 塘村,tang cun,2,common
 塘沽,tang gu,5,common
-塞,sai,68,common
+塞,sai,155,common
 塞一些,sai yi xie,2,common
 塞不下,sai bu xia,2,common
 塞了,sai le,5,common
@@ -275015,7 +275015,7 @@
 壁玉,bi yu,5,common
 壁花,bi hua,1,common
 壁落,bi luo,1,common
-壑,he,5,common
+壑,he,51,common
 壤塘,rang tang,5,common
 士不可以不弘毅,shi bu ke yi bu hong yi,2,common
 士丹利,shi dan li,5,common
@@ -275038,9 +275038,9 @@
 壹仟,yi qian,5,common
 壹佰,yi bai,5,common
 壹拾,yi shi,5,common
-备,bei,2,common
-复,fu,5,common
-夏,xia,76,common
+备,bei,335,common
+复,fu,578,common
+夏,xia,168,common
 夏之日,xia zhi ri,2,common
 夏五,xia wu,1,common
 夏人,xia ren,5,common
@@ -275817,7 +275817,7 @@
 夥同他人,huo tong ta ren,2,common
 夥子,huo zi,2,common
 夥耕,huo geng,5,common
-大,da,353,common
+大,da,999,common
 大一,da yi,110,common
 大一上,da yi shang,5,common
 大一些,da yi xie,57,common
@@ -277073,7 +277073,7 @@
 天黑了,tian hei le,5,common
 天黑前,tian hei qian,2,common
 天黑黑,tian hei hei,5,common
-太,tai,172,common
+太,tai,401,common
 太一,tai yi,2,common
 太一般了,tai yi ban le,2,common
 太丁,tai ding,2,common
@@ -277619,13 +277619,13 @@
 夫家人,fu jia ren,5,common
 夫斯基,fu si ji,5,common
 夫杯,fu bei,5,common
-夭,yao,5,common
+夭,yao,22,common
 央人,yang ren,1,common
 央企,yang qi,59,common
 央厄,yang e,1,common
 央央,yang yang,1,common
 央媒,yang mei,1,common
-夯,hang,5,common
+夯,hang,10,common
 夯具,hang ju,5,common
 夯力,hang li,1,common
 夯土,hang tu,5,common
@@ -277702,12 +277702,12 @@
 失面子,shi mian zi,5,common
 夷陵,yi ling,5,common
 夸克星,kua ke xing,5,common
-夹,jia,1,common
+夹,jia,100,common
 奄列,yan lie,5,common
 奄奄不振,yan yan bu zhen,5,common
 奄宦,yan huan,1,common
 奄老,yan lao,1,common
-奇,qi,68,common
+奇,qi,339,common
 奇了,qi le,2,common
 奇事,qi shi,5,common
 奇俊,qi jun,1,common
@@ -277792,7 +277792,7 @@
 奉茶,feng cha,2,common
 奉酒,feng jiu,1,common
 奉陪到底,feng pei dao di,2,common
-奋,fen,2,common
+奋,fen,188,common
 奎因,kui yin,5,common
 奎尼丁,kui ni ding,2,common
 奎尼匹克,kui ni pi ke,5,common
@@ -277812,7 +277812,7 @@
 奏琴,zou qin,5,common
 奏着,zou zhe,5,common
 奏起,zou qi,5,common
-契,qi,55,common
+契,qi,73,common
 契努克,qi nu ke,5,common
 契卡,qi ka,5,common
 契合度,qi he du,5,common
@@ -277900,8 +277900,8 @@
 奢念,she nian,5,common
 奢牌,she pai,2,common
 奢盼,she pan,5,common
-奥,ao,1,common
-女,nv,123,common
+奥,ao,50,common
+女,nv,653,common
 女一,nv yi,5,common
 女上位,nv shang wei,2,common
 女上司,nv shang si,2,common
@@ -279000,7 +279000,7 @@
 委派到,wei pai dao,2,common
 委罪於人,wei zui yu ren,5,common
 委身於,wei shen yu,2,common
-姗,shan,5,common
+姗,shan,16,common
 姘出去,pin chu qu,2,common
 姘夫,pin fu,5,common
 姚仙,yao xian,2,common
@@ -279044,7 +279044,7 @@
 姜芋,jiang yu,5,common
 姜蒜,jiang suan,5,common
 姜郁美,jiang yu mei,2,common
-姥,lao,5,common
+姥,lao,25,common
 姥姥家,lao lao jia,5,common
 姨公,yi gong,1,common
 姨太,yi tai,5,common
@@ -279103,7 +279103,7 @@
 娃娃鞋,wa wa xie,5,common
 娑摩,suo mo,5,common
 娑摩吠陀,suo mo fei tuo,5,common
-娘,niang,69,common
+娘,niang,194,common
 娘婆,niang po,5,common
 娘惹,niang re,5,common
 娘炮,niang pao,5,common
@@ -279589,7 +279589,7 @@
 孺子可教也,ru zi ke jiao ye,5,common
 孽主,nie zhu,2,common
 孽冤,nie yuan,1,common
-宁,ning,5,common
+宁,ning,96,common
 宁立,ning li,5,common
 它,ta,159,common
 它不,ta bu,55,common
@@ -279640,7 +279640,7 @@
 它要求,ta yao qiu,5,common
 它那,ta na,5,common
 它都,ta dou,2,common
-宅,zhai,59,common
+宅,zhai,99,common
 宅在,zhai zai,2,common
 宅在家,zhai zai jia,5,common
 宅度假,zhai du jia,5,common
@@ -280138,7 +280138,7 @@
 宏斌,hong bin,2,common
 宏村,hong cun,5,common
 宏病毒,hong bing du,5,common
-宕,dang,5,common
+宕,dang,15,common
 宕昌,dang chang,5,common
 宗主,zong zhu,5,common
 宗人,zong ren,1,common
@@ -280376,7 +280376,7 @@
 定陶,ding tao,5,common
 定非,ding fei,5,common
 定音,ding yin,5,common
-宛,wan,5,common
+宛,wan,23,common
 宛在水中央,wan zai shui zhong yang,2,common
 宛城,wan cheng,5,common
 宛平,wan ping,2,common
@@ -280456,14 +280456,14 @@
 室的,shi de,2,common
 室管膜瘤,shi guan mo liu,2,common
 宦海沉浮,huan hai chen fu,5,common
-宪,xian,2,common
+宪,xian,64,common
 宰了,zai le,5,common
 宰予,zai yu,5,common
 宰我,zai wo,1,common
 宰牛,zai niu,2,common
 宰牲,zai sheng,2,common
 宰羊,zai yang,5,common
-害,hai,68,common
+害,hai,363,common
 害不了,hai bu le,2,common
 害乏,hai fa,1,common
 害了,hai le,5,common
@@ -280491,7 +280491,7 @@
 害苦,hai ku,2,common
 害起,hai qi,5,common
 害躁,hai zao,5,common
-家,jia,152,common
+家,jia,999,common
 家下,jia xia,1,common
 家世寒微,jia shi han wei,5,common
 家世界,jia shi jie,2,common
@@ -280636,7 +280636,7 @@
 容量有限,rong liang you xian,5,common
 容量比,rong liang bi,2,common
 容限,rong xian,5,common
-宿,su,57,common
+宿,su,151,common
 宿命的,su ming de,5,common
 宿城,su cheng,5,common
 宿州市,su zhou shi,5,common
@@ -280894,7 +280894,7 @@
 寺塔,si ta,5,common
 寺後,si hou,2,common
 寺街,si jie,2,common
-寻,xun,2,common
+寻,xun,171,common
 封上,feng shang,5,common
 封上去,feng shang qu,5,common
 封下,feng xia,5,common
@@ -280961,7 +280961,7 @@
 封面女郎,feng mian nv lang,5,common
 封面照,feng mian zhao,2,common
 封魔,feng mo,2,common
-射,she,65,common
+射,she,275,common
 射上,she shang,5,common
 射上去,she shang qu,5,common
 射下,she xia,5,common
@@ -281008,8 +281008,8 @@
 射速,she su,5,common
 射靶,she ba,5,common
 射高,she gao,2,common
-将,jiang,1,common
-尉,wei,5,common
+将,jiang,398,common
+尉,wei,25,common
 尊享,zun xiang,5,common
 尊像,zun xiang,5,common
 尊卑不分,zun bei bu fen,5,common
@@ -282426,7 +282426,7 @@
 尹正,yin zheng,5,common
 尹浩宇,yin hao yu,2,common
 尹秋君,yin qiu jun,5,common
-尺,chi,57,common
+尺,chi,206,common
 尺一,chi yi,1,common
 尺五,chi wu,1,common
 尺八,chi ba,5,common
@@ -282482,7 +282482,7 @@
 尼采,ni cai,56,common
 尼雅,ni ya,5,common
 尼雅河,ni ya he,5,common
-尾,wei,62,common
+尾,wei,192,common
 尾巴上,wei ba shang,5,common
 尾形,wei xing,5,common
 尾期,wei qi,5,common
@@ -282506,7 +282506,7 @@
 尾身幸次,wei shen xing ci,5,common
 尾迓,wei ya,1,common
 尾部,wei bu,57,common
-尿,niao,62,common
+尿,niao,64,common
 尿不出,niao bu chu,2,common
 尿不到,niao bu dao,2,common
 尿了,niao le,5,common
@@ -282579,7 +282579,7 @@
 屁股痛,pi gu tong,5,common
 屁股蛋,pi gu dan,2,common
 屁股蹲,pi gu dun,2,common
-居,ju,68,common
+居,ju,426,common
 居上,ju shang,2,common
 居不求安,ju bu qiu an,5,common
 居世界,ju shi jie,5,common
@@ -282624,7 +282624,7 @@
 居首位,ju shou wei,2,common
 居高,ju gao,5,common
 居高不下,ju gao bu xia,5,common
-屈,qu,58,common
+屈,qu,139,common
 屈光,qu guang,5,common
 屈光不正,qu guang bu zheng,5,common
 屈光性,qu guang xing,5,common
@@ -282645,7 +282645,7 @@
 屈身,qu shen,2,common
 屈辱性,qu ru xing,5,common
 屈量,qu liang,1,common
-届,jie,2,common
+届,jie,61,common
 屋上,wu shang,2,common
 屋中,wu zhong,5,common
 屋主,wu zhu,5,common
@@ -282670,7 +282670,7 @@
 屎坑,shi keng,2,common
 屎山,shi shan,5,common
 屎蛋,shi dan,1,common
-屏,ping,64,common
+屏,ping,95,common
 屏下,ping xia,2,common
 屏住,ping zhu,2,common
 屏住呼吸,ping zhu hu xi,5,common
@@ -282726,12 +282726,12 @@
 展禽,zhan qin,1,common
 展臂,zhan bi,1,common
 展露出,zhan lu chu,5,common
-属,shu,1,common
+属,shu,256,common
 屠,tu,55,common
 屠屠,tu tu,2,common
 屠村,tu cun,2,common
 屠魔令,tu mo ling,2,common
-履,lv,5,common
+履,lv,92,common
 履癸,lv gui,1,common
 履至尊而制六合,lv zhi zun er zhi liu he,2,common
 履行不能,lv xing bu neng,2,common
@@ -282896,7 +282896,7 @@
 岸田,an tian,2,common
 岸田文雄,an tian wen xiong,2,common
 峒,dong,5,common
-峤,jiao,1,common
+峤,jiao,7,common
 峨嵋山,e mei shan,5,common
 峨嵋山市,e mei shan shi,5,common
 峨嵋拳,e mei quan,5,common
@@ -283377,7 +283377,7 @@
 巫族,wu zu,2,common
 巫毒教,wu du jiao,2,common
 巫溪,wu xi,5,common
-差,cha,118,common
+差,cha,365,common
 差一些,cha yi xie,56,common
 差一分,cha yi fen,5,common
 差一截,cha yi jie,5,common
@@ -283729,7 +283729,7 @@
 巴黎世家,ba li shi jia,2,common
 巴黎人,ba li ren,5,common
 巴鼻,ba bi,1,common
-巷,xiang,58,common
+巷,xiang,81,common
 巷名,xiang ming,5,common
 巷子口,xiang zi kou,2,common
 巷尾,xiang wei,2,common
@@ -284124,7 +284124,7 @@
 帽章,mao zhang,5,common
 幅射,fu she,5,common
 幅度更大,fu du geng da,2,common
-幕,mu,57,common
+幕,mu,174,common
 幕上,mu shang,1,common
 幕前,mu qian,5,common
 幕前幕後,mu qian mu hou,5,common
@@ -284503,10 +284503,10 @@
 幽默感,you mo gan,5,common
 幽默搞笑,you mo gao xiao,2,common
 幽默故事,you mo gu shi,2,common
-广,guang,5,common
+广,guang,191,common
 广字旁,guang zi pang,5,common
 广部,guang bu,5,common
-庄,zhuang,5,common
+庄,zhuang,152,common
 庇佑下,bi you xia,5,common
 庇短,bi duan,1,common
 庇身,bi shen,1,common
@@ -284520,7 +284520,7 @@
 序破急,xu po ji,2,common
 序章,xu zhang,5,common
 序言部分,xu yan bu fen,2,common
-底,di,82,common
+底,di,402,common
 底下的人,di xia de ren,2,common
 底事,di shi,1,common
 底冰,di bing,1,common
@@ -284583,7 +284583,7 @@
 府志,fu zhi,2,common
 府谷,fu gu,5,common
 庥息,xiu xi,1,common
-度,du,112,common
+度,du,731,common
 度世,du shi,1,common
 度人,du ren,5,common
 度口,du kou,1,common
@@ -284842,8 +284842,8 @@
 廿八,nian ba,5,common
 廿六,nian liu,5,common
 廿四,nian si,5,common
-开,kai,2,common
-弄,nong,126,common
+开,kai,999,common
+弄,nong,201,common
 弄一份,nong yi fen,2,common
 弄一次,nong yi ci,2,common
 弄上,nong shang,5,common
@@ -285051,7 +285051,7 @@
 弘仁,hong ren,5,common
 弘忍,hong ren,1,common
 弛豫,chi yu,2,common
-弟,di,59,common
+弟,di,195,common
 弟弟妹妹,di di mei mei,5,common
 弟郎,di lang,1,common
 弦上,xian shang,5,common
@@ -285096,8 +285096,8 @@
 弱音,ruo yin,5,common
 弱音器,ruo yin qi,5,common
 弱音踏板,ruo yin ta ban,5,common
-弹,dan,1,common
-强,qiang,55,common
+弹,dan,307,common
+强,qiang,525,common
 弼亮,bi liang,1,common
 弼士,bi shi,1,common
 弼教,bi jiao,1,common
@@ -285788,7 +285788,7 @@
 很高的,hen gao de,2,common
 很黏,hen nian,2,common
 很黑,hen hei,5,common
-徊,huai,5,common
+徊,huai,9,common
 律所,lv suo,65,common
 律政,lv zheng,5,common
 律政司,lv zheng si,5,common
@@ -286109,7 +286109,7 @@
 徒有,tu you,5,common
 徒步健行,tu bu jian xing,5,common
 徒留,tu liu,5,common
-得,de,190,common
+得,de,999,common
 得一些,de yi xie,2,common
 得一分,de yi fen,2,common
 得一逼,de yi bi,2,common
@@ -286242,9 +286242,9 @@
 徘徊在,pai huai zai,2,common
 徘徊於,pai huai yu,5,common
 徘徊者,pai huai zhe,2,common
-徙,xi,5,common
+徙,xi,29,common
 徜徉於,chang yang yu,5,common
-御,yu,57,common
+御,yu,83,common
 御下,yu xia,2,common
 御前,yu qian,5,common
 御史,yu shi,5,common
@@ -286788,7 +286788,7 @@
 忍耐性,ren nai xing,2,common
 忍耐的,ren nai de,2,common
 忍辱,ren ru,5,common
-忏,chan,2,common
+忏,chan,8,common
 忒,te,57,common
 忒修斯之船,te xiu si zhi chuan,2,common
 忒多,te duo,2,common
@@ -286917,7 +286917,7 @@
 忠言逆耳利於行,zhong yan ni er li yu xing,5,common
 忡然,chong ran,1,common
 忤耳,wu er,1,common
-忪,song,5,common
+忪,song,6,common
 快一些,kuai yi xie,5,common
 快一倍,kuai yi bei,2,common
 快一年,kuai yi nian,2,common
@@ -287175,7 +287175,7 @@
 忿然,fen ran,5,common
 忿言,fen yan,5,common
 忿詈,fen li,1,common
-怀,huai,2,common
+怀,huai,233,common
 怎,zen,63,common
 怎不,zen bu,5,common
 怎不是,zen bu shi,5,common
@@ -287217,7 +287217,7 @@
 怒砸,nu za,2,common
 怒突,nu tu,1,common
 怒道,nu dao,5,common
-怔,zheng,5,common
+怔,zheng,32,common
 怔了,zheng le,2,common
 怔了一下,zheng le yi xia,2,common
 怕不怕,pa bu pa,5,common
@@ -287256,7 +287256,7 @@
 怕道,pa dao,1,common
 怕鬼,pa gui,5,common
 怕黑,pa hei,5,common
-思,si,76,common
+思,si,551,common
 思之,si zhi,2,common
 思之心痛,si zhi xin tong,5,common
 思佳,si jia,5,common
@@ -287666,7 +287666,7 @@
 恩里科,en li ke,2,common
 恩重如山高,en zhong ru shan gao,2,common
 恩雅,en ya,2,common
-恪,ke,5,common
+恪,ke,23,common
 恪守着,ke shou zhe,2,common
 恬噪,tian zao,5,common
 恬愉之安,tian yu zhi an,5,common
@@ -287696,7 +287696,7 @@
 息率,xi lv,5,common
 息票,xi piao,5,common
 息胞,xi bao,1,common
-恰,qia,57,common
+恰,qia,68,common
 恰值,qia zhi,5,common
 恰克,qia ke,5,common
 恰在,qia zai,2,common
@@ -287712,7 +287712,7 @@
 恰是,qia shi,5,common
 恰逢,qia feng,5,common
 恰遇,qia yu,2,common
-恶,e,1,common
+恶,e,391,common
 悄悄地,qiao qiao di,5,common
 悄悄摸摸,qiao qiao mo mo,2,common
 悄悄的,qiao qiao de,5,common
@@ -287736,7 +287736,7 @@
 悔悟之意,hui wu zhi yi,5,common
 悔意,hui yi,5,common
 悔愧,hui kui,1,common
-悖,bei,5,common
+悖,bei,22,common
 悖德,bei de,1,common
 悟不出,wu bu chu,2,common
 悟不到,wu bu dao,2,common
@@ -287839,7 +287839,7 @@
 悴族,cui zu,1,common
 悻悻然,xing xing ran,5,common
 悻悻而去,xing xing er qu,5,common
-悼,dao,5,common
+悼,dao,37,common
 悼歌,dao ge,5,common
 悼襄王,dao xiang wang,5,common
 情何以堪,qing he yi kan,5,common
@@ -288230,7 +288230,7 @@
 愚蠢地,yu chun di,2,common
 愚蠢的人,yu chun de ren,2,common
 愚迷,yu mi,1,common
-感,gan,91,common
+感,gan,582,common
 感光器,gan guang qi,2,common
 感光度,gan guang du,5,common
 感光性,gan guang xing,5,common
@@ -288335,7 +288335,7 @@
 慈禧,ci xi,5,common
 慈禧皇太后,ci xi huang tai hou,5,common
 慈航普渡,ci hang pu du,5,common
-慌,huang,58,common
+慌,huang,83,common
 慌了,huang le,55,common
 慌了神,huang le shen,2,common
 慌叫,huang jiao,5,common
@@ -288465,7 +288465,7 @@
 憔悴不堪,qiao cui bu kan,5,common
 憔悴的,qiao cui de,2,common
 憧憬着,chong jing zhe,5,common
-憨,han,5,common
+憨,han,19,common
 憨包,han bao,2,common
 憨厚的,han hou de,5,common
 憨豆,han dou,5,common
@@ -288541,7 +288541,7 @@
 戍鼓,shu gu,1,common
 戎寄,rong ji,1,common
 戎衣,rong yi,5,common
-戏,xi,1,common
+戏,xi,404,common
 成一,cheng yi,5,common
 成一家之言,cheng yi jia zhi yan,2,common
 成一排,cheng yi pai,2,common
@@ -289803,7 +289803,7 @@
 或阻止,huo zu zhi,2,common
 或非,huo fei,5,common
 或高或低,huo gao huo di,2,common
-戚,qi,5,common
+戚,qi,59,common
 戚墅堰,qi shu yan,5,common
 戚夫人,qi fu ren,5,common
 戚少商,qi shao shang,2,common
@@ -289925,7 +289925,7 @@
 戴震,dai zhen,5,common
 戴面具,dai mian ju,5,common
 戴面罩,dai mian zhao,2,common
-房,fang,91,common
+房,fang,555,common
 房上,fang shang,2,common
 房下,fang xia,5,common
 房中,fang zhong,5,common
@@ -290409,7 +290409,7 @@
 才醒,cai xing,2,common
 才重要,cai zhong yao,5,common
 才附,cai fu,5,common
-扎,zha,58,common
+扎,zha,102,common
 扎一下,zha yi xia,2,common
 扎上,zha shang,5,common
 扎上去,zha shang qu,5,common
@@ -290439,7 +290439,7 @@
 扎胎,zha tai,2,common
 扎西德勒,zha xi de lei,2,common
 扎金花,zha jin hua,2,common
-扑,pu,5,common
+扑,pu,117,common
 扒,ba,57,common
 扒下,ba xia,5,common
 扒了,ba le,5,common
@@ -290965,8 +290965,8 @@
 扯裂,che lie,5,common
 扯走,che zou,5,common
 扯起,che qi,5,common
-扰,rao,2,common
-扳,ban,5,common
+扰,rao,111,common
+扳,ban,14,common
 扳不倒,ban bu dao,5,common
 扳了,ban le,2,common
 扳回,ban hui,5,common
@@ -291650,7 +291650,7 @@
 抗震性,kang zhen xing,2,common
 抗震性能,kang zhen xing neng,2,common
 抗首,kang shou,1,common
-折,zhe,73,common
+折,zhe,304,common
 折上,zhe shang,5,common
 折上去,zhe shang qu,5,common
 折上折,zhe shang zhe,2,common
@@ -291808,7 +291808,7 @@
 抱走,bao zou,5,common
 抱走了,bao zou le,2,common
 抱起,bao qi,55,common
-抵,di,64,common
+抵,di,136,common
 抵上,di shang,5,common
 抵不上,di bu shang,5,common
 抵不了,di bu le,2,common
@@ -291850,7 +291850,7 @@
 抵着,di zhe,5,common
 抵近,di jin,2,common
 抵配,di pei,1,common
-抹,mo,59,common
+抹,mo,95,common
 抹一鼻子,mo yi bi zi,5,common
 抹上去,mo shang qu,5,common
 抹下,mo xia,5,common
@@ -292006,7 +292006,7 @@
 拂面,fu mian,5,common
 拄拐,zhu guai,5,common
 拄着,zhu zhe,5,common
-拆,chai,66,common
+拆,chai,70,common
 拆一下,chai yi xia,2,common
 拆下,chai xia,5,common
 拆下去,chai xia qu,5,common
@@ -292251,7 +292251,7 @@
 拌好,ban hao,5,common
 拌料,ban liao,2,common
 拌着,ban zhe,5,common
-拍,pai,119,common
+拍,pai,184,common
 拍一下,pai yi xia,5,common
 拍一些,pai yi xie,5,common
 拍一拍,pai yi pai,5,common
@@ -292491,7 +292491,7 @@
 拖走,tuo zou,5,common
 拖起,tuo qi,5,common
 拖雷,tuo lei,5,common
-拗,ao,5,common
+拗,ao,36,common
 拗造型,ao zao xing,2,common
 拗陷,ao xian,5,common
 拘了,ju le,2,common
@@ -292510,7 +292510,7 @@
 拚去,pan qu,5,common
 拚死,pan si,5,common
 拚除,pan chu,2,common
-招,zhao,85,common
+招,zhao,318,common
 招不到,zhao bu dao,5,common
 招之,zhao zhi,2,common
 招了,zhao le,56,common
@@ -292625,8 +292625,8 @@
 拜跪,bai gui,5,common
 拜金女,bai jin nv,2,common
 拜除,bai chu,1,common
-择,ze,1,common
-括,kuo,5,common
+择,ze,64,common
+括,kuo,50,common
 括除,kuo chu,5,common
 拭乾,shi qian,5,common
 拭去,shi qu,5,common
@@ -292756,7 +292756,7 @@
 拽掉,zhuai diao,2,common
 拽着,zhuai zhe,5,common
 拽起,zhuai qi,2,common
-拾,shi,57,common
+拾,shi,82,common
 拾不得,shi bu de,5,common
 拾了,shi le,2,common
 拾伍,shi wu,5,common
@@ -293110,10 +293110,10 @@
 按需分配,an xu fen pei,5,common
 按需要,an xu yao,2,common
 按音,an yin,1,common
-挎,kua,5,common
+挎,kua,6,common
 挎兜,kua dou,5,common
 挎着,kua zhe,2,common
-挑,tiao,76,common
+挑,tiao,130,common
 挑一,tiao yi,2,common
 挑一些,tiao yi xie,5,common
 挑一件,tiao yi jian,2,common
@@ -293228,7 +293228,7 @@
 挖除,wa chu,5,common
 挖隧道,wa sui dao,2,common
 挖鼻子,wa bi zi,5,common
-挝,wo,1,common
+挝,wo,9,common
 挨上去,ai shang qu,5,common
 挨不上,ai bu shang,5,common
 挨不住,ai bu zhu,2,common
@@ -294227,7 +294227,7 @@
 掰扯,bai che,5,common
 掰掰,bai bai,5,common
 掰苞米,bai bao mi,2,common
-掴,guai,1,common
+掴,guai,3,common
 掸,dan,1,common
 揉一揉,rou yi rou,2,common
 揉了,rou le,2,common
@@ -294269,7 +294269,7 @@
 描述法,miao shu fa,2,common
 描述的,miao shu de,72,common
 描述符,miao shu fu,2,common
-提,ti,97,common
+提,ti,423,common
 提一下,ti yi xia,2,common
 提一次,ti yi ci,2,common
 提上,ti shang,5,common
@@ -294521,7 +294521,7 @@
 插袋,cha dai,2,common
 插起,cha qi,5,common
 插足於,cha zu yu,5,common
-揖,yi,5,common
+揖,yi,14,common
 揖拜,yi bai,5,common
 握下,wo xia,5,common
 握下去,wo xia qu,5,common
@@ -294545,7 +294545,7 @@
 握爪,wo zhao,2,common
 握的,wo de,5,common
 握着,wo zhe,56,common
-揣,chuai,5,common
+揣,chuai,25,common
 揣己,chuai ji,1,common
 揣情,chuai qing,5,common
 揣摩着,chuai mo zhe,2,common
@@ -294842,7 +294842,7 @@
 摁在,en zai,5,common
 摁着,en zhe,5,common
 摁着我,en zhe wo,2,common
-摄,she,1,common
+摄,she,88,common
 摒出,bing chu,5,common
 摔下,shuai xia,5,common
 摔下去,shuai xia qu,5,common
@@ -294864,7 +294864,7 @@
 摔筋斗,shuai jin dou,5,common
 摔落,shuai luo,5,common
 摔跟斗,shuai gen dou,5,common
-摘,zhai,59,common
+摘,zhai,79,common
 摘下,zhai xia,55,common
 摘下去,zhai xia qu,5,common
 摘下面具,zhai xia mian ju,2,common
@@ -294898,7 +294898,7 @@
 摧垮,cui kua,2,common
 摧城拔寨,cui cheng ba zhai,2,common
 摧花,cui hua,5,common
-摩,mo,58,common
+摩,mo,106,common
 摩卡,mo ka,5,common
 摩卡咖啡,mo ka ka fei,5,common
 摩城,mo cheng,5,common
@@ -294943,7 +294943,7 @@
 摩里西斯,mo li xi si,5,common
 摩陀,mo tuo,1,common
 摭取,zhi qu,5,common
-摸,mo,72,common
+摸,mo,109,common
 摸一下,mo yi xia,5,common
 摸一摸,mo yi mo,5,common
 摸上,mo shang,5,common
@@ -295274,7 +295274,7 @@
 操起,cao qi,5,common
 操逼,cao bi,5,common
 操防,cao fang,1,common
-擎,qing,5,common
+擎,qing,17,common
 擎手,qing shou,1,common
 擎着,qing zhe,2,common
 擒了,qin le,2,common
@@ -295365,7 +295365,7 @@
 攀靠,pan kao,5,common
 攀靠在,pan kao zai,2,common
 攀高枝,pan gao zhi,5,common
-攒,zan,1,common
+攒,zan,32,common
 攘土,rang tu,2,common
 攥住,zuan zhu,5,common
 攥着,zuan zhe,5,common
@@ -296413,7 +296413,7 @@
 敬酒,jing jiu,5,common
 敬陪末座,jing pei mo zuo,5,common
 敬香,jing xiang,5,common
-数,shu,1,common
+数,shu,652,common
 敲一敲,qiao yi qiao,5,common
 敲上,qiao shang,5,common
 敲上去,qiao shang qu,5,common
@@ -296874,7 +296874,7 @@
 料青山,liao qing shan,2,common
 斛律光,hu lv guang,2,common
 斛珠夫人,hu zhu fu ren,2,common
-斜,xie,60,common
+斜,xie,90,common
 斜了,xie le,5,common
 斜交,xie jiao,5,common
 斜倚,xie yi,5,common
@@ -297605,7 +297605,7 @@
 於衷,yu zhong,5,common
 於途,yu tu,5,common
 於野,yu ye,5,common
-施,shi,67,common
+施,shi,203,common
 施一公,shi yi gong,5,common
 施以暴力,shi yi bao li,2,common
 施公案,shi gong an,5,common
@@ -297653,7 +297653,7 @@
 施釉,shi you,1,common
 施魏因施泰格,shi wei yin shi tai ge,2,common
 施魔法,shi mo fa,2,common
-旁,pang,66,common
+旁,pang,131,common
 旁分泌,pang fen mi,2,common
 旁徵,pang zheng,5,common
 旁徵博引,pang zheng bo yin,5,common
@@ -297699,7 +297699,7 @@
 旋臂,xuan bi,5,common
 旋花科,xuan hua ke,5,common
 旋量,xuan liang,5,common
-旌,jing,5,common
+旌,jing,12,common
 旌旗招展,jing qi zhao zhan,5,common
 族中,zu zhong,5,common
 族元素,zu yuan su,2,common
@@ -297750,7 +297750,7 @@
 既遂,ji sui,5,common
 既醉,ji zui,1,common
 既非,ji fei,5,common
-日,ri,171,common
+日,ri,999,common
 日上,ri shang,2,common
 日久生情,ri jiu sheng qing,5,common
 日之前,ri zhi qian,5,common
@@ -298933,7 +298933,7 @@
 普雷斯,pu lei si,2,common
 普雷斯堡,pu lei si bao,5,common
 普高,pu gao,5,common
-景,jing,68,common
+景,jing,340,common
 景光,jing guang,1,common
 景命,jing ming,1,common
 景天,jing tian,5,common
@@ -299040,7 +299040,7 @@
 暑期部,shu qi bu,2,common
 暑瘟,shu wen,5,common
 暑雨,shu yu,1,common
-暖,nuan,61,common
+暖,nuan,151,common
 暖化,nuan hua,5,common
 暖和的,nuan he de,5,common
 暖巢管家,nuan chao guan jia,5,common
@@ -299134,7 +299134,7 @@
 暮光,mu guang,5,common
 暮存,mu cun,1,common
 暮艾,mu ai,5,common
-暴,bao,63,common
+暴,bao,318,common
 暴下,bao xia,1,common
 暴冷,bao leng,1,common
 暴力事件,bao li shi jian,5,common
@@ -299181,7 +299181,7 @@
 暹芭,xian ba,2,common
 曙後星孤,shu hou xing gu,2,common
 曙曦,shu xi,5,common
-曜,yao,5,common
+曜,yao,11,common
 曝,pu,55,common
 曝光不足,pu guang bu zu,2,common
 曝光後,pu guang hou,5,common
@@ -299225,7 +299225,7 @@
 曲靖市,qu jing shi,5,common
 曲面造型,qu mian zao xing,2,common
 曲高,qu gao,2,common
-更,geng,149,common
+更,geng,249,common
 更上,geng shang,5,common
 更不,geng bu,60,common
 更不上,geng bu shang,2,common
@@ -300179,7 +300179,7 @@
 最高音,zui gao yin,5,common
 最黑,zui hei,5,common
 最默契,zui mo qi,2,common
-月,yue,166,common
+月,yue,589,common
 月上旬,yue shang xun,5,common
 月下降,yue xia jiang,2,common
 月中旬,yue zhong xun,57,common
@@ -301164,7 +301164,7 @@
 望舒,wang shu,1,common
 望花,wang hua,5,common
 望都,wang dou,5,common
-朝,chao,79,common
+朝,chao,336,common
 朝中社,chao zhong she,5,common
 朝九晚五,chao jiu wan wu,5,common
 朝他,chao ta,5,common
@@ -301202,7 +301202,7 @@
 朝西面,chao xi mian,5,common
 朝那,chao na,2,common
 朝雨,chao yu,5,common
-期,qi,110,common
+期,qi,667,common
 期中期末,qi zhong qi mo,5,common
 期中考,qi zhong kao,5,common
 期刊室,qi kan shi,5,common
@@ -301677,7 +301677,7 @@
 札格拉布,zha ge la bu,5,common
 札格瑞布,zha ge rui bu,2,common
 札的,zha de,1,common
-术,shu,1,common
+术,shu,287,common
 朱,zhu,81,common
 朱丹溪,zhu dan xi,2,common
 朱令,zhu ling,5,common
@@ -301753,7 +301753,7 @@
 朱邦,zhu bang,2,common
 朱阿英,zhu a ying,5,common
 朱雨玲,zhu yu ling,2,common
-朴,pu,56,common
+朴,pu,83,common
 朴世莉,pu shi li,5,common
 朴京琳,pu jing lin,5,common
 朴周永,pu zhou yong,5,common
@@ -301773,11 +301773,11 @@
 朵拉,duo la,5,common
 朵朵,duo duo,56,common
 朵花,duo hua,5,common
-机,ji,5,common
+机,ji,999,common
 朽屋,xiu wu,5,common
 朽木不可雕也,xiu mu bu ke diao ye,5,common
-杂,za,2,common
-权,quan,2,common
+杂,za,358,common
+权,quan,583,common
 杆上,gan shang,5,common
 杆件,gan jian,2,common
 杆弟,gan di,5,common
@@ -302184,7 +302184,7 @@
 杯身,bei shen,5,common
 杯酌,bei zhuo,1,common
 杯酒,bei jiu,5,common
-杳,yao,5,common
+杳,yao,9,common
 杵在,chu zai,2,common
 杵臼,chu jiu,5,common
 松下公司,song xia gong si,5,common
@@ -302245,7 +302245,7 @@
 松香油,song xiang you,5,common
 松高路,song gao lu,5,common
 松鼠猴,song shu hou,5,common
-板,ban,79,common
+板,ban,472,common
 板上,ban shang,55,common
 板主,ban zhu,5,common
 板卡,ban ka,5,common
@@ -302436,12 +302436,12 @@
 果食,guo shi,1,common
 果香,guo xiang,55,common
 果黑,guo hei,2,common
-枝,zhi,60,common
+枝,zhi,186,common
 枝城,zhi cheng,5,common
 枝梗,zhi geng,5,common
 枝江,zhi jiang,5,common
 枝江市,zhi jiang shi,5,common
-枯,ku,55,common
+枯,ku,125,common
 枯木,ku mu,5,common
 枯燥的,ku zao de,58,common
 枯茗,ku ming,5,common
@@ -302481,7 +302481,7 @@
 架起,jia qi,5,common
 架高,jia gao,5,common
 枷板,jia ban,5,common
-枸,gou,5,common
+枸,gou,9,common
 枸杞多糖,gou qi duo tang,2,common
 枸杞粥,gou qi zhou,2,common
 柄上,bing shang,2,common
@@ -302600,11 +302600,11 @@
 柘林,zhe lin,2,common
 柘榴,zhe liu,5,common
 柘榴石,zhe liu shi,5,common
-柚,you,5,common
+柚,you,7,common
 柚子茶,you zi cha,2,common
-柜,gui,5,common
+柜,gui,90,common
 柞水,zha shui,5,common
-查,cha,114,common
+查,cha,365,common
 查一下,cha yi xia,56,common
 查一查,cha yi cha,5,common
 查下去,cha xia qu,2,common
@@ -302741,7 +302741,7 @@
 柳花,liu hua,5,common
 柳鑫宇,liu xin yu,2,common
 柳骨,liu gu,1,common
-柴,chai,58,common
+柴,chai,73,common
 柴刀,chai dao,5,common
 柴可夫斯基,chai ke fu si ji,5,common
 柴寮,chai liao,1,common
@@ -302756,10 +302756,10 @@
 柴胡注射液,chai hu zhu she ye,2,common
 柴郡主,chai jun zhu,2,common
 柽,cheng,2,common
-栎,li,1,common
+栎,li,3,common
 栓塞物,shuan sai wu,5,common
 栓牢,shuan lao,5,common
-栖,qi,5,common
+栖,qi,48,common
 栗子糕,li zi gao,2,common
 栗子蛋糕,li zi dan gao,2,common
 栗尾,li wei,5,common
@@ -302769,7 +302769,7 @@
 栗田雄介,li tian xiong jie,2,common
 栗碌,li lu,2,common
 栗苞,li bao,5,common
-校,xiao,66,common
+校,xiao,314,common
 校企,xiao qi,2,common
 校友卡,xiao you ka,2,common
 校史,xiao shi,5,common
@@ -302797,7 +302797,7 @@
 株高,zhu gao,2,common
 栳栳,lao lao,1,common
 栳樟,lao zhang,1,common
-核,he,65,common
+核,he,319,common
 核下,he xia,5,common
 核事件,he shi jian,5,common
 核事故,he shi gu,5,common
@@ -303386,7 +303386,7 @@
 棉花糖,mian hua tang,5,common
 棉被套,mian bei tao,5,common
 棉麻,mian ma,5,common
-棋,qi,59,common
+棋,qi,120,common
 棋士,qi shi,5,common
 棋手,qi shou,57,common
 棋杯,qi bei,5,common
@@ -303427,7 +303427,7 @@
 棕褐色,zong he se,2,common
 棕黑,zong hei,5,common
 棕黑色,zong hei se,2,common
-棘,ji,5,common
+棘,ji,39,common
 棘手的事,ji shou de shi,2,common
 棘皮,ji pi,5,common
 棘突,ji tu,2,common
@@ -303492,12 +303492,12 @@
 植脂末,zhi zhi mo,5,common
 植酸,zhi suan,2,common
 植酸酶,zhi suan mei,2,common
-椎,chui,5,common
+椎,chui,39,common
 椎名,chui ming,2,common
 椎棒,chui bang,1,common
 椎管,chui guan,2,common
 椐椐,ju ju,1,common
-椒,jiao,5,common
+椒,jiao,32,common
 椒江,jiao jiang,5,common
 椰城,ye cheng,5,common
 椰奶,ye nai,5,common
@@ -303510,7 +303510,7 @@
 椰肉,ye rou,5,common
 椰菜花,ye cai hua,5,common
 椴木,duan mu,2,common
-楂,zha,5,common
+楂,zha,7,common
 楔形,xie xing,5,common
 楔形物,xie xing wu,5,common
 楚中天,chu zhong tian,2,common
@@ -303551,9 +303551,9 @@
 楮券,chu quan,1,common
 楮墨,chu mo,1,common
 楮敬,chu jing,1,common
-楷,kai,5,common
+楷,kai,32,common
 楷式,kai shi,1,common
-概,gai,55,common
+概,gai,139,common
 概不,gai bu,5,common
 概不追究,gai bu zhui jiu,5,common
 概予,gai yu,5,common
@@ -303593,7 +303593,7 @@
 榛果,zhen guo,5,common
 榛栗,zhen li,5,common
 榛色,zhen se,5,common
-榜,bang,66,common
+榜,bang,87,common
 榜一,bang yi,5,common
 榜上,bang shang,5,common
 榜上有名,bang shang you ming,5,common
@@ -303617,8 +303617,8 @@
 槌球,chui qiu,5,common
 槐月,huai yue,1,common
 槐米,huai mi,2,common
-槛,kan,1,common
-槟,bin,1,common
+槛,kan,16,common
+槟,bin,11,common
 槭木,qi mu,5,common
 槲寄生,hu ji sheng,5,common
 槲皮素,hu pi su,5,common
@@ -303632,7 +303632,7 @@
 樗里疾,chu li ji,2,common
 樟木,zhang mu,5,common
 樟木箱,zhang mu xiang,5,common
-模,mo,62,common
+模,mo,206,common
 模仿品,mo fang pin,5,common
 模仿性,mo fang xing,5,common
 模仿犯,mo fang fan,2,common
@@ -303737,7 +303737,7 @@
 欠租,qian zu,2,common
 欠缺的,qian que de,5,common
 欠缺着,qian que zhe,5,common
-次,ci,122,common
+次,ci,418,common
 次一等,ci yi deng,5,common
 次世代,ci shi dai,5,common
 次中音,ci zhong yin,2,common
@@ -304312,7 +304312,7 @@
 歪脖子,wai bo zi,5,common
 歪路,wai lu,5,common
 歪鼻,wai bi,5,common
-歹,dai,5,common
+歹,dai,43,common
 歹事,dai shi,5,common
 歹口,dai kou,1,common
 歹命,dai ming,5,common
@@ -304437,7 +304437,7 @@
 殉爆,xun bao,2,common
 殉道精神,xun dao jing shen,5,common
 殉道者,xun dao zhe,5,common
-殖,zhi,5,common
+殖,zhi,89,common
 殖利率,zhi li lv,2,common
 殖民者,zhi min zhe,5,common
 段名,duan ming,5,common
@@ -304771,7 +304771,7 @@
 毒霸,du ba,5,common
 毓婷,yu ting,2,common
 毓秀,yu xiu,2,common
-比,bi,169,common
+比,bi,391,common
 比一年,bi yi nian,2,common
 比一年前,bi yi nian qian,2,common
 比一比,bi yi bi,5,common
@@ -304991,7 +304991,7 @@
 毳衣,cui yi,1,common
 毽球,jian qiu,5,common
 氅衣,chang yi,5,common
-氏,shi,66,common
+氏,shi,69,common
 氏家族,shi jia zu,5,common
 氏族公社,shi zu gong she,2,common
 氏症,shi zheng,5,common
@@ -305093,7 +305093,7 @@
 民防,min fang,5,common
 民雄,min xiong,5,common
 民革,min ge,5,common
-氓,mang,5,common
+氓,mang,13,common
 氘核,dao he,5,common
 氟中毒,fu zhong du,2,common
 氟伏沙明,fu fu sha ming,2,common
@@ -305580,7 +305580,7 @@
 求精,qiu jing,5,common
 求虐,qiu nve,2,common
 求道於盲,qiu dao yu mang,5,common
-汉,han,2,common
+汉,han,224,common
 汐止,xi zhi,5,common
 汐止市,xi zhi shi,5,common
 汕大,shan da,2,common
@@ -305612,7 +305612,7 @@
 汗蒸,han zheng,2,common
 汗血,han xue,5,common
 汗衣,han yi,5,common
-汛,xun,5,common
+汛,xun,35,common
 汜水,si shui,1,common
 汝之不惠,ru zhi bu hui,2,common
 汝南,ru nan,5,common
@@ -305726,7 +305726,7 @@
 池底,chi di,2,common
 池水,chi shui,5,common
 池田大作,chi tian da zuo,2,common
-污,wu,55,common
+污,wu,177,common
 污染事件,wu ran shi jian,2,common
 污染到,wu ran dao,2,common
 污染性,wu ran xing,2,common
@@ -305744,7 +305744,7 @@
 污水管,wu shui guan,2,common
 污水管道,wu shui guan dao,2,common
 污油,wu you,5,common
-汤,tang,1,common
+汤,tang,80,common
 汨汨,mi mi,5,common
 汪丁丁,wang ding ding,2,common
 汪中,wang zhong,1,common
@@ -305917,7 +305917,7 @@
 沉默的人,chen mo de ren,2,common
 沉默着,chen mo zhe,5,common
 沉默者,chen mo zhe,2,common
-沌,dun,5,common
+沌,dun,8,common
 沌口,dun kou,2,common
 沏,qi,5,common
 沏茶,qi cha,5,common
@@ -305929,7 +305929,7 @@
 沐浴着,mu yu zhe,2,common
 沐浴精,mu yu jing,5,common
 沐猴,mu hou,1,common
-沓,da,5,common
+沓,da,22,common
 沔水,mian shui,1,common
 沙丁胺醇,sha ding an chun,5,common
 沙丘城下寄杜甫,sha qiu cheng xia ji du fu,2,common
@@ -306012,7 +306012,7 @@
 沙隆,sha long,1,common
 沙雅,sha ya,5,common
 沙面,sha mian,2,common
-没,mei,1,common
+没,mei,341,common
 沭河,shu he,1,common
 沮授,ju shou,5,common
 沱沱河,tuo tuo he,5,common
@@ -306168,7 +306168,7 @@
 油量,you liang,5,common
 油麻地,you ma di,2,common
 油麻菜籽,you ma cai zi,5,common
-治,zhi,71,common
+治,zhi,436,common
 治一下,zhi yi xia,2,common
 治一治,zhi yi zhi,2,common
 治不了,zhi bu le,5,common
@@ -306284,9 +306284,9 @@
 泉州市,quan zhou shi,5,common
 泉州街,quan zhou jie,5,common
 泉港,quan gang,5,common
-泊,po,56,common
+泊,po,59,common
 泊松,po song,5,common
-泌,mi,5,common
+泌,mi,16,common
 泌乳,mi ru,5,common
 泌乳素,mi ru su,2,common
 泌尿,mi niao,5,common
@@ -306503,7 +306503,7 @@
 泖湖,mao hu,1,common
 泗水,si shui,5,common
 泗洪,si hong,5,common
-泛,fan,56,common
+泛,fan,73,common
 泛不起,fan bu qi,2,common
 泛了,fan le,5,common
 泛亮,fan liang,5,common
@@ -306580,7 +306580,7 @@
 泡透,pao tou,2,common
 泡酒,pao jiu,2,common
 泡酒吧,pao jiu ba,2,common
-波,bo,81,common
+波,bo,324,common
 波伏瓦,bo fu wa,2,common
 波俏,bo qiao,1,common
 波克夏,bo ke xia,5,common
@@ -306819,7 +306819,7 @@
 洋香瓜,yang xiang gua,5,common
 洋香菜,yang xiang cai,5,common
 洋麻,yang ma,1,common
-洗,xi,99,common
+洗,xi,233,common
 洗一下,xi yi xia,5,common
 洗一次,xi yi ci,5,common
 洗一次澡,xi yi ci zao,2,common
@@ -306968,7 +306968,7 @@
 洛邑,luo yi,2,common
 洛里斯,luo li si,2,common
 洛隆,luo long,5,common
-洞,dong,68,common
+洞,dong,200,common
 洞口,dong kou,55,common
 洞名,dong ming,5,common
 洞外,dong wai,2,common
@@ -307084,7 +307084,7 @@
 活象,huo xiang,5,common
 活起,huo qi,5,common
 活靶子,huo ba zi,2,common
-洽,qia,5,common
+洽,qia,42,common
 洽公,qia gong,5,common
 派上,pai shang,5,common
 派下去,pai xia qu,5,common
@@ -307253,7 +307253,7 @@
 流鼻水,liu bi shui,5,common
 流鼻涕,liu bi ti,5,common
 流鼻血,liu bi xue,5,common
-浅,qian,1,common
+浅,qian,108,common
 浒,hu,1,common
 浙南,zhe nan,5,common
 浙商,zhe shang,5,common
@@ -307271,7 +307271,7 @@
 浙省,zhe sheng,5,common
 浙西,zhe xi,5,common
 浙西平原,zhe xi ping yuan,2,common
-浚,jun,5,common
+浚,jun,7,common
 浚泥船,jun ni chuan,2,common
 浠水,xi shui,5,common
 浣女,huan nv,5,common
@@ -307318,7 +307318,7 @@
 浪者,lang zhe,5,common
 浪莎,lang sha,2,common
 浪高,lang gao,1,common
-浮,fu,58,common
+浮,fu,211,common
 浮上,fu shang,5,common
 浮上去,fu shang qu,5,common
 浮上水面,fu shang shui mian,2,common
@@ -307705,7 +307705,7 @@
 涉黑案,she hei an,5,common
 涎液,xian ye,2,common
 涔涔然,cen cen ran,5,common
-涡,wo,1,common
+涡,wo,12,common
 涪城,fu cheng,5,common
 涪江,fu jiang,1,common
 涪陵,fu ling,5,common
@@ -308025,7 +308025,7 @@
 淳白,chun bai,1,common
 淳粹,chun cui,1,common
 淳良,chun liang,1,common
-混,hun,91,common
+混,hun,190,common
 混上,hun shang,5,common
 混上去,hun shang qu,5,common
 混下,hun xia,5,common
@@ -308261,7 +308261,7 @@
 渝始,yu shi,1,common
 渝水,yu shui,5,common
 渝西,yu xi,2,common
-渠,qu,57,common
+渠,qu,60,common
 渠成,qu cheng,2,common
 渠江,qu jiang,1,common
 渠道商,qu dao shang,5,common
@@ -308342,7 +308342,7 @@
 渲染效果,xuan ran xiao guo,5,common
 渲染法,xuan ran fa,5,common
 渲染着,xuan ran zhe,2,common
-渴,ke,55,common
+渴,ke,64,common
 渴不可耐,ke bu ke nai,5,common
 渴了,ke le,5,common
 渴仰,ke yang,1,common
@@ -308454,7 +308454,7 @@
 湘西,xiang xi,55,common
 湘雅,xiang ya,5,common
 湘黔,xiang qian,5,common
-湛,zhan,5,common
+湛,zhan,19,common
 湛新,zhan xin,1,common
 湛江,zhan jiang,56,common
 湛江港,zhan jiang gang,5,common
@@ -308464,8 +308464,8 @@
 湟水,huang shui,5,common
 湟源,huang yuan,5,common
 湟潦生苹,huang lao sheng ping,2,common
-湮,yan,5,common
-溃,kui,1,common
+湮,yan,11,common
+溃,kui,71,common
 源出,yuan chu,2,common
 源器官,yuan qi guan,5,common
 源地,yuan di,2,common
@@ -308574,7 +308574,7 @@
 溶解的,rong jie de,5,common
 溶解能力,rong jie neng li,2,common
 溷汁,hun zhi,1,common
-溺,ni,5,common
+溺,ni,30,common
 溺亡,ni wang,5,common
 溺志,ni zhi,5,common
 溺於,ni yu,5,common
@@ -308591,7 +308591,7 @@
 滇藏,dian cang,5,common
 滋事份子,zi shi fen zi,5,common
 滋生事端,zi sheng shi duan,5,common
-滑,hua,61,common
+滑,hua,185,common
 滑上,hua shang,5,common
 滑上去,hua shang qu,5,common
 滑下,hua xia,5,common
@@ -308755,7 +308755,7 @@
 漂送,piao song,1,common
 漂金,piao jin,1,common
 漂雷,piao lei,5,common
-漆,qi,59,common
+漆,qi,72,common
 漆上,qi shang,5,common
 漆上去,qi shang qu,5,common
 漆了,qi le,5,common
@@ -308946,7 +308946,7 @@
 潞西,lu xi,5,common
 潞西市,lu xi shi,5,common
 潢川,huang chuan,5,common
-潦,lao,5,common
+潦,lao,12,common
 潭中,tan zhong,2,common
 潭子,tan zi,5,common
 潭州,tan zhou,5,common
@@ -309058,7 +309058,7 @@
 濡忍,ru ren,1,common
 濮存昕,pu cun xin,2,common
 濯身,zhuo shen,5,common
-瀑,pu,5,common
+瀑,pu,13,common
 瀑布模型,pu bu mo xing,2,common
 瀑布流,pu bu liu,5,common
 瀚漠,han mo,1,common
@@ -309191,7 +309191,7 @@
 火金姑,huo jin gu,5,common
 火麒麟,huo qi lin,5,common
 火麻仁,huo ma ren,2,common
-灯,deng,2,common
+灯,deng,396,common
 灰不溜秋,hui bu liu qiu,2,common
 灰化,hui hua,2,common
 灰原哀,hui yuan ai,5,common
@@ -309222,7 +309222,7 @@
 灰陶,hui tao,1,common
 灰面,hui mian,2,common
 灰黯,hui an,5,common
-灸,jiu,5,common
+灸,jiu,9,common
 灸治,jiu zhi,2,common
 灼人,zhuo ren,2,common
 灼熟,zhuo shu,5,common
@@ -309292,7 +309292,7 @@
 炔雌醇,gui ci chun,2,common
 炕上,kang shang,5,common
 炕房,kang fang,1,common
-炙,zhi,5,common
+炙,zhi,15,common
 炙甘草,zhi gan cao,2,common
 炙酷,zhi ku,5,common
 炫,xuan,56,common
@@ -309315,7 +309315,7 @@
 炭粉,tan fen,5,common
 炭素,tan su,5,common
 炭酸,tan suan,5,common
-炮,pao,60,common
+炮,pao,204,common
 炮友,pao you,5,common
 炮口,pao kou,5,common
 炮姐,pao jie,5,common
@@ -309726,7 +309726,7 @@
 熙,xi,58,common
 熙壤,xi rang,5,common
 熙提,xi ti,5,common
-熟,shu,69,common
+熟,shu,224,common
 熟到,shu dao,5,common
 熟巧,shu qiao,5,common
 熟得,shu de,5,common
@@ -309735,7 +309735,7 @@
 熟的,shu de,5,common
 熟睡中,shu shui zhong,5,common
 熟肉,shu rou,5,common
-熨,yun,5,common
+熨,yun,11,common
 熨平,yun ping,5,common
 熨衣服,yun yi fu,2,common
 熬不了,ao bu le,2,common
@@ -309811,7 +309811,7 @@
 燕郊,yan jiao,5,common
 燕青,yan qing,5,common
 燧道,sui dao,5,common
-爆,bao,75,common
+爆,bao,104,common
 爆不了,bao bu le,2,common
 爆了,bao le,58,common
 爆光,bao guang,5,common
@@ -309894,7 +309894,7 @@
 爬走,pa zou,5,common
 爬起,pa qi,5,common
 爬高,pa gao,5,common
-爵,jue,55,common
+爵,jue,68,common
 爵士舞,jue shi wu,5,common
 爵士鼓,jue shi gu,5,common
 父事,fu shi,5,common
@@ -310141,7 +310141,7 @@
 牛魔王,niu mo wang,5,common
 牛鼻,niu bi,2,common
 牝牛,pin niu,5,common
-牟,mou,5,common
+牟,mou,20,common
 牟取利益,mou qu li yi,2,common
 牟取暴利,mou qu bao li,5,common
 牟取私利,mou qu si li,2,common
@@ -310149,7 +310149,7 @@
 牟定,mou ding,5,common
 牟尼佛,mou ni fu,5,common
 牟平,mou ping,5,common
-牡,mu,5,common
+牡,mu,16,common
 牡丹卡,mu dan ka,5,common
 牡丹坊,mu dan fang,5,common
 牡丹江,mu dan jiang,5,common
@@ -310186,7 +310186,7 @@
 牧羊者,mu yang zhe,5,common
 牧草地,mu cao di,5,common
 牧郎,mu lang,5,common
-物,wu,82,common
+物,wu,999,common
 物化地,wu hua di,2,common
 物化女性,wu hua nv xing,2,common
 物博,wu bo,2,common
@@ -310641,7 +310641,7 @@
 狼蛛,lang zhu,2,common
 狼蜘,lang zhi,5,common
 狼行者,lang xing zhe,5,common
-猎,lie,5,common
+猎,lie,111,common
 猖猖狂狂,chang chang kuang kuang,2,common
 猖獗的,chang jue de,2,common
 猛一看,meng yi kan,5,common
@@ -310754,7 +310754,7 @@
 玄菟郡,xuan tu jun,5,common
 玄趾,xuan zhi,1,common
 玄鼠,xuan shu,2,common
-率,lv,87,common
+率,lv,307,common
 率先推出,lv xian tui chu,2,common
 率兵,lv bing,5,common
 率很高,lv hen gao,5,common
@@ -310840,7 +310840,7 @@
 玉面,yu mian,5,common
 玉麒麟,yu qi lin,2,common
 玉麟,yu lin,2,common
-王,wang,121,common
+王,wang,351,common
 王一淳,wang yi chun,2,common
 王下七武海,wang xia qi wu hai,2,common
 王世,wang shi,5,common
@@ -311412,7 +311412,7 @@
 琴酒,qin jiu,5,common
 琵琶曲,pi pa qu,2,common
 琶洲,pa zhou,2,common
-瑕,xia,5,common
+瑕,xia,18,common
 瑕瑜,xia yu,1,common
 瑛太,ying tai,2,common
 瑜迦,yu jia,5,common
@@ -312451,7 +312451,7 @@
 畏死,wei si,5,common
 畏水,wei shui,5,common
 畔,pan,55,common
-留,liu,110,common
+留,liu,382,common
 留一下,liu yi xia,2,common
 留一套,liu yi tao,2,common
 留三分,liu san fen,2,common
@@ -312540,7 +312540,7 @@
 留退步,liu tui bu,5,common
 留面子,liu mian zi,5,common
 留香久,liu xiang jiu,2,common
-畜,chu,5,common
+畜,chu,84,common
 略估,lve gu,1,common
 略低,lve di,5,common
 略低於,lve di yu,5,common
@@ -312577,7 +312577,7 @@
 略述大意,lve shu da yi,2,common
 略高,lve gao,55,common
 略高於,lve gao yu,5,common
-番,fan,59,common
+番,fan,72,common
 番人,fan ren,5,common
 番仔,fan zai,5,common
 番休,fan xiu,5,common
@@ -312604,7 +312604,7 @@
 畹町,wan ting,5,common
 畹町市,wan ting shi,5,common
 疋,pi,5,common
-疏,shu,57,common
+疏,shu,137,common
 疏伐,shu fa,5,common
 疏勒河,shu lei he,2,common
 疏密不一,shu mi bu yi,5,common
@@ -312635,7 +312635,7 @@
 疑核,yi he,5,common
 疑病症,yi bing zheng,5,common
 疝囊,shan nang,2,common
-疟,nve,1,common
+疟,nve,8,common
 疣目,you mu,1,common
 疣足,you zu,1,common
 疤痕增生,ba hen zeng sheng,2,common
@@ -312902,7 +312902,7 @@
 登陴,deng pi,1,common
 登革疫苗,deng ge yi miao,5,common
 登革病毒,deng ge bing du,5,common
-白,bai,116,common
+白,bai,979,common
 白三烯,bai san xi,2,common
 白乎乎,bai hu hu,2,common
 白了,bai le,5,common
@@ -313186,7 +313186,7 @@
 白黑,bai hei,1,common
 白鼬,bai you,1,common
 白鼻子,bai bi zi,5,common
-百,bai,77,common
+百,bai,605,common
 百下,bai xia,5,common
 百不存一,bai bu cun yi,2,common
 百中,bai zhong,2,common
@@ -313308,7 +313308,7 @@
 百香果汁,bai xiang guo zhi,5,common
 百鬼丸,bai gui wan,5,common
 皂化,zao hua,5,common
-的,de,1000,common
+的,de,999,common
 的一些,de yi xie,2,common
 的一半,de yi ban,2,common
 的一部分,de yi bu fen,2,common
@@ -313659,8 +313659,8 @@
 盒模型,he mo xing,2,common
 盒盒盒,he he he,2,common
 盒餐,he can,1,common
-盔,kui,5,common
-盛,sheng,68,common
+盔,kui,20,common
+盛,sheng,264,common
 盛一碗,sheng yi wan,2,common
 盛上,sheng shang,2,common
 盛不下,sheng bu xia,2,common
@@ -313687,7 +313687,7 @@
 盛行於,sheng xing yu,5,common
 盛起,sheng qi,5,common
 盛酒,sheng jiu,2,common
-盟,meng,59,common
+盟,meng,118,common
 盟兄,meng xiong,5,common
 盟墨,meng mo,1,common
 盟旗,meng qi,5,common
@@ -314026,7 +314026,7 @@
 盾徽,dun hui,2,common
 盾板,dun ban,5,common
 盾牌座,dun pai zuo,5,common
-省,sheng,114,common
+省,sheng,212,common
 省一半,sheng yi ban,2,common
 省下,sheng xia,58,common
 省下去,sheng xia qu,5,common
@@ -314538,7 +314538,7 @@
 眨眼睛,zha yan jing,5,common
 眨着,zha zhe,2,common
 眨着眼睛,zha zhe yan jing,2,common
-眩,xuan,5,common
+眩,xuan,18,common
 眩惑,xuan huo,5,common
 眯上,mi shang,2,common
 眯了,mi le,2,common
@@ -314606,7 +314606,7 @@
 眼部,yan bu,60,common
 眼都花了,yan dou hua le,2,common
 眼霜,yan shuang,55,common
-着,zhe,194,common
+着,zhe,534,common
 着了,zhe le,5,common
 着了魔,zhe le mo,2,common
 着力於,zhe li yu,5,common
@@ -314832,7 +314832,7 @@
 矛盾百出,mao dun bai chu,5,common
 矛盾的,mao dun de,2,common
 矛盾着,mao dun zhe,2,common
-矜,jin,5,common
+矜,jin,26,common
 矜免,jin mian,1,common
 矢野浩二,shi ye hao er,2,common
 矢量化,shi liang hua,2,common
@@ -315001,7 +315001,7 @@
 矮胖子,ai pang zi,2,common
 矮胖的,ai pang de,2,common
 矮黑人,ai hei ren,5,common
-石,shi,85,common
+石,shi,589,common
 石上,shi shang,5,common
 石佛,shi fu,5,common
 石像鬼,shi xiang gui,2,common
@@ -315149,7 +315149,7 @@
 砂粒,sha li,5,common
 砂金,sha jin,5,common
 砂金石,sha jin shi,5,common
-砌,qi,5,common
+砌,qi,8,common
 砌合法,qi he fa,5,common
 砌成,qi cheng,5,common
 砌路,qi lu,5,common
@@ -315458,7 +315458,7 @@
 硬逼,ying bi,5,common
 硬逼着,ying bi zhe,2,common
 硬邦邦的,ying bang bang de,2,common
-确,que,5,common
+确,que,159,common
 硼烷,peng wan,1,common
 硼玻璃,peng bo li,2,common
 硼肥,peng fei,1,common
@@ -315470,7 +315470,7 @@
 碉房,diao fang,1,common
 碌曲,lu qu,5,common
 碌粥,lu zhou,1,common
-碎,sui,60,common
+碎,sui,107,common
 碎了,sui le,55,common
 碎了一地,sui le yi di,5,common
 碎冰,sui bing,5,common
@@ -315747,7 +315747,7 @@
 礁棚,jiao peng,5,common
 礁溪,jiao xi,5,common
 礓擦,jiang ca,1,common
-示,shi,57,common
+示,shi,268,common
 示例程序,shi li cheng xu,2,common
 示威者,shi wei zhe,5,common
 示性,shi xing,5,common
@@ -315939,7 +315939,7 @@
 票站,piao zhan,5,common
 票面值,piao mian zhi,5,common
 票面利率,piao mian li lv,5,common
-祭,ji,57,common
+祭,ji,75,common
 祭丁,ji ding,1,common
 祭上,ji shang,5,common
 祭主,ji zhu,5,common
@@ -316013,7 +316013,7 @@
 禁行,jin xing,2,common
 禁言,jin yan,5,common
 禁酒令,jin jiu ling,5,common
-禅,chan,1,common
+禅,chan,55,common
 福中,fu zhong,2,common
 福佬,fu lao,5,common
 福佬人,fu lao ren,2,common
@@ -316327,7 +316327,7 @@
 秒掉了,miao diao le,2,common
 秒死,miao si,2,common
 秒速,miao su,5,common
-秘,mi,5,common
+秘,mi,99,common
 租下,zu xia,5,common
 租不出去,zu bu chu qu,2,common
 租不到,zu bu dao,2,common
@@ -316408,7 +316408,7 @@
 秦都,qin dou,5,common
 秦陵,qin ling,5,common
 秩然不紊,zhi ran bu wen,5,common
-称,cheng,1,common
+称,cheng,388,common
 移上,yi shang,5,common
 移上去,yi shang qu,5,common
 移下,yi xia,5,common
@@ -316578,7 +316578,7 @@
 稻苗,dao miao,5,common
 稻香,dao xiang,5,common
 稻香村,dao xiang cun,5,common
-稽,ji,5,common
+稽,ji,41,common
 稽古,ji gu,5,common
 稽固,ji gu,1,common
 稽察,ji cha,5,common
@@ -316888,7 +316888,7 @@
 窄路,zhai lu,5,common
 窄道,zhai dao,5,common
 窒息而死,zhi xi er si,5,common
-窖,jiao,5,common
+窖,jiao,21,common
 窖子,jiao zi,5,common
 窖酒,jiao jiu,2,common
 窗上,chuang shang,2,common
@@ -316917,8 +316917,8 @@
 窗牖,chuang you,2,common
 窗玻璃,chuang bo li,5,common
 窗眼,chuang yan,1,common
-窘,jiong,5,common
-窟,ku,5,common
+窘,jiong,37,common
+窟,ku,40,common
 窟窿眼,ku long yan,5,common
 窨,xun,5,common
 立上,li shang,5,common
@@ -317177,7 +317177,7 @@
 竹箱子,zhu xiang zi,5,common
 竹膜,zhu mo,5,common
 竹芋,zhu yu,5,common
-竺,zhu,5,common
+竺,zhu,7,common
 竺乾,zhu qian,5,common
 竽律,yu lv,1,common
 笄之年,ji zhi nian,5,common
@@ -318031,7 +318031,7 @@
 筵上,yan shang,5,common
 筵席捐,yan xi juan,5,common
 筷子芥,kuai zi jie,5,common
-箍,gu,5,common
+箍,gu,9,common
 箍子,gu zi,5,common
 箍桶匠,gu tong jiang,5,common
 箍桶店,gu tong dian,5,common
@@ -318484,7 +318484,7 @@
 粲粲,can can,1,common
 粲者,can zhe,1,common
 粹器,cui qi,1,common
-粽,zong,5,common
+粽,zong,7,common
 精仿,jing fang,2,common
 精伶,jing ling,1,common
 精修,jing xiu,5,common
@@ -318673,7 +318673,7 @@
 糗得,qiu de,5,common
 糙的,cao de,5,common
 糙皮病,cao pi bing,5,common
-糜,mi,5,common
+糜,mi,15,common
 糜夫人,mi fu ren,2,common
 糜竺,mi zhu,2,common
 糟丘,zao qiu,1,common
@@ -318698,7 +318698,7 @@
 糯米糕,nuo mi gao,5,common
 糯糯的,nuo nuo de,5,common
 糸部,mi bu,2,common
-系,xi,117,common
+系,xi,308,common
 系主任,xi zhu ren,5,common
 系刊,xi kan,5,common
 系列三,xi lie san,2,common
@@ -318841,7 +318841,7 @@
 絮球,xu qiu,5,common
 絮絮不休,xu xu bu xiu,5,common
 綦江,qi jiang,5,common
-繁,fan,57,common
+繁,fan,176,common
 繁中,fan zhong,2,common
 繁化,fan hua,5,common
 繁句,fan ju,1,common
@@ -318855,23 +318855,23 @@
 繁殖率,fan zhi lv,5,common
 繁殖能力,fan zhi neng li,5,common
 繁衍生息,fan yan sheng xi,5,common
-繇,yao,5,common
-纂,zuan,5,common
-红,hong,1,common
-纤,xian,1,common
+繇,yao,6,common
+纂,zuan,13,common
+红,hong,650,common
+纤,xian,100,common
 纥,ge,1,common
-约,yue,1,common
-纶,lun,1,common
-给,gei,1,common
-络,luo,1,common
-绰,chuo,1,common
-综,zong,1,common
-绿,lv,1,common
-缉,ji,1,common
-缩,suo,1,common
-缪,mou,1,common
+约,yue,392,common
+纶,lun,20,common
+给,gei,95,common
+络,luo,87,common
+绰,chuo,42,common
+综,zong,75,common
+绿,lv,211,common
+缉,ji,58,common
+缩,suo,171,common
+缪,mou,19,common
 缲,qiao,1,common
-缴,jiao,1,common
+缴,jiao,62,common
 缸外,gang wai,5,common
 缸套,gang tao,2,common
 缺一,que yi,5,common
@@ -318939,7 +318939,7 @@
 罕用字,han yong zi,5,common
 罕至,han zhi,2,common
 罡,gang,5,common
-罢,ba,1,common
+罢,ba,93,common
 罩上,zhao shang,5,common
 罩不住,zhao bu zhu,5,common
 罩住,zhao zhu,5,common
@@ -318985,7 +318985,7 @@
 罹患,li huan,5,common
 罹患重病,li huan zhong bing,5,common
 罹病,li bing,1,common
-羊,yang,73,common
+羊,yang,130,common
 羊乳,yang ru,5,common
 羊乳酪,yang ru lao,5,common
 羊八井,yang ba jing,2,common
@@ -319224,14 +319224,14 @@
 羞羞,xiu xiu,5,common
 羞花,xiu hua,2,common
 羞赧感,xiu nan gan,5,common
-羡,xian,2,common
+羡,xian,33,common
 羧基酸,suo ji suan,5,common
 羧甲司坦,suo jia si tan,5,common
 羯族,jie zu,5,common
 羲之,xi zhi,2,common
 羸劣,lei lie,1,common
 羸疾,lei ji,5,common
-羹,geng,5,common
+羹,geng,28,common
 羼假,chan jia,2,common
 羼水,chan shui,5,common
 羽凡,yu fan,5,common
@@ -319391,7 +319391,7 @@
 翼豹,yi bao,2,common
 翼足,yi zu,5,common
 翼面,yi mian,2,common
-耀,yao,58,common
+耀,yao,79,common
 耀州,yao zhou,5,common
 耀目,yao mu,5,common
 耀眼的,yao yan de,5,common
@@ -319958,7 +319958,7 @@
 耐老化,nai lao hua,2,common
 耐酸性,nai suan xing,5,common
 耐震,nai zhen,5,common
-耕,geng,55,common
+耕,geng,128,common
 耕作制度,geng zuo zhi du,5,common
 耕具,geng ju,1,common
 耕出,geng chu,5,common
@@ -319995,7 +319995,7 @@
 耗鬼,hao gui,1,common
 耘田,yun tian,5,common
 耘草,yun cao,5,common
-耙,ba,5,common
+耙,ba,10,common
 耙土,ba tu,5,common
 耙犁,ba li,5,common
 耦合器,ou he qi,2,common
@@ -320162,7 +320162,7 @@
 肇始者,zhao shi zhe,5,common
 肇州,zhao zhou,5,common
 肇源,zhao yuan,5,common
-肉,rou,86,common
+肉,rou,269,common
 肉中,rou zhong,2,common
 肉中毒,rou zhong du,5,common
 肉串,rou chuan,5,common
@@ -320469,8 +320469,8 @@
 育空,yu kong,5,common
 育空河,yu kong he,2,common
 育英,yu ying,2,common
-肴,yao,5,common
-肺,fei,62,common
+肴,yao,17,common
+肺,fei,88,common
 肺上,fei shang,2,common
 肺主皮毛,fei zhu pi mao,2,common
 肺出血,fei chu xue,5,common
@@ -321066,7 +321066,7 @@
 脆的,cui de,5,common
 脆皮,cui pi,5,common
 脆脆,cui cui,5,common
-脉,mai,5,common
+脉,mai,193,common
 脊令,ji ling,5,common
 脊柱炎,ji zhu yan,2,common
 脊椎病,ji chui bing,2,common
@@ -321074,8 +321074,8 @@
 脊肋,ji le,5,common
 脊髓炎,ji sui yan,5,common
 脖子上,bo zi shang,57,common
-脚,jiao,5,common
-脯,pu,5,common
+脚,jiao,455,common
+脯,pu,21,common
 脯氨酸,pu an suan,5,common
 脲醛,niao quan,5,common
 脾主升清,pi zhu sheng qing,2,common
@@ -321087,7 +321087,7 @@
 脾病,pi bing,2,common
 脾破裂,pi po lie,2,common
 腆着,tian zhe,5,common
-腊,la,5,common
+腊,la,47,common
 腋下,ye xia,5,common
 腋下汗,ye xia han,5,common
 腋生,ye sheng,5,common
@@ -321218,7 +321218,7 @@
 腿酸,tui suan,2,common
 腿骨,tui gu,5,common
 腿麻,tui ma,5,common
-膀,bang,5,common
+膀,bang,50,common
 膂烈,lv lie,1,common
 膈肌,ge ji,5,common
 膈肢,ge zhi,1,common
@@ -321260,7 +321260,7 @@
 臀肉,tun rou,2,common
 臀肌,tun ji,5,common
 臀部,tun bu,65,common
-臂,bi,57,common
+臂,bi,85,common
 臂上,bi shang,2,common
 臂展,bi zhan,5,common
 臂甲,bi jia,2,common
@@ -321584,7 +321584,7 @@
 自需,zi xu,5,common
 自黑,zi hei,5,common
 臬氧,nie yang,2,common
-臭,chou,66,common
+臭,chou,93,common
 臭不臭,chou bu chou,2,common
 臭了,chou le,5,common
 臭事,chou shi,5,common
@@ -321865,7 +321865,7 @@
 航院,hang yuan,2,common
 舫船,fang chuan,5,common
 舫艇,fang ting,5,common
-般,ban,77,common
+般,ban,101,common
 般的,ban de,88,common
 般若掌,ban ruo zhang,2,common
 般雀比拉多,ban que bi la duo,5,common
@@ -321951,7 +321951,7 @@
 良苦用心,liang ku yong xin,5,common
 良莠,liang you,2,common
 良辰美景奈何天,liang chen mei jing nai he tian,2,common
-色,se,92,common
+色,se,944,common
 色不迷人,se bu mi ren,5,common
 色不迷人人自迷,se bu mi ren ren zi mi,5,common
 色令智昏,se ling zhi hun,5,common
@@ -322106,10 +322106,10 @@
 芝麻糊,zhi ma hu,2,common
 芝麻街,zhi ma jie,5,common
 芟落,shan luo,1,common
-芥,jie,5,common
+芥,jie,19,common
 芥菜籽,jie cai zi,5,common
 芥酸,jie suan,2,common
-芦,lu,2,common
+芦,lu,64,common
 芫,yan,5,common
 芫花素,yan hua su,5,common
 芬多精,fen duo jing,5,common
@@ -322359,13 +322359,13 @@
 苗疆,miao jiang,5,common
 苗肥,miao fei,5,common
 苗苗,miao miao,5,common
-苛,ke,5,common
+苛,ke,25,common
 苛俗,ke su,1,common
 苛刻的,ke ke de,5,common
 苛性,ke xing,5,common
 苛捐,ke juan,5,common
 苛政猛於虎,ke zheng meng yu hu,5,common
-苜,mu,5,common
+苜,mu,6,common
 苜苜,mu mu,5,common
 苜蓿草,mu xu cao,5,common
 苞子,bao zi,1,common
@@ -322390,7 +322390,7 @@
 苟言,gou yan,1,common
 苟非,gou fei,1,common
 苟非吾之所有,gou fei wu zhi suo you,2,common
-若,ruo,112,common
+若,ruo,262,common
 若不,ruo bu,55,common
 若不是,ruo bu shi,5,common
 若不然,ruo bu ran,5,common
@@ -322612,7 +322612,7 @@
 英雌,ying ci,5,common
 英首相,ying shou xiang,2,common
 苻秦,fu qin,1,common
-茂,mao,58,common
+茂,mao,65,common
 茂南,mao nan,5,common
 茂叔,mao shu,2,common
 茂名,mao ming,55,common
@@ -322690,7 +322690,7 @@
 茜,qian,55,common
 茜紫,qian zi,5,common
 茜草科,qian cao ke,2,common
-茧,jian,2,common
+茧,jian,22,common
 茨坪,ci ping,5,common
 茨城,ci cheng,5,common
 茨威格,ci wei ge,5,common
@@ -322703,7 +322703,7 @@
 茫茫前途,mang mang qian tu,5,common
 茫茫大海,mang mang da hai,5,common
 茫茫然,mang mang ran,5,common
-茬,cha,5,common
+茬,cha,18,common
 茬地,cha di,5,common
 茭杯,jiao bei,5,common
 茯神,fu shen,2,common
@@ -322764,7 +322764,7 @@
 茶隼,cha sun,5,common
 茶香,cha xiang,5,common
 茶鼎,cha ding,1,common
-茸,rong,5,common
+茸,rong,29,common
 茼蒿菜,tong hao cai,5,common
 荀勖,xun xu,2,common
 荀卿,xun qing,2,common
@@ -322852,9 +322852,9 @@
 荔波,li bo,5,common
 荔浦,li pu,5,common
 荔浦芋,li pu yu,2,common
-荠,ji,1,common
+荠,ji,7,common
 荥,xing,1,common
-荨,xun,1,common
+荨,xun,4,common
 荷人,he ren,5,common
 荷塘月色,he tang yue se,2,common
 荷官,he guan,2,common
@@ -322874,7 +322874,7 @@
 荷香,he xiang,2,common
 荸荸,bi bi,1,common
 荻花,di hua,5,common
-荼,tu,5,common
+荼,tu,11,common
 莆田,pu tian,5,common
 莆田人,pu tian ren,2,common
 莉莉,li li,55,common
@@ -322894,11 +322894,11 @@
 莒南,ju nan,5,common
 莒城,ju cheng,5,common
 莓枝,mei zhi,1,common
-莘,shen,5,common
+莘,shen,19,common
 莞,guan,5,common
 莞城,guan cheng,2,common
 莩,fu,5,common
-莫,mo,76,common
+莫,mo,154,common
 莫三比克,mo san bi ke,5,common
 莫不如,mo bu ru,2,common
 莫不如此,mo bu ru ci,2,common
@@ -323115,7 +323115,7 @@
 萱花,xuan hua,1,common
 萱萱,xuan xuan,5,common
 萼花,e hua,1,common
-落,luo,80,common
+落,luo,753,common
 落下去,luo xia qu,5,common
 落下帷幕,luo xia wei mu,5,common
 落不了,luo bu le,2,common
@@ -323174,7 +323174,7 @@
 葆葆,bao bao,1,common
 葑田,feng tian,1,common
 葑菲,feng fei,1,common
-著,zhu,70,common
+著,zhu,191,common
 著作中,zhu zuo zhong,5,common
 著作者,zhu zuo zhe,5,common
 著名主持人,zhu ming zhu chi ren,2,common
@@ -323190,7 +323190,7 @@
 著名高校,zhu ming gao xiao,2,common
 著文,zhu wen,2,common
 著有,zhu you,5,common
-葚,ren,5,common
+葚,ren,6,common
 葛兆光,ge zhao guang,2,common
 葛德文,ge de wen,2,common
 葛拉斯里,ge la si li,2,common
@@ -323395,7 +323395,7 @@
 蒸蛋糕,zheng dan gao,2,common
 蒸酥,zheng su,5,common
 蒽醌,en kun,2,common
-蒿,hao,5,common
+蒿,hao,14,common
 蒿甲醚,hao jia mi,2,common
 蒿目,hao mu,1,common
 蒿草,hao cao,2,common
@@ -323425,7 +323425,7 @@
 蓬窗,peng chuang,1,common
 蓬舟,peng zhou,1,common
 蓬蓬裙,peng peng qun,2,common
-蔓,man,5,common
+蔓,man,23,common
 蔓延到,man yan dao,5,common
 蔓延性,man yan xing,5,common
 蔓延着,man yan zhe,2,common
@@ -323483,7 +323483,7 @@
 蔫土匪,nian tu fei,5,common
 蔫拱,nian gong,1,common
 蔫甘,nian gan,1,common
-蔬,shu,5,common
+蔬,shu,17,common
 蔬圃,shu pu,1,common
 蔬果,shu guo,5,common
 蔬菜基地,shu cai ji di,2,common
@@ -323505,19 +323505,19 @@
 蕃茄片,fan jia pian,5,common
 蕃薯粉,fan shu fen,5,common
 蕃薯藤,fan shu teng,5,common
-蕉,jiao,5,common
+蕉,jiao,24,common
 蕉城,jiao cheng,5,common
 蕉藕,jiao ou,1,common
 蕊心,rui xin,5,common
 蕊柱,rui zhu,5,common
 蕨菜,jue cai,5,common
-蕴,yun,1,common
+蕴,yun,54,common
 蕺山,ji shan,1,common
 蕾妮,lei ni,2,common
 蕾娜,lei na,2,common
 蕾蕾,lei lei,5,common
 蕾雅,lei ya,2,common
-薄,bao,65,common
+薄,bao,188,common
 薄一波,bao yi bo,5,common
 薄冰,bao bing,5,common
 薄型,bao xing,2,common
@@ -323592,7 +323592,7 @@
 藉由,ji you,5,common
 藉着,ji zhe,64,common
 藉端生事,ji duan sheng shi,5,common
-藏,cang,67,common
+藏,cang,293,common
 藏下,cang xia,2,common
 藏不住,cang bu zhu,5,common
 藏之,cang zhi,2,common
@@ -323760,7 +323760,7 @@
 虞山,yu shan,2,common
 虞犯,yu fan,5,common
 虞集,yu ji,1,common
-虫,chong,55,common
+虫,chong,210,common
 虫部,chong bu,5,common
 虹,hong,59,common
 虹光,hong guang,2,common
@@ -323774,20 +323774,20 @@
 虹梅路,hong mei lu,2,common
 虹膜炎,hong mo yan,2,common
 虹霓,hong ni,5,common
-虾,xia,1,common
+虾,xia,32,common
 蚊子叮咬,wen zi ding yao,5,common
 蚊子多,wen zi duo,2,common
 蚊香盒,wen xiang he,5,common
 蚌,bang,5,common
 蚌山,bang shan,5,common
-蚕,can,2,common
+蚕,can,45,common
 蚨蝶,fu die,1,common
 蚯蚓洞,qiu yin dong,5,common
 蚵仔,he zai,5,common
 蛀洞,zhu dong,5,common
 蛄蛹,gu yong,2,common
 蛆,qu,5,common
-蛇,she,64,common
+蛇,she,110,common
 蛇信,she xin,1,common
 蛇信子,she xin zi,2,common
 蛇口,she kou,5,common
@@ -323855,12 +323855,12 @@
 蛟妾,jiao qie,1,common
 蛟河,jiao he,5,common
 蛟河市,jiao he shi,5,common
-蛤,ha,5,common
+蛤,ha,19,common
 蛤蛤,ha ha,5,common
 蛤蟆仙人,ha ma xian ren,2,common
 蛭石,zhi shi,5,common
 蛸,shao,5,common
-蛾,e,5,common
+蛾,e,12,common
 蛾摩拉,e mo la,5,common
 蛾眉粉黛,e mei fen dai,5,common
 蜀人,shu ren,5,common
@@ -323916,7 +323916,7 @@
 蜿蜒曲折,wan yan qu zhe,2,common
 蜿蜒着,wan yan zhe,2,common
 蝌子,ke zi,1,common
-蝎,xie,5,common
+蝎,xie,10,common
 蝗害,huang hai,5,common
 蝗科,huang ke,5,common
 蝙蝠洞,bian fu dong,5,common
@@ -323997,7 +323997,7 @@
 蠹害,du hai,5,common
 蠹政,du zheng,5,common
 蠹蛀,du zhu,5,common
-血,xue,111,common
+血,xue,627,common
 血中,xue zhong,5,common
 血中毒,xue zhong du,5,common
 血人,xue ren,2,common
@@ -324051,7 +324051,7 @@
 血蹄,xue ti,2,common
 血量,xue liang,61,common
 血魔,xue mo,5,common
-行,xing,139,common
+行,xing,999,common
 行一,xing yi,2,common
 行不,xing bu,5,common
 行不得也,xing bu de ye,5,common
@@ -324129,7 +324129,7 @@
 街道口,jie dao kou,2,common
 街里街坊,jie li jie fang,5,common
 街霸,jie ba,5,common
-衙,ya,5,common
+衙,ya,24,common
 衙蠹,ya du,1,common
 衡南,heng nan,5,common
 衡山路,heng shan lu,2,common
@@ -324237,7 +324237,7 @@
 表音,biao yin,5,common
 衫林,shan lin,5,common
 衫林溪,shan lin xi,5,common
-衰,shuai,59,common
+衰,shuai,121,common
 衰亡史,shuai wang shi,2,common
 衰人,shuai ren,2,common
 衰塌,shuai ta,1,common
@@ -324275,7 +324275,7 @@
 袁紫衣,yuan zi yi,2,common
 袁野,yuan ye,2,common
 袁隆平,yuan long ping,57,common
-袂,mei,5,common
+袂,mei,10,common
 袋中,dai zhong,2,common
 袋口,dai kou,5,common
 袋子包,dai zi bao,5,common
@@ -324688,7 +324688,7 @@
 裨助,bi zhu,5,common
 裨能,bi neng,2,common
 裱好,biao hao,2,common
-裳,shang,5,common
+裳,shang,18,common
 裴勇俊,pei yong jun,5,common
 裴多菲,pei duo fei,2,common
 裴家,pei jia,2,common
@@ -324733,7 +324733,7 @@
 裹胸,guo xiong,2,common
 裹起,guo qi,5,common
 裼,ti,5,common
-褐,he,5,common
+褐,he,8,common
 褐夫,he fu,1,common
 褐家鼠,he jia shu,2,common
 褐布,he bu,5,common
@@ -324759,13 +324759,13 @@
 褓母,bao mu,5,common
 褚,chu,5,common
 褡膊,da bo,1,common
-褪,tui,5,common
+褪,tui,8,common
 褪光,tui guang,5,common
 褪成,tui cheng,5,common
 褪掉,tui diao,5,common
 褪色的,tui se de,5,common
 褪黑素,tui hei su,5,common
-褶,zhe,5,common
+褶,zhe,15,common
 褶子了,zhe zi le,5,common
 褶曲,zhe qu,5,common
 褶裙,zhe qun,5,common
@@ -325316,9 +325316,9 @@
 覆着,fu zhe,5,common
 覆膜,fu mo,5,common
 覆述,fu shu,5,common
-见,jian,1,common
-觉,jue,1,common
-角,jiao,69,common
+见,jian,818,common
+觉,jue,218,common
+角,jiao,474,common
 角上,jiao shang,5,common
 角伎,jiao ji,5,common
 角位移,jiao wei yi,2,common
@@ -325346,7 +325346,7 @@
 角谷猜想,jiao gu cai xiang,5,common
 觜,zi,5,common
 觜宿,zi su,5,common
-解,jie,82,common
+解,jie,661,common
 解三角形,jie san jiao xing,2,common
 解不了,jie bu le,2,common
 解不出,jie bu chu,2,common
@@ -325416,8 +325416,8 @@
 觥令,gong ling,1,common
 觥船,gong chuan,1,common
 觥觥,gong gong,5,common
-触,chu,2,common
-言,yan,76,common
+触,chu,137,common
+言,yan,999,common
 言下之意,yan xia zhi yi,5,common
 言之,yan zhi,5,common
 言云,yan yun,5,common
@@ -325493,15 +325493,15 @@
 警策,jing ce,5,common
 警言,jing yan,5,common
 警醒的,jing xing de,2,common
-许,xu,1,common
-识,shi,1,common
-诘,ji,1,common
-说,shuo,1,common
+许,xu,195,common
+识,shi,373,common
+诘,ji,15,common
+说,shuo,722,common
 诶,ei,1,common
-读,du,1,common
-谁,shui,1,common
-调,diao,1,common
-谷,gu,66,common
+读,du,210,common
+谁,shui,22,common
+调,diao,644,common
+谷,gu,174,common
 谷中,gu zhong,2,common
 谷中谷,gu zhong gu,5,common
 谷主,gu zhu,2,common
@@ -325515,7 +325515,7 @@
 谷歌三件套,gu ge san jian tao,2,common
 谷歌地球,gu ge di qiu,5,common
 谷永,gu yong,5,common
-豁,huo,5,common
+豁,huo,45,common
 豁上,huo shang,5,common
 豁不出,huo bu chu,2,common
 豁出,huo chu,5,common
@@ -325618,7 +325618,7 @@
 貂羽,diao yu,1,common
 貂裘,diao qiu,2,common
 貂鼠,diao shu,5,common
-貉,hao,5,common
+貉,hao,13,common
 貌似不太,mao shi bu tai,2,common
 貌似不是,mao shi bu shi,2,common
 貌似不能,mao shi bu neng,2,common
@@ -325628,9 +325628,9 @@
 貌美如花,mao mei ru hua,5,common
 貌若,mao ruo,2,common
 貌若天仙,mao ruo tian xian,2,common
-贲,ben,1,common
-贾,jia,1,common
-赚,zhuan,1,common
+贲,ben,3,common
+贾,jia,12,common
+赚,zhuan,13,common
 赤伶,chi ling,2,common
 赤兔之死,chi tu zhi si,2,common
 赤名莉香,chi ming li xiang,2,common
@@ -326250,13 +326250,13 @@
 越高越好,yue gao yue hao,5,common
 越高越容易,yue gao yue rong yi,2,common
 趟趟,tang tang,2,common
-趣,qu,57,common
+趣,qu,177,common
 趣味十足,qu wei shi zu,5,common
 趣味性,qu wei xing,59,common
 趣味盎然,qu wei ang ran,2,common
 趣多多,qu duo duo,5,common
 趣配音,qu pei yin,2,common
-足,zu,71,common
+足,zu,517,common
 足三里,zu san li,5,common
 足了,zu le,5,common
 足以自慰,zu yi zi wei,5,common
@@ -326815,7 +326815,7 @@
 蹈入,dao ru,5,common
 蹈歌,dao ge,1,common
 蹈道,dao dao,1,common
-蹊,qi,5,common
+蹊,qi,19,common
 蹋鞠,ta ju,1,common
 蹙然,cu ran,1,common
 蹙眉,cu mei,5,common
@@ -326873,7 +326873,7 @@
 蹲防,dun fang,2,common
 躁佻,zao tiao,1,common
 躐胡,lie hu,1,common
-身,shen,83,common
+身,shen,999,common
 身世浮沉雨打萍,shen shi fu chen yu da ping,2,common
 身亡,shen wang,56,common
 身份不明,shen fen bu ming,2,common
@@ -326983,9 +326983,9 @@
 躺着呢,tang zhe ne,2,common
 躺船,tang chuan,1,common
 躺躺,tang tang,5,common
-车,che,1,common
-轧,ya,1,common
-辗,nian,1,common
+车,che,999,common
+轧,ya,20,common
+辗,nian,13,common
 辛丑,xin chou,5,common
 辛丑年,xin chou nian,2,common
 辛亥,xin hai,5,common
@@ -327028,7 +327028,7 @@
 辛集市,xin ji shi,5,common
 辜振甫,gu zhen fu,5,common
 辜濂松,gu lian song,5,common
-辟,pi,5,common
+辟,pi,66,common
 辣不辣,la bu la,2,common
 辣呼呼,la hu hu,5,common
 辣哈布,la ha bu,2,common
@@ -327191,8 +327191,8 @@
 返院,fan yuan,2,common
 返魂,fan hun,1,common
 迕目,wu mu,1,common
-还,hai,1,common
-这,zhe,1,common
+还,hai,238,common
+这,zhe,94,common
 迥不相同,jiong bu xiang tong,5,common
 迥若,jiong ruo,5,common
 迥迥,jiong jiong,1,common
@@ -327220,7 +327220,7 @@
 迪迦,di jia,2,common
 迪迪,di di,2,common
 迪雅巴克,di ya ba ke,2,common
-迫,po,55,common
+迫,po,162,common
 迫不,po bu,5,common
 迫不期待,po bu qi dai,5,common
 迫切希望,po qie xi wang,5,common
@@ -327290,11 +327290,11 @@
 迷途羔羊,mi tu gao yang,2,common
 迷障,mi zhang,2,common
 迷魂香,mi hun xiang,5,common
-迸,beng,5,common
+迸,beng,14,common
 迸出,beng chu,5,common
 迸出去,beng chu qu,5,common
 迸迸,beng beng,1,common
-追,zhui,82,common
+追,zhui,282,common
 追上,zhui shang,59,common
 追上去,zhui shang qu,5,common
 追下,zhui xia,5,common
@@ -327815,7 +327815,7 @@
 速配,su pei,5,common
 速降,su jiang,2,common
 速限,su xian,5,common
-造,zao,78,common
+造,zao,437,common
 造不了,zao bu le,2,common
 造不出,zao bu chu,5,common
 造不起,zao bu qi,2,common
@@ -327858,7 +327858,7 @@
 造酒,zao jiu,5,common
 造雪,zao xue,2,common
 造麴,zao qu,5,common
-逢,feng,59,common
+逢,feng,81,common
 逢世,feng shi,1,common
 逢人,feng ren,2,common
 逢低,feng di,5,common
@@ -327958,7 +327958,7 @@
 遇良人,yu liang ren,2,common
 遇阻,yu zu,2,common
 遇雨,yu yu,5,common
-遍,bian,70,common
+遍,bian,93,common
 遍及全球,bian ji quan qiu,2,common
 遍告,bian gao,1,common
 遍地都是,bian di dou shi,5,common
@@ -328077,7 +328077,7 @@
 道高一尺,dao gao yi chi,5,common
 道高一尺魔高一丈,dao gao yi chi mo gao yi zhang,2,common
 道高益安,dao gao yi an,5,common
-遗,yi,1,common
+遗,yi,324,common
 遘疾,gou ji,1,common
 遛了,liu le,2,common
 遛了一圈,liu le yi quan,2,common
@@ -328162,7 +328162,7 @@
 遽下,ju xia,5,common
 遽增,ju zeng,5,common
 遽退,ju tui,1,common
-避,bi,58,common
+避,bi,164,common
 避一避,bi yi bi,5,common
 避不了,bi bu le,2,common
 避不作答,bi bu zuo da,5,common
@@ -328501,7 +328501,7 @@
 邦媛,bang yuan,1,common
 邦德,bang de,5,common
 邦迪,bang di,5,common
-邪,xie,60,common
+邪,xie,117,common
 邪不可干,xie bu ke gan,2,common
 邪典,xie dian,5,common
 邪命,xie ming,5,common
@@ -329328,7 +329328,7 @@
 里米尼,li mi ni,2,common
 里美,li mei,5,common
 里路,li lu,5,common
-重,zhong,111,common
+重,zhong,999,common
 重上,zhong shang,2,common
 重下,zhong xia,2,common
 重不重,zhong bu zhong,2,common
@@ -329805,19 +329805,19 @@
 鏖糟,ao zao,1,common
 鑫茂科技,xin mao ke ji,5,common
 鑫鑫,xin xin,2,common
-钥,yao,1,common
+钥,yao,28,common
 钭,tou,1,common
 钯,ba,1,common
 钿,dian,1,common
-铅,qian,1,common
+铅,qian,30,common
 铊,ta,1,common
-铛,dang,1,common
-铣,xi,1,common
+铛,dang,8,common
+铣,xi,6,common
 铫,diao,1,common
-镐,gao,1,common
+镐,gao,4,common
 镦,dui,1,common
-长,zhang,1,common
-阂,he,1,common
+长,zhang,999,common
+阂,he,9,common
 阚,han,1,common
 阜南,fu nan,5,common
 阜城,fu cheng,5,common
@@ -329995,7 +329995,7 @@
 阻隔性,zu ge xing,2,common
 阻雨,zu yu,5,common
 阽,dian,5,common
-阿,a,116,common
+阿,a,122,common
 阿三,a san,5,common
 阿丹,a dan,5,common
 阿九,a jiu,2,common
@@ -330295,10 +330295,10 @@
 附送品,fu song pin,5,common
 附院,fu yuan,5,common
 附魔,fu mo,57,common
-陆,lu,1,common
+陆,lu,133,common
 陋居,lou ju,5,common
 陋屋,lou wu,5,common
-陌,mo,5,common
+陌,mo,27,common
 陌上,mo shang,5,common
 陌上桑,mo shang sang,5,common
 陌拜,mo bai,5,common
@@ -330311,7 +330311,7 @@
 陌生男人,mo sheng nan ren,2,common
 陌生的,mo sheng de,60,common
 陌陌,mo mo,60,common
-降,jiang,71,common
+降,jiang,275,common
 降一降,jiang yi jiang,2,common
 降三世,jiang san shi,5,common
 降三世明王,jiang san shi ming wang,5,common
@@ -330556,7 +330556,7 @@
 陪陪父母,pei pei fu mu,2,common
 陵川,ling chuan,5,common
 陵水,ling shui,5,common
-陶,tao,62,common
+陶,tao,76,common
 陶侃,tao kan,2,common
 陶偶,tao ou,1,common
 陶冶性情,tao ye xing qing,5,common
@@ -330614,7 +330614,7 @@
 隋朝人,sui chao ren,5,common
 隋末,sui mo,5,common
 隋末唐初,sui mo tang chu,2,common
-隔,ge,63,common
+隔,ge,150,common
 隔一年,ge yi nian,2,common
 隔一段,ge yi duan,2,common
 隔上,ge shang,5,common
@@ -330678,8 +330678,8 @@
 隧道症,sui dao zheng,5,common
 隳好,hui hao,1,common
 隼,sun,5,common
-隽,juan,5,common
-雀,que,55,common
+隽,juan,8,common
+雀,que,76,common
 雀噪,que zao,5,common
 雀姬,que ji,2,common
 雀巢,que chao,5,common
@@ -330962,7 +330962,7 @@
 雪雪,xue xue,5,common
 雪鞋,xue xie,5,common
 雯雯,wen wen,5,common
-零,ling,69,common
+零,ling,210,common
 零一,ling yi,2,common
 零上,ling shang,2,common
 零下,ling xia,55,common
@@ -331085,7 +331085,7 @@
 雷鬼,lei gui,5,common
 雹暴,bao bao,5,common
 雹霰,bao xian,5,common
-需,xu,86,common
+需,xu,123,common
 需不需,xu bu xu,2,common
 需不需要,xu bu xu yao,57,common
 需交,xu jiao,2,common
@@ -331221,7 +331221,7 @@
 霞姐,xia jie,2,common
 霞山,xia shan,5,common
 霞浦,xia pu,5,common
-露,lu,70,common
+露,lu,272,common
 露一下,lu yi xia,5,common
 露乳,lu ru,2,common
 露了,lu le,5,common
@@ -331265,8 +331265,8 @@
 霸道的,ba dao de,5,common
 霸陵折柳,ba ling zhe liu,2,common
 霸面,ba mian,2,common
-霾,mai,5,common
-青,qing,80,common
+霾,mai,7,common
+青,qing,501,common
 青丹,qing dan,1,common
 青冢,qing zhong,5,common
 青口,qing kou,2,common
@@ -331382,7 +331382,7 @@
 青青子衿,qing qing zi jin,2,common
 青青河畔草,qing qing he pan cao,2,common
 青青草原,qing qing cao yuan,5,common
-靓,jing,1,common
+靓,jing,9,common
 靖哥哥,jing ge ge,2,common
 靖宇,jing yu,5,common
 靖安,jing an,5,common
@@ -331813,7 +331813,7 @@
 面部的,mian bu de,5,common
 面部表情,mian bu biao qing,5,common
 面霜,mian shuang,5,common
-革,ge,56,common
+革,ge,205,common
 革了,ge le,5,common
 革吉,ge ji,5,common
 革名,ge ming,1,common
@@ -331858,7 +331858,7 @@
 靴後跟,xue hou gen,5,common
 靴掖子,xue ye zi,5,common
 靶向,ba xiang,5,common
-鞋,xie,71,common
+鞋,xie,127,common
 鞋包,xie bao,5,common
 鞋印,xie yin,5,common
 鞋履,xie lv,5,common
@@ -331930,12 +331930,12 @@
 音量控制,yin liang kong zhi,2,common
 韶山,shao shan,5,common
 韶山市,shao shan shi,5,common
-顿,dun,1,common
-颈,jing,1,common
+顿,dun,103,common
+颈,jing,46,common
 颉,jie,1,common
-颌,he,1,common
-颤,chan,1,common
-食,shi,74,common
+颌,he,7,common
+颤,chan,53,common
+食,shi,553,common
 食之,shi zhi,5,common
 食人妖,shi ren yao,2,common
 食人族,shi ren zu,5,common
@@ -332202,8 +332202,8 @@
 香香的,xiang xiang de,5,common
 香香酥酥,xiang xiang su su,5,common
 香鼬,xiang you,5,common
-驮,tuo,1,common
-骑,qi,1,common
+驮,tuo,9,common
+骑,qi,75,common
 骠,biao,1,common
 骨刻,gu ke,5,common
 骨器,gu qi,5,common
@@ -332713,7 +332713,7 @@
 魂姿,hun zi,2,common
 魂系列,hun xi lie,5,common
 魂都,hun dou,2,common
-魄,po,5,common
+魄,po,85,common
 魅力值,mei li zhi,2,common
 魅力十足,mei li shi zu,5,common
 魅力四射,mei li si she,5,common
@@ -332815,9 +332815,9 @@
 魔鬼城,mo gui cheng,2,common
 魔鬼筋肉人,mo gui jin rou ren,2,common
 魔鬼般,mo gui ban,2,common
-鸟,niao,1,common
-鹄,gu,1,common
-鹘,gu,1,common
+鸟,niao,146,common
+鹄,gu,8,common
+鹘,gu,3,common
 鹿丸,lu wan,5,common
 鹿名,lu ming,5,common
 鹿城,lu cheng,5,common
@@ -332852,7 +332852,7 @@
 麝香鹿,she xiang lu,5,common
 麝鼠,she shu,5,common
 麟洛,lin luo,5,common
-麦,mai,1,common
+麦,mai,98,common
 麴,qu,5,common
 麴生,qu sheng,5,common
 麴秀才,qu xiu cai,5,common
@@ -332955,7 +332955,7 @@
 黏附性,nian fu xing,5,common
 黏黏,nian nian,5,common
 黏黏的,nian nian de,2,common
-黑,hei,115,common
+黑,hei,455,common
 黑中介,hei zhong jie,5,common
 黑了,hei le,57,common
 黑了吧,hei le ba,2,common
@@ -333295,6 +333295,6 @@
 鼻黏膜炎,bi nian mo yan,5,common
 鼾症,han zheng,2,common
 鼾音,han yin,5,common
-齐,qi,1,common
-龈,ken,1,common
-龟,gui,1,common
+齐,qi,193,common
+龈,ken,3,common
+龟,gui,37,common

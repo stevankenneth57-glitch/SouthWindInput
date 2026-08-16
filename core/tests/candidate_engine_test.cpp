@@ -79,3 +79,47 @@ TEST(CandidateEngine, NoMatchReturnsEmpty) {
   CandidateEngine eng(dict);
   EXPECT_TRUE(eng.Query("zhzhzh", 10).empty());
 }
+
+// 简拼：首字母序列匹配（搜狗式联想）
+TEST(CandidateEngine, InitialsMatchPhrase) {
+  InMemoryDictionary dict(MakeDict());
+  CandidateEngine eng(dict);
+  // "nh" 不是合法音节串，应走简拼：你好(nh)/您好(nh)
+  auto cands = eng.Query("nh", 10);
+  ASSERT_FALSE(cands.empty());
+  EXPECT_EQ(cands[0].word, "您好");  // 600 高于 你好(500)
+  bool has_nihao = false;
+  for (const auto& c : cands) {
+    if (c.word == "你好") has_nihao = true;
+  }
+  EXPECT_TRUE(has_nihao);
+}
+
+// 简拼：单字母输入（非合法音节）全部走简拼，按词频排序
+TEST(CandidateEngine, InitialsSingleLetterSorted) {
+  InMemoryDictionary dict(MakeDict());
+  CandidateEngine eng(dict);
+  auto cands = eng.Query("n", 10);
+  ASSERT_FALSE(cands.empty());
+  // "n" 不是合法音节 → 全拼前缀为空，简拼组按词频降序：你(800) 您好(600) 你好(500)…
+  EXPECT_EQ(cands[0].word, "你");
+  bool has_nihao = false, has_ninhao = false, has_nihaoya = false;
+  for (size_t i = 0; i < cands.size(); ++i) {
+    if (cands[i].word == "你好") has_nihao = true;
+    if (cands[i].word == "您好") has_ninhao = true;
+    if (cands[i].word == "你好呀") has_nihaoya = true;
+  }
+  EXPECT_TRUE(has_nihao && has_ninhao && has_nihaoya);
+}
+
+// 简拼去重：同一词条全拼+简拼同时命中只保留一次
+TEST(CandidateEngine, InitialsDedup) {
+  InMemoryDictionary dict(MakeDict());
+  CandidateEngine eng(dict);
+  auto cands = eng.Query("n", 10);
+  int ni_count = 0;
+  for (const auto& c : cands) {
+    if (c.word == "你") ni_count++;
+  }
+  EXPECT_EQ(ni_count, 1);  // 你 全拼命中后简拼不再重复
+}

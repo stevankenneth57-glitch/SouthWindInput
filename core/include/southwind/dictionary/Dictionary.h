@@ -25,6 +25,11 @@ class Dictionary {
   // limit：最多返回条数（0 = 不限）；内部按词频降序取 top（避免全量排序）
   virtual std::vector<WordEntry> LookupPrefix(const std::string& syllable_prefix,
                                               size_t limit = 0) const = 0;
+
+  // 首字母（简拼）前缀匹配：pinyin 首字母序列（"ni hao" → "nh"）以 initials 开头
+  // 例：LookupInitialPrefix("nh") → 你好/内耗/年华…（搜狗式简拼联想）
+  virtual std::vector<WordEntry> LookupInitialPrefix(const std::string& initials,
+                                                     size_t limit = 0) const = 0;
 };
 
 // 二进制序列化工具（加速启动加载：73万词 CSV 解析 ~6s，bin 读取 <200ms）

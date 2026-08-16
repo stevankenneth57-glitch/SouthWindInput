@@ -66,7 +66,26 @@ std::vector<Candidate> CandidateEngine::Query(const std::string& syllable_seq, s
     }
   }
 
-  // 3) 分页切片
+  // 3) 简拼匹配（无空格输入）：首字母序列前缀（搜狗式联想）
+  //    例：seq="nh" → 匹配 pinyin 首字母序列以 "nh" 开头的词条（你好/内耗/年华…）
+  //    例：seq="l" → 匹配首字母 l 开头的词条（了/里/来… + 了解/联系/领导…）
+  //    简拼候选排在全拼候选之后（全拼精确/前缀优先，简拼补足）
+  if (!syllable_seq.empty() && syllable_seq.find(' ') == std::string::npos) {
+    auto initials = dict_.LookupInitialPrefix(syllable_seq, 100);
+    std::stable_sort(initials.begin(), initials.end(),
+                     [&](const dict::WordEntry& a, const dict::WordEntry& b) {
+                       return effFreq(a.word, a.frequency) > effFreq(b.word, b.frequency);
+                     });
+    for (const auto& e : initials) {
+      const bool dup = std::any_of(out.begin(), out.end(),
+                                   [&](const Candidate& c) { return c.word == e.word; });
+      if (!dup) {
+        out.push_back({e.word, e.pinyin, e.frequency});
+      }
+    }
+  }
+
+  // 4) 分页切片
   const size_t start = page * limit;
   if (start >= out.size()) {
     return {};

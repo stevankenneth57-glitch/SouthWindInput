@@ -189,6 +189,7 @@ InMemoryDictionary::InMemoryDictionary(std::vector<WordEntry> entries, bool alre
   if (!already_sorted) {
     Sort();
   }
+  BuildInitialIndex();
 }
 
 void InMemoryDictionary::Sort() {
@@ -258,6 +259,67 @@ std::vector<WordEntry> InMemoryDictionary::LookupPrefix(const std::string& sylla
     }
   }
   // 按词频降序取 top（避免字典序截断把高频词挤掉）
+  if (limit > 0 && out.size() > limit) {
+    std::partial_sort(out.begin(), out.begin() + static_cast<ptrdiff_t>(limit), out.end(),
+                      [](const WordEntry& a, const WordEntry& b) {
+                        return a.frequency > b.frequency;
+                      });
+    out.resize(limit);
+  }
+  return out;
+}
+
+void InMemoryDictionary::BuildInitialIndex() {
+  initial_index_.clear();
+  initial_index_.reserve(sorted_.size());
+  for (size_t i = 0; i < sorted_.size(); ++i) {
+    initial_index_.emplace_back(InitialsOf(sorted_[i].pinyin), i);
+  }
+  std::stable_sort(initial_index_.begin(), initial_index_.end(),
+                   [](const std::pair<std::string, size_t>& a,
+                      const std::pair<std::string, size_t>& b) {
+                     return a.first < b.first;
+                   });
+}
+
+std::string InMemoryDictionary::InitialsOf(const std::string& pinyin) {
+  std::string out;
+  size_t pos = 0;
+  while (pos < pinyin.size()) {
+    const size_t sp = pinyin.find(' ', pos);
+    const std::string syl =
+        pinyin.substr(pos, sp == std::string::npos ? std::string::npos : sp - pos);
+    if (!syl.empty()) {
+      out += static_cast<char>(syl[0]);
+    }
+    if (sp == std::string::npos) break;
+    pos = sp + 1;
+  }
+  return out;
+}
+
+std::vector<WordEntry> InMemoryDictionary::LookupInitialPrefix(const std::string& initials,
+                                                               size_t limit) const {
+  std::vector<WordEntry> out;
+  if (initials.empty()) {
+    return out;
+  }
+  // 二分定位第一个首字母序列 >= initials 的词条
+  const auto cmp = [](const std::pair<std::string, size_t>& p, const std::string& key) {
+    return p.first < key;
+  };
+  auto it = std::lower_bound(initial_index_.begin(), initial_index_.end(), initials, cmp);
+  for (; it != initial_index_.end(); ++it) {
+    const std::string& key = it->first;
+    if (key.size() >= initials.size() &&
+        key.compare(0, initials.size(), initials) == 0) {
+      out.push_back(sorted_[it->second]);
+    } else if (key.size() >= initials.size() &&
+               key.compare(0, initials.size(), initials) > 0) {
+      // 已越过 initials 区间
+      break;
+    }
+  }
   if (limit > 0 && out.size() > limit) {
     std::partial_sort(out.begin(), out.begin() + static_cast<ptrdiff_t>(limit), out.end(),
                       [](const WordEntry& a, const WordEntry& b) {
