@@ -425,13 +425,13 @@ int wmain() {
   ReportText(L"actual", text);
   check(L"6. backspace x2 -> 'nih'", text == L"你好你好nihaonih");
 
-  // 7) 部分消费：nihao 选「你」（index 3 = 按 4），剩余 "hao" 继续组合
+  // 7) 部分消费：nihao 选「你」（index 6 = 按 7），剩余 "hao" 继续组合
   press(VK_ESCAPE);  // 清掉残留组合
   typeText("nihao");
-  press('4');
+  press('7');
   text = StoreText(store);
   ReportText(L"actual", text);
-  check(L"7. press 4 -> 你 + remaining hao", text == L"你好你好nihao你hao");
+  check(L"7. press 7 -> 你 + remaining hao", text == L"你好你好nihao你hao");
 
   // 8) 剩余音节选词：按 1 → "好"
   press('1');
