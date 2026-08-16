@@ -63,5 +63,10 @@ int main() {
   top("shanghai", 3);  // 上海
   top("zhong", 6);     // 中 🀄
   top("shi", 6);       // 是 ⑩
+  // === 口语词验证（翻页选词根因）===
+  top("zhegeci", 4);   // 这个词
+  top("buzhidao", 3);  // 不知道
+  top("weishenme", 3); // 为什么
+  top("zenmeban", 3);  // 怎么办
   return 0;
 }

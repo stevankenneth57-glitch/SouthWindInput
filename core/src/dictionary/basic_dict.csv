@@ -248567,7 +248567,7 @@
 好的,hao de,876,common
 收到,shou dao,965,common
 知道啦,zhi dao la,872,common
-没问题,mei wen ti,616,common
+没问题,mei wen ti,920,common
 词库,ci ku,910,common
 输入法,shu ru fa,866,common
 候选,hou xuan,764,common
@@ -252739,7 +252739,7 @@
 不知能不能,bu zhi neng bu neng,2,common
 不知趣,bu zhi qu,2,common
 不知足,bu zhi zu,5,common
-不知道,bu zhi dao,165,common
+不知道,bu zhi dao,940,common
 不知道他,bu zhi dao ta,56,common
 不知道你,bu zhi dao ni,2,common
 不知道呀,bu zhi dao ya,2,common
@@ -333456,3 +333456,35 @@ QAQ,qaq,900,emoji
 宁波,ning bo,760,common
 无锡,wu xi,760,common
 佛山,fo shan,760,common
+这个词,zhe ge ci,920,common
+那个词,na ge ci,890,common
+一个词,yi ge ci,890,common
+两个字,liang ge zi,880,common
+几个人,ji ge ren,890,common
+每个人,mei ge ren,880,common
+这个人,zhe ge ren,900,common
+那个人,na ge ren,890,common
+三个人,san ge ren,880,common
+几个词,ji ge ci,860,common
+每个词,mei ge ci,860,common
+这个地方,zhe ge di fang,880,common
+那个地方,na ge di fang,880,common
+这个问题,zhe ge wen ti,900,common
+那个问题,na ge wen ti,880,common
+这件事,zhe jian shi,900,common
+这些话,zhe xie hua,860,common
+那些话,na xie hua,850,common
+什么时候,shen me shi hou,930,common
+什么东西,shen me dong xi,900,common
+什么地方,shen me di fang,890,common
+怎么回事,zen me hui shi,900,common
+怎么办,zen me ban,920,common
+怎么啦,zen me la,880,common
+怎么了,zen me le,910,common
+有没有,you mei you,930,common
+对不对,dui bu dui,890,common
+会不会,hui bu hui,900,common
+干什么,gan shen me,920,common
+这样子,zhe yang zi,900,common
+到时候,dao shi hou,910,common
+没事儿,mei shi er,880,common
