@@ -2,6 +2,9 @@
 
 #include <windowsx.h>
 
+// DLL 实例句柄（dllmain.cpp 定义）
+extern HINSTANCE g_hInst;
+
 namespace {
 
 // 模拟测试环境：不显示真实窗口（SW_SIM_TEST=1 时）
@@ -44,7 +47,7 @@ HWND StatusBar::Create(HINSTANCE hInst) {
                        DEFAULT_PITCH | FF_DONTCARE, L"Microsoft YaHei UI");
 
   m_hwnd = CreateWindowExW(WS_EX_TOPMOST | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE,
-                           L"SouthWindStatusBar", L"", WS_POPUP, 0, 0, 96, 28, nullptr,
+                           L"SouthWindStatusBar", L"", WS_POPUP, 0, 0, 120, 28, nullptr,
                            nullptr, hInst, this);
   if (m_hwnd != nullptr) {
     SetWindowLongPtrW(m_hwnd, GWLP_USERDATA, reinterpret_cast<LONG_PTR>(this));
@@ -113,8 +116,37 @@ void StatusBar::OnPaint(HWND hwnd) {
   RECT rcWidth = {48, 0, 92, rcClient.bottom};
   DrawTextW(dc, width, -1, &rcWidth, DT_SINGLELINE | DT_VCENTER | DT_CENTER);
 
+  // 设置按钮 ⚙（右侧）
+  SetTextColor(dc, RGB(0x6b, 0x72, 0x80));
+  RECT rcGear = {92, 0, 118, rcClient.bottom};
+  DrawTextW(dc, L"⚙", -1, &rcGear, DT_SINGLELINE | DT_VCENTER | DT_CENTER);
+
   SelectObject(dc, old);
   EndPaint(hwnd, &ps);
+}
+
+void StatusBar::LaunchSettings() {
+  // 设置窗口与 DLL 同目录（build/tsf/settings.exe），找不到则试上一级 build\settings.exe
+  wchar_t dllPath[MAX_PATH] = {};
+  if (g_hInst != nullptr) {
+    GetModuleFileNameW(g_hInst, dllPath, MAX_PATH);
+  } else {
+    GetModuleFileNameW(nullptr, dllPath, MAX_PATH);
+  }
+  wchar_t* slash = wcsrchr(dllPath, L'\\');
+  if (slash != nullptr) *slash = L'\0';
+  std::wstring exe = std::wstring(dllPath) + L"\\settings.exe";
+  if (GetFileAttributesW(exe.c_str()) == INVALID_FILE_ATTRIBUTES) {
+    exe = std::wstring(dllPath) + L"\\..\\settings.exe";
+  }
+  STARTUPINFOW si = {};
+  si.cb = sizeof(si);
+  PROCESS_INFORMATION pi = {};
+  if (CreateProcessW(exe.c_str(), nullptr, nullptr, nullptr, FALSE, 0, nullptr, nullptr,
+                     &si, &pi)) {
+    CloseHandle(pi.hThread);
+    CloseHandle(pi.hProcess);
+  }
 }
 
 LRESULT CALLBACK StatusBar::WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam) {
@@ -128,6 +160,17 @@ LRESULT CALLBACK StatusBar::WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM l
       break;
     case WM_MOUSEACTIVATE:
       return MA_NOACTIVATE;
+    case WM_LBUTTONDOWN: {
+      if (self != nullptr) {
+        const int x = GET_X_LPARAM(lParam);
+        // 右侧 ⚙ 区域（92-118）
+        if (x >= 92 && x <= 118) {
+          self->LaunchSettings();
+          return 0;
+        }
+      }
+      break;
+    }
     default:
       break;
   }

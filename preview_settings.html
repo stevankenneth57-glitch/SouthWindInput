@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>南风输入法 — 设置面板预览（快捷键配置）</title>
+<style>
+  :root {
+    --primary: #1a73e8;
+    --primary-dark: #0d47a1;
+    --primary-light: #e3f2fd;
+    --bg: #f5f7fa;
+    --border: #d0d7de;
+    --text: #1f2937;
+    --text-2: #6b7280;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif; background: var(--bg); color: var(--text); padding: 24px; }
+  .page-title { font-size: 24px; font-weight: 600; margin-bottom: 4px; }
+  .page-sub { font-size: 14px; color: var(--text-2); margin-bottom: 20px; }
+  .note { background: #fff8e6; border: 1px solid #f0d98c; border-radius: 6px; padding: 10px 14px; font-size: 13px; margin-bottom: 20px; }
+  .note b { color: #8a6d1a; }
+
+  /* 模拟桌面：状态条 */
+  .desktop { background: #e8eaed; border: 1px solid var(--border); border-radius: 8px; padding: 28px; margin-bottom: 16px; position: relative; }
+  .desktop .label { position: absolute; top: -10px; left: 12px; background: var(--bg); padding: 0 6px; font-size: 12px; color: var(--text-2); }
+  .statusbar { position: absolute; top: 20px; left: 50%; transform: translateX(-50%); background: #fff; border: 1px solid var(--border); border-radius: 4px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); display: inline-flex; align-items: center; font-size: 13px; padding: 4px 6px; gap: 8px; user-select: none; }
+  .statusbar .seg { padding: 2px 8px; border-radius: 3px; cursor: pointer; }
+  .statusbar .seg:hover { background: var(--primary-light); }
+  .statusbar .sep { width: 1px; height: 16px; background: var(--border); }
+  .statusbar .gear { padding: 2px 6px; cursor: pointer; border-radius: 3px; color: var(--text-2); font-size: 14px; }
+  .statusbar .gear:hover { background: var(--primary-light); color: var(--primary); }
+  .statusbar .tip { position: absolute; bottom: -26px; left: 50%; transform: translateX(-50%); background: #333; color: #fff; font-size: 11px; padding: 3px 10px; border-radius: 3px; white-space: nowrap; display: none; }
+  .statusbar .gear:hover .tip { display: block; }
+
+  /* 模拟记事本（设置窗口出现在它旁边） */
+  .notepad { background: #fff; border: 1px solid var(--border); border-radius: 4px; min-height: 160px; margin-top: 34px; position: relative; }
+  .notepad .titlebar { padding: 5px 12px; border-bottom: 1px solid var(--border); font-size: 12px; color: var(--text-2); display: flex; justify-content: space-between; }
+  .notepad .body { padding: 12px 16px; font-size: 15px; color: #9aa0a6; }
+
+  /* 设置窗口（浮层） */
+  .settings { background: #fff; border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); width: 400px; position: absolute; top: 70px; left: 50%; margin-left: -200px; z-index: 10; display: none; }
+  .settings.show { display: block; }
+  .settings .s-title { padding: 12px 16px; border-bottom: 1px solid var(--border); font-size: 15px; font-weight: 600; display: flex; justify-content: space-between; align-items: center; }
+  .settings .s-title .x { cursor: pointer; color: var(--text-2); font-size: 16px; padding: 0 4px; }
+  .settings .s-title .x:hover { color: var(--text); }
+  .settings .s-body { padding: 8px 16px 16px; }
+  .row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #f0f2f5; }
+  .row:last-child { border-bottom: none; }
+  .row .name { font-size: 14px; }
+  .row .name .desc { display: block; font-size: 12px; color: var(--text-2); margin-top: 2px; }
+  .row .val { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+  .keybtn { padding: 4px 12px; border: 1px solid var(--border); border-radius: 4px; font-size: 13px; cursor: pointer; background: #fff; color: var(--text); }
+  .keybtn:hover { border-color: var(--primary); color: var(--primary); }
+  .keybtn.sel { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .keybtn.rec::after { content: " ✓ 推荐"; font-size: 11px; opacity: 0.85; }
+  .keybtn.fixed { background: var(--bg); color: var(--text-2); cursor: default; }
+  .s-foot { padding: 12px 16px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; }
+  .btn { padding: 7px 18px; border: 1px solid var(--border); border-radius: 4px; background: #fff; font-size: 14px; cursor: pointer; }
+  .btn:hover { border-color: var(--primary); color: var(--primary); }
+  .btn.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn.primary:hover { background: var(--primary-dark); color: #fff; }
+  .saved-toast { position: absolute; bottom: 20px; right: 24px; background: #2e7d32; color: #fff; font-size: 13px; padding: 8px 16px; border-radius: 4px; display: none; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 4px; }
+  .card { background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 16px 20px; }
+  .card h3 { font-size: 16px; font-weight: 600; margin-bottom: 10px; }
+  .card p { font-size: 13px; color: var(--text-2); line-height: 1.6; margin-bottom: 8px; }
+  .card .example { background: var(--bg); border-radius: 4px; padding: 8px 12px; font-size: 13px; }
+  .card .example b { color: var(--primary-dark); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+  th, td { border: 1px solid var(--border); padding: 6px 10px; text-align: left; }
+  th { background: var(--bg); font-weight: 500; }
+  .kbd { display: inline-block; padding: 1px 8px; border: 1px solid var(--border); border-bottom-width: 2px; border-radius: 4px; background: #fff; font-size: 13px; font-family: Consolas, monospace; }
+</style>
+</head>
+<body>
+
+<div class="page-title">南风输入法 · 设置面板预览</div>
+<div class="page-sub">状态条设置按钮 + 快捷键配置（语音热键可换）— 确认后再动代码</div>
+
+<div class="note"><b>交互说明：</b>下方模拟了输入法状态条（中/英 · 全/半角）——右侧新增 <b>⚙ 设置按钮</b>。点它弹出设置窗口，可修改语音输入热键（按住说话）；中英/全半角/翻页键当前固定，后续版本可放开。</div>
+
+<div class="desktop">
+  <span class="label">模拟桌面（状态条 + 记事本）</span>
+  <div class="statusbar" id="statusbar">
+    <span class="seg">中</span>
+    <span class="seg">全</span>
+    <span class="sep"></span>
+    <span class="gear" id="gearBtn">⚙<span class="tip">打开设置</span></span>
+  </div>
+  <div class="notepad">
+    <div class="titlebar"><span>记事本</span><span>—</span></div>
+    <div class="body" id="notepadText">（按住 F8 说话，松开会自动把文字输入到这里）</div>
+  </div>
+
+  <div class="settings" id="settingsBox">
+    <div class="s-title">南风输入法 · 设置<span class="x" onclick="closeSettings()">✕</span></div>
+    <div class="s-body">
+      <div class="row">
+        <span class="name">语音输入热键<span class="desc">按住说话，松开自动出字（全局生效）</span></span>
+        <span class="val" id="hotkeyGroup">
+          <span class="keybtn rec" data-k="F8" onclick="pickHotkey(this)">F8</span>
+          <span class="keybtn" data-k="F9" onclick="pickHotkey(this)">F9</span>
+          <span class="keybtn" data-k="Insert" onclick="pickHotkey(this)">Insert</span>
+          <span class="keybtn" data-k="Scroll Lock" onclick="pickHotkey(this)">Scroll Lock</span>
+          <span class="keybtn" data-k="F1" onclick="pickHotkey(this)">F1</span>
+        </span>
+      </div>
+      <div class="row">
+        <span class="name">中英切换<span class="desc">当前固定</span></span>
+        <span class="val"><span class="keybtn fixed"><span class="kbd">Shift</span></span></span>
+      </div>
+      <div class="row">
+        <span class="name">全/半角切换<span class="desc">当前固定</span></span>
+        <span class="val"><span class="keybtn fixed"><span class="kbd">Shift</span> + <span class="kbd">Space</span></span></span>
+      </div>
+      <div class="row">
+        <span class="name">候选翻页<span class="desc">当前固定（搜狗惯例）</span></span>
+        <span class="val"><span class="keybtn fixed"><span class="kbd">+</span> / <span class="kbd">-</span></span></span>
+      </div>
+    </div>
+    <div class="s-foot">
+      <button class="btn" onclick="closeSettings()">取消</button>
+      <button class="btn primary" onclick="saveSettings()">保存设置</button>
+    </div>
+  </div>
+
+  <div class="saved-toast" id="toast">✓ 已保存到设置文件（%APPDATA%\SouthWindInput\settings.json）</div>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <h3>为什么默认 F8？</h3>
+    <table>
+      <tr><th>按键</th><th>浏览器占用</th><th>结论</th></tr>
+      <tr><td><span class="kbd">F1</span></td><td>帮助（抢输入）</td><td>✗ 弃用</td></tr>
+      <tr><td><span class="kbd">F8</span></td><td>无功能</td><td>✅ 默认</td></tr>
+      <tr><td><span class="kbd">F9</span></td><td>无功能</td><td>备选</td></tr>
+      <tr><td><span class="kbd">Insert</span></td><td>无功能</td><td>备选</td></tr>
+      <tr><td><span class="kbd">Scroll Lock</span></td><td>无功能</td><td>备选</td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h3>设置怎么落地？</h3>
+    <div class="example">
+      <b>状态条</b> 右侧加 ⚙ 按钮 → 启动设置窗口<br>
+      <b>设置存储</b>：<code>%APPDATA%\SouthWindInput\settings.json</code><br>
+      <b>语音热键</b>：voice_ptt 启动时读配置，全局生效<br>
+      <b>改完即生效</b>：设置窗口保存后，运行中的 voice_ptt 按新键工作
+    </div>
+    <p>本次可配置：语音输入热键。中英/全半角/翻页暂固定（后续放开）。</p>
+  </div>
+</div>
+
+<script>
+let picked = "F8";
+function pickHotkey(el) {
+  picked = el.dataset.k;
+  document.querySelectorAll("#hotkeyGroup .keybtn").forEach(b => b.classList.remove("sel"));
+  el.classList.add("sel");
+}
+function openSettings() { document.getElementById("settingsBox").classList.add("show"); }
+function closeSettings() { document.getElementById("settingsBox").classList.remove("show"); }
+function saveSettings() {
+  closeSettings();
+  const t = document.getElementById("toast");
+  t.style.display = "block";
+  document.getElementById("notepadText").textContent =
+    "（设置已保存：按住 " + picked + " 说话，松开自动输入文字）";
+  setTimeout(() => t.style.display = "none", 2600);
+}
+document.getElementById("gearBtn").addEventListener("click", openSettings);
+</script>
+
+</body>
+</html>
