@@ -56,5 +56,12 @@ int main() {
   top("qaq", 3);     // QAQ
   top("mama", 3);    // 妈妈 麻麻
   top("ketang", 3);  // 磕糖
+  // === v2 验证：国旗/专名/带圈 ===
+  top("zhongguo", 3);  // 中国 🇨🇳
+  top("meiguo", 3);    // 美国 🇺🇸
+  top("beijing", 3);   // 北京（背景前？）
+  top("shanghai", 3);  // 上海
+  top("zhong", 6);     // 中 🀄
+  top("shi", 6);       // 是 ⑩
   return 0;
 }

@@ -107,7 +107,7 @@ class CTextService : public ITfTextInputProcessorEx,
   int m_selectedIndex = 0;               // 当前选中候选下标（页内）
   int m_page = 0;                        // 当前候选页（0 起）
   size_t m_totalCandidates = 0;          // 全部候选数（翻页上限用）
-  enum : size_t { kPageSize = 10 };      // 每页候选数
+  enum : size_t { kPageSize = 5 };       // 每页候选数（搜狗实测：每页 5 个）
 
   // 组合被应用终止时的回调（由 CSouthWindCompSink 调用）
   void OnCompositionTerminatedNotify();

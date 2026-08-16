@@ -9637,7 +9637,7 @@
 中和韶乐,zhong he shao le,96,common
 中品,zhong pin,96,common
 中园,zhong yuan,96,common
-中国,zhong guo,1000,common
+中国,zhong guo,760,common
 中国丛书综录,zhong guo cong shu zong lu,96,common
 中国人民志愿军,zhong guo ren min zhi yuan jun,96,common
 中国人民解放军,zhong guo ren min jie fang jun,876,common
@@ -47047,7 +47047,7 @@
 南亚次大陆,nan ya ci da lu,57,common
 南交,nan jiao,57,common
 南亩,nan mu,57,common
-南京,nan jing,977,common
+南京,nan jing,760,common
 南京临时参议院,nan jing lin shi can yi yuan,57,common
 南京大学,nan jing da xue,57,common
 南京大屠杀,nan jing da tu sha,57,common
@@ -52370,7 +52370,7 @@
 合职,he zhi,1,common
 合聚,he ju,1,common
 合股,he gu,418,common
-合肥,he fei,900,common
+合肥,he fei,760,common
 合肥市,he fei shi,55,common
 合胃口,he wei kou,5,common
 合脊,he ji,1,common
@@ -65181,7 +65181,7 @@
 天波,tian bo,5,common
 天泣,tian qi,1,common
 天泽,tian ze,1,common
-天津,tian jin,980,common
+天津,tian jin,760,common
 天津市,tian jin shi,60,common
 天津快板,tian jin kuai ban,2,common
 天浆,tian jiang,1,common
@@ -65521,7 +65521,7 @@
 太半,tai ban,5,common
 太华,tai hua,1,common
 太卜,tai bo,5,common
-太原,tai yuan,921,common
+太原,tai yuan,760,common
 太原市,tai yuan shi,55,common
 太叔,tai shu,2,common
 太古,tai gu,503,common
@@ -108819,7 +108819,7 @@
 新创,xin chuang,1,common
 新制,xin zhi,5,common
 新功,xin gong,582,common
-新加坡,xin jia po,933,common
+新加坡,xin jia po,760,common
 新勇,xin yong,1,common
 新化,xin hua,5,common
 新区,xin qu,851,common
@@ -110706,7 +110706,7 @@
 日月重光,ri yue chong guang,5,common
 日朝,ri chao,5,common
 日期,ri qi,971,common
-日本,ri ben,997,common
+日本,ri ben,760,common
 日本人,ri ben ren,96,common
 日本海,ri ben hai,5,common
 日杂,ri za,201,common
@@ -111438,7 +111438,7 @@
 昆府,kun fu,1,common
 昆弟,kun di,5,common
 昆戎,kun rong,1,common
-昆明,kun ming,934,common
+昆明,kun ming,760,common
 昆明池,kun ming chi,5,common
 昆曲,kun qu,807,common
 昆池,kun chi,1,common
@@ -130320,7 +130320,7 @@
 泰吕,tai lu,1,common
 泰否,tai fou,1,common
 泰和,tai he,5,common
-泰国,tai guo,945,common
+泰国,tai guo,760,common
 泰坛,tai tan,1,common
 泰士,tai shi,1,common
 泰壹,tai yi,1,common
@@ -201352,7 +201352,7 @@
 越剧,yue ju,678,common
 越加,yue jia,696,common
 越劲,yue jin,1,common
-越南,yue nan,945,common
+越南,yue nan,760,common
 越发,yue fa,875,common
 越口,yue kou,1,common
 越台,yue tai,1,common
@@ -216346,7 +216346,7 @@
 重席,zhong xi,1,common
 重幄,zhong wo,1,common
 重年,zhong nian,1,common
-重庆,zhong qing,968,common
+重庆,zhong qing,760,common
 重度,zhong du,60,common
 重张,chong zhang,92,common
 重强,zhong qiang,1,common
@@ -247241,7 +247241,7 @@
 成熟度,cheng shu du,5,common
 成熟期,cheng shu qi,5,common
 成蹊,cheng xi,5,common
-成都,cheng dou,955,common
+成都,cheng dou,760,common
 成都人,cheng du ren,5,common
 我曾,wo ceng,60,common
 戒菸,jie yan,57,common
@@ -333312,8 +333312,8 @@
 🔛,da kai,973,emoji
 🧳,xing li,889,emoji
 ㊗️,gong xi,672,emoji
-👜,bao bao,600,emoji
-💚,lu,600,emoji
+👜,bao bao,727,emoji
+💚,lu,751,emoji
 👌,hao,621,emoji
 ⌚️,shi jian,994,emoji
 🈷,yue,806,emoji
@@ -333325,13 +333325,134 @@ Thanks♪(･ω･)ﾉ,xie xie,919,emoji
 ヾ(￣▽￣)Bye~Bye~,zai jian,873,emoji
 永远的神,yong yuan de shen,900,emoji
 王者荣耀,wang zhe rong yao,900,emoji
-磕糖,ke tang,860,emoji
-嗑糖,ke tang,850,emoji
-内卷,nei juan,880,emoji
-摆烂,bai lan,880,emoji
-绝绝子,jue jue zi,860,emoji
-栓Q,shuan q,850,emoji
-芭比Q,ba bi q,850,emoji
-duck不必,duck bu bi,840,emoji
-YYDS,yyds,800,emoji
-QAQ,qaq,800,emoji
+磕糖,ke tang,917,emoji
+嗑糖,ke tang,917,emoji
+内卷,nei juan,600,emoji
+摆烂,bai lan,900,emoji
+绝绝子,jue jue zi,900,emoji
+栓Q,shuan q,900,emoji
+芭比Q,ba bi q,900,emoji
+duck不必,duck bu bi,900,emoji
+YYDS,yyds,900,emoji
+QAQ,qaq,900,emoji
+🇨🇳,zhong guo,755,emoji
+🇯🇵,ri ben,755,emoji
+🇰🇷,han guo,755,emoji
+🇫🇷,fa guo,755,emoji
+🇩🇪,de guo,755,emoji
+🇬🇧,ying guo,755,emoji
+🇷🇺,e luo si,755,emoji
+🇮🇳,yin du,792,emoji
+🇦🇺,ao da li ya,755,emoji
+🇺🇸,mei guo,755,emoji
+🇮🇹,yi da li,600,emoji
+🇪🇸,xi ban ya,600,emoji
+🇨🇦,jia na da,600,emoji
+🇧🇷,ba xi,779,emoji
+🇸🇬,xin jia po,755,emoji
+🇲🇾,ma lai xi ya,755,emoji
+🇹🇭,tai guo,755,emoji
+🇻🇳,yue nan,755,emoji
+🇹🇷,tu er qi,600,emoji
+🇰🇵,chao xian,755,emoji
+📖,xue xi,991,emoji
+❓,wen ti,994,emoji
+👪,jia ting,989,emoji
+👭,jie mei,906,emoji
+👬,xiong di,950,emoji
+👩‍🎓,xue sheng,993,emoji
+🏥,yi yuan,986,emoji
+💉,zhu she,839,emoji
+⬆️,shang,978,emoji
+⬇️,xia,920,emoji
+❄️,leng,600,emoji
+🐮,niu,600,emoji
+🐦,niao,600,emoji
+🐍,she,600,emoji
+🚹,nan,682,emoji
+🚺,nv,900,emoji
+🍜,mian,713,emoji
+💰,qian,854,emoji
+😚,qin,600,emoji
+😒,qie,657,emoji
+🤕,teng,600,emoji
+⏹️,ting,758,emoji
+🪣,tong,834,emoji
+🔒,suo,902,emoji
+🈚,wu,838,emoji
+🆕,xin,904,emoji
+🈶,you,984,emoji
+☁️,yun,676,emoji
+😎,shuai,600,emoji
+🍋,suan,652,emoji
+👄,zui,890,emoji
+🀄,zhong,672,emoji
+🥵,re,626,emoji
+👎,ruo,600,emoji
+😍,se,600,emoji
+😳,sha,600,emoji
+🐍,she,600,emoji
+📚,shu,888,emoji
+🏃‍♀️,pao,674,emoji
+🐱,mao,600,emoji
+🈵,man,632,emoji
+🐉,long,600,emoji
+😭,ku,600,emoji
+🈳,kong,600,emoji
+🉑,ke,886,emoji
+👀,kan,600,emoji
+🆚,bi,836,emoji
+🙅‍♀️,bu,986,emoji
+😔,ai,733,emoji
+⬜,bai,624,emoji
+🌿,cao,600,emoji
+🤔,kao,724,emoji
+😅,ha,600,emoji
+🤗,bao,693,emoji
+①,yi,700,symbol
+②,er,700,symbol
+③,san,700,symbol
+④,si,700,symbol
+⑤,wu,700,symbol
+⑥,liu,700,symbol
+⑦,qi,700,symbol
+⑧,ba,700,symbol
+⑨,jiu,700,symbol
+⑩,shi,700,symbol
+美国,mei guo,760,common
+德国,de guo,760,common
+法国,fa guo,760,common
+英国,ying guo,760,common
+俄罗斯,e luo si,760,common
+澳大利亚,ao da li ya,760,common
+马来西亚,ma lai xi ya,760,common
+朝鲜,chao xian,760,common
+韩国,han guo,760,common
+菲律宾,fei lv bin,760,common
+缅甸,mian dian,760,common
+孟加拉国,meng jia la guo,760,common
+斯里兰卡,si li lan ka,760,common
+广州,guang zhou,760,common
+苏州,su zhou,760,common
+武汉,wu han,760,common
+郑州,zheng zhou,760,common
+长沙,chang sha,760,common
+东莞,dong guan,760,common
+沈阳,shen yang,760,common
+大连,da lian,760,common
+厦门,xia men,760,common
+济南,ji nan,760,common
+哈尔滨,ha er bin,760,common
+贵阳,gui yang,760,common
+长春,chang chun,760,common
+石家庄,shi jia zhuang,760,common
+南宁,nan ning,760,common
+兰州,lan zhou,760,common
+乌鲁木齐,wu lu mu qi,760,common
+银川,yin chuan,760,common
+西宁,xi ning,760,common
+拉萨,la sa,760,common
+三亚,san ya,760,common
+宁波,ning bo,760,common
+无锡,wu xi,760,common
+佛山,fo shan,760,common
