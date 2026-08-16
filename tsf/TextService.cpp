@@ -467,15 +467,20 @@ STDMETHODIMP CTextService::OnKeyDown(ITfContext* pContext, WPARAM wParam, LPARAM
       ShowCandidateWindow();
       return S_OK;
     }
-    case VK_NEXT:   // PageDown 下一页
-    case VK_PRIOR: {  // PageUp 上一页
+    case VK_NEXT:    // PageDown 下一页
+    case VK_PRIOR:   // PageUp 上一页
+    case VK_OEM_PLUS:    // '+' 下一页（搜狗/主流输入法惯例）
+    case VK_OEM_MINUS:   // '-' 上一页
+    case VK_ADD:         // 小键盘 + 下一页
+    case VK_SUBTRACT: {  // 小键盘 - 上一页
       *pfEaten = TRUE;
+      const bool isNext = (key == VK_NEXT || key == VK_OEM_PLUS || key == VK_ADD);
       const int maxPage =
           static_cast<int>((m_totalCandidates + kPageSize - 1) / kPageSize) - 1;
       if (maxPage <= 0) {
         return S_OK;  // 只有一页无需翻
       }
-      if (key == VK_NEXT) {
+      if (isNext) {
         if (m_page < maxPage) ++m_page;
       } else {
         if (m_page > 0) --m_page;
@@ -832,13 +837,17 @@ void CTextService::RefreshCandidates() {
     LogDbg("RefreshCandidates: engine null (dict not loaded)");
     return;
   }
+  LogDbg("RefreshCandidates: INPUT buffer='%s' len=%zu", m_pinyinBuffer.c_str(),
+         m_pinyinBuffer.size());
   m_parsed = m_parser.Parse(m_pinyinBuffer);
+  LogDbg("RefreshCandidates: parsed %zu blocks", m_parsed.size());
 
   std::string seq;
   for (size_t i = 0; i < m_parsed.size(); ++i) {
     if (i > 0) seq += ' ';
     seq += m_parsed[i].raw;
   }
+  LogDbg("RefreshCandidates: seq='%s'", seq.c_str());
   if (seq.empty()) {
     m_candidates.clear();
     m_selectedIndex = 0;
@@ -942,12 +951,13 @@ void CTextService::CommitSelected(int index) {
     }
     RefreshCandidates();
     UpdateComposition();
+    ShowCandidateWindow();  // 剩余音节继续组合，候选窗保持显示
   } else {
     m_pinyinBuffer.clear();
     m_candidates.clear();
     m_parsed.clear();
+    HideCandidateWindow();
   }
-  HideCandidateWindow();
 }
 
 void CTextService::CommitRawPinyin() {
