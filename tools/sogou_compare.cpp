@@ -44,5 +44,17 @@ int main() {
   top("zh", 3);
   // 数字+简拼（搜狗：5g→5个）——Parser 对 5g 的处理
   top("5g", 3);
+  // === 搜狗词汇优化验证 ===
+  top("nihao", 4);   // 你好 👋 颜文字
+  top("hao", 3);     // 好 👌
+  top("xiexie", 4);  // 谢谢 🦀🦀 颜文字
+  top("zaijian", 4); // 再见 👋 颜文字
+  top("lv", 3);      // 绿 💚
+  top("youxi", 3);   // 游戏 🎮
+  top("shouji", 3);  // 手机 📱
+  top("yyds", 3);    // 永远的神（简拼）
+  top("qaq", 3);     // QAQ
+  top("mama", 3);    // 妈妈 麻麻
+  top("ketang", 3);  // 磕糖
   return 0;
 }

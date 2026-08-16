@@ -434,13 +434,13 @@ int wmain() {
   ReportText(L"actual", text);
   check(L"6. backspace x2 -> 'nih'", text == L"你好你好nihaonih");
 
-  // 7) 部分消费：nihao 选「你」（index 2 = 按 3），剩余 "hao" 继续组合
+  // 7) 部分消费：nihao 选「你」（index 4 = 按 5，emoji/颜文字词条插入后漂移）剩余 "hao" 继续组合
   press(VK_ESCAPE);  // 清掉残留组合
   typeText("nihao");
-  press('3');
+  press('5');
   text = StoreText(store);
   ReportText(L"actual", text);
-  check(L"7. press 3 -> 你 + remaining hao", text == L"你好你好nihao你hao");
+  check(L"7. press 5 -> 你 + remaining hao", text == L"你好你好nihao你hao");
 
   // 8) 剩余音节选词：按 1 → "好"
   press('1');

@@ -997,6 +997,24 @@ void CTextService::RefreshCandidates() {
     };
   }
   auto all = m_candidatesEngine->Query(seq, 1000, 0, freqFn);
+  // 时间智能（搜狗习惯）：输入 shijian/sj 时注入当前日期时间候选（第 2/3 位）
+  // 实测搜狗：sj → 数据(1) 2026年8月16日23:20:56(2) 2026-8-16 23:20:56(3)
+  if (seq == "shijian" || seq == "sj") {
+    SYSTEMTIME st;
+    GetLocalTime(&st);
+    char t1[64] = {}, t2[64] = {};
+    sprintf_s(t1, "%d年%d月%d日%d:%02d:%02d", st.wYear, st.wMonth, st.wDay, st.wHour,
+              st.wMinute, st.wSecond);
+    sprintf_s(t2, "%d-%d-%d %d:%02d:%02d", st.wYear, st.wMonth, st.wDay, st.wHour,
+              st.wMinute, st.wSecond);
+    const sw::Candidate c1{t1, seq, 990};
+    const sw::Candidate c2{t2, seq, 985};
+    if (all.size() >= 1) all.insert(all.begin() + 1, c1);
+    else all.push_back(c1);
+    if (all.size() >= 2) all.insert(all.begin() + 2, c2);
+    else all.push_back(c2);
+    LogDbg("TimeSmart: injected '%s'/'%s'", t1, t2);
+  }
   // 中英混输（搜狗习惯）：nihaoabc → 你好ABC
   // 全拼无结果时，从尾部剥离连续英文字母（>=2），前段拼音重新查询，英文转大写拼进候选
   if (all.empty() && !m_pinyinBuffer.empty()) {
